@@ -1,215 +1,215 @@
 {
-  "updated": "2026-11-28T14:38:50.907469+00:00",
+  "updated": "2026-11-29T14:39:20.823874+00:00",
   "items": [
     {
-      "name": "blab",
-      "version": "0.1.0",
-      "description": "Hold to speak. Release to copy. A small Groq dictation tool for KDE Wayland.",
-      "url": "https://crates.io/crates/blab",
-      "created_at": "2026-11-28T14:38:19.911666Z"
+      "name": "themis-icp",
+      "version": "0.5.0",
+      "description": "Themis: assinatura digital ICP-Brasil (PAdES) de PDFs via VIDaaS, SafeWeb e Bird ID.",
+      "url": "https://crates.io/crates/themis-icp",
+      "created_at": "2026-11-29T14:37:50.009319Z"
     },
     {
-      "name": "arrowbricks",
-      "version": "6.4.0",
-      "description": "Async Databricks SQL client for Arrow record batches and streaming NDJSON",
-      "url": "https://crates.io/crates/arrowbricks",
-      "created_at": "2026-11-28T14:37:20.690530Z"
-    },
-    {
-      "name": "egraph-metrics",
-      "version": "6.0.0-beta.2",
-      "description": "Unified single-threaded graph layout evaluation metrics dispatcher for egraph-rs",
-      "url": "https://crates.io/crates/egraph-metrics",
-      "created_at": "2026-11-28T14:36:54.206813Z"
-    },
-    {
-      "name": "light-fw-ui",
-      "version": "0.21.0-alpha.1",
-      "description": "Light FW UI: \u0433\u043e\u0442\u043e\u0432\u044b\u0435 \u0432\u0438\u0434\u0436\u0435\u0442\u044b (Tooltip, Toast, Dialog, Progress) \u043f\u043e\u0432\u0435\u0440\u0445 light-fw-core + light-gui (0.21.0)",
-      "url": "https://crates.io/crates/light-fw-ui",
-      "created_at": "2026-11-28T14:35:39.201254Z"
-    },
-    {
-      "name": "kxed-plugin-consensus",
-      "version": "0.0.1-alpha",
-      "description": "Pluggable Raft consensus engine, WAL log store, and replicated state machine plugin for kxed",
-      "url": "https://crates.io/crates/kxed-plugin-consensus",
-      "created_at": "2026-11-28T14:33:50.833714Z"
-    },
-    {
-      "name": "bleep-hook",
-      "version": "0.2.1",
-      "description": "PreToolUse hook adapter and command lexer for bleep, a gate that stops AI coding agents from leaking private repository names onto public GitHub",
-      "url": "https://crates.io/crates/bleep-hook",
-      "created_at": "2026-11-28T14:33:45.434598Z"
-    },
-    {
-      "name": "hammerwright-payments",
-      "version": "0.0.0",
-      "description": "Part of Hammerwright, a Rust web engine (payments). Placeholder; the first release is in development.",
-      "url": "https://crates.io/crates/hammerwright-payments",
-      "created_at": "2026-11-28T14:33:35.141187Z"
-    },
-    {
-      "name": "kardia-fs-conformance",
-      "version": "0.4.0",
-      "description": "Behavioral conformance suite for kardia file-system providers",
-      "url": "https://crates.io/crates/kardia-fs-conformance",
-      "created_at": "2026-11-28T14:31:16.173721Z"
-    },
-    {
-      "name": "kardia-fs-memory",
-      "version": "0.4.0",
-      "description": "In-memory file system provider for kardia",
-      "url": "https://crates.io/crates/kardia-fs-memory",
-      "created_at": "2026-11-28T14:31:13.741889Z"
-    },
-    {
-      "name": "bevy_pyoko",
-      "version": "0.1.0",
-      "description": "Bevy plugin for pyoko \u2014 CPU-only PCM-driven lip-sync and character performance for Mandarin, Japanese, and English",
-      "url": "https://crates.io/crates/bevy_pyoko",
-      "created_at": "2026-11-28T14:30:36.386810Z"
-    },
-    {
-      "name": "pyoko",
-      "version": "0.1.0",
-      "description": "Pure-Rust, CPU-only PCM-driven lip-sync and character performance engine for Mandarin, Japanese, and English",
-      "url": "https://crates.io/crates/pyoko",
-      "created_at": "2026-11-28T14:30:33.662891Z"
-    },
-    {
-      "name": "vellumdb-rel",
+      "name": "memory-module",
       "version": "0.3.0",
-      "description": "VellumDB relational engine (VRX): COW PAX B-trees, epoch MVCC, group-commit WAL, query cache, online backup",
-      "url": "https://crates.io/crates/vellumdb-rel",
-      "created_at": "2026-11-28T14:28:37.701618Z"
+      "description": "Rust PE memory loader with optional Windows module registration",
+      "url": "https://crates.io/crates/memory-module",
+      "created_at": "2026-11-29T14:37:26.910195Z"
     },
     {
-      "name": "stratabox-sdk",
+      "name": "grepvine",
       "version": "0.1.0",
-      "description": "Official async Rust SDK for StrataBox \u2014 high-density composable elastic sandboxes (Container, MicroVM, FullVM, FnCall)",
-      "url": "https://crates.io/crates/stratabox-sdk",
-      "created_at": "2026-11-28T14:28:04.443836Z"
+      "description": "Terminal UI for searching text, PDFs and office documents, built on ripgrep-all",
+      "url": "https://crates.io/crates/grepvine",
+      "created_at": "2026-11-29T14:35:19.856885Z"
     },
     {
-      "name": "egraph-layout-sgd",
-      "version": "6.0.0-beta.2",
-      "description": "Single-threaded stochastic gradient descent stress and sparse barrier layout solvers for egraph-rs",
-      "url": "https://crates.io/crates/egraph-layout-sgd",
-      "created_at": "2026-11-28T14:26:36.850895Z"
-    },
-    {
-      "name": "hogtop",
+      "name": "downkit-cli",
       "version": "0.1.0",
-      "description": "Shows which coding agent is using your machine, and makes their heavy commands take turns.",
-      "url": "https://crates.io/crates/hogtop",
-      "created_at": "2026-11-28T14:26:03.637418Z"
+      "description": "`dk` command line downloader built on downkit: resumable batch downloads with an aria2-style console readout",
+      "url": "https://crates.io/crates/downkit-cli",
+      "created_at": "2026-11-29T14:34:51.495034Z"
     },
     {
-      "name": "kxed-livecell",
-      "version": "0.0.1-alpha",
-      "description": "Server-driven reactive HTML component engine and DOM diff runtime for kxed",
-      "url": "https://crates.io/crates/kxed-livecell",
-      "created_at": "2026-11-28T14:24:30.766119Z"
+      "name": "konectl-gui",
+      "version": "0.4.0",
+      "description": "Desktop app to configure the ROCCAT Kone Pro Air mouse on Linux (unofficial)",
+      "url": "https://crates.io/crates/konectl-gui",
+      "created_at": "2026-11-29T14:34:24.573725Z"
     },
     {
-      "name": "repro-anything",
+      "name": "mc-bridge",
       "version": "0.1.0",
-      "description": "Local-first causal briefs, minimal reproductions, and red-to-green proofs for failure artifacts",
-      "url": "https://crates.io/crates/repro-anything",
-      "created_at": "2026-11-28T14:24:28.497738Z"
+      "description": "Minecraft facade for native code running inside a Java 21 JVM on Windows x64",
+      "url": "https://crates.io/crates/mc-bridge",
+      "created_at": "2026-11-29T14:32:18.683200Z"
     },
     {
-      "name": "balb",
-      "version": "0.1.0",
-      "description": "Hold to speak. Release to copy. A small Groq dictation tool for KDE Wayland.",
-      "url": "https://crates.io/crates/balb",
-      "created_at": "2026-11-28T14:23:16.421862Z"
+      "name": "pnwkit-rs",
+      "version": "3.0.0",
+      "description": "A Rust wrapper for the Politics and War API.",
+      "url": "https://crates.io/crates/pnwkit-rs",
+      "created_at": "2026-11-29T14:31:13.868673Z"
     },
     {
-      "name": "hammerwright-media",
-      "version": "0.0.0",
-      "description": "Part of Hammerwright, a Rust web engine (media). Placeholder; the first release is in development.",
-      "url": "https://crates.io/crates/hammerwright-media",
-      "created_at": "2026-11-28T14:23:13.362475Z"
+      "name": "pnwkit-core-rs",
+      "version": "1.0.0",
+      "description": "Core query builder and runtime for pnwkit-rs, a Politics and War API wrapper.",
+      "url": "https://crates.io/crates/pnwkit-core-rs",
+      "created_at": "2026-11-29T14:29:08.872418Z"
     },
     {
-      "name": "airsdk-claude",
-      "version": "0.1.0",
-      "description": "Unofficial Rust SDK for Anthropic's Claude: the Messages API and the Agent SDK.",
-      "url": "https://crates.io/crates/airsdk-claude",
-      "created_at": "2026-11-28T14:22:48.112876Z"
+      "name": "hazard3-hcsr505",
+      "version": "0.3.0",
+      "description": "Minimal async no_std driver for the HC-SR505 PIR sensor via Embassy.",
+      "url": "https://crates.io/crates/hazard3-hcsr505",
+      "created_at": "2026-11-29T14:27:12.764176Z"
     },
     {
-      "name": "octara-render-metal",
-      "version": "0.0.11",
-      "description": "Native Metal encoding for Octara's device-free render plans.",
-      "url": "https://crates.io/crates/octara-render-metal",
-      "created_at": "2026-11-28T14:18:18.254394Z"
-    },
-    {
-      "name": "egraph-layout-neighbor",
-      "version": "6.0.0-beta.2",
-      "description": "Neighborhood-preserving tsNET, GuMap, t-FDP, and ibUMAP graph layout solvers for egraph-rs",
-      "url": "https://crates.io/crates/egraph-layout-neighbor",
-      "created_at": "2026-11-28T14:16:20.869934Z"
-    },
-    {
-      "name": "sqlite-doctor",
+      "name": "konomanoasa-tree-sitter-rust",
       "version": "0.2.0",
-      "description": "Checks SQLite migration SQL for table rebuilds that can delete or change dependent rows, or drop indexes and triggers",
-      "url": "https://crates.io/crates/sqlite-doctor",
-      "created_at": "2026-11-28T14:15:43.363778Z"
+      "description": "Tree-sitter grammar for Rust.",
+      "url": "https://crates.io/crates/konomanoasa-tree-sitter-rust",
+      "created_at": "2026-11-29T14:25:27.812691Z"
     },
     {
-      "name": "kxed-fabric",
-      "version": "0.0.1-alpha",
-      "description": "Bounded local and multi-node encrypted cluster transport, membership, and HRW placement runtime for kxed",
-      "url": "https://crates.io/crates/kxed-fabric",
-      "created_at": "2026-11-28T14:15:14.240919Z"
+      "name": "workforce-planning-management-domain",
+      "version": "0.1.0",
+      "description": "Workforce Planning Management (WPM): the domain logic and business rules, DB-free and clock-free, apart from the web routes and the database storage of the service.",
+      "url": "https://crates.io/crates/workforce-planning-management-domain",
+      "created_at": "2026-11-29T14:25:02.160980Z"
     },
     {
-      "name": "hammerwright-mail",
-      "version": "0.0.0",
-      "description": "Part of Hammerwright, a Rust web engine (mail). Placeholder; the first release is in development.",
-      "url": "https://crates.io/crates/hammerwright-mail",
-      "created_at": "2026-11-28T14:12:52.764451Z"
+      "name": "litz-asm",
+      "version": "0.13.0",
+      "description": "Assemble hand-written machine code into the flat image a Litz board runs.",
+      "url": "https://crates.io/crates/litz-asm",
+      "created_at": "2026-11-29T14:19:00.839929Z"
     },
     {
-      "name": "harmos-query",
-      "version": "0.1.15",
-      "description": "Bounded Arrow query transforms, reductions and ordered time merges.",
-      "url": "https://crates.io/crates/harmos-query",
-      "created_at": "2026-11-28T14:07:28.006976Z"
+      "name": "by-your-leave-tool-workspace",
+      "version": "0.13.1",
+      "description": "By Your Leave's workspace tool: files in a git working tree.",
+      "url": "https://crates.io/crates/by-your-leave-tool-workspace",
+      "created_at": "2026-11-29T14:09:05.513739Z"
     },
     {
-      "name": "harmos-sdk-derive",
-      "version": "0.1.15",
-      "description": "Field-reading protobuf, stored-schema, request and row derives for Harmos.",
-      "url": "https://crates.io/crates/harmos-sdk-derive",
-      "created_at": "2026-11-28T14:06:53.508736Z"
+      "name": "by-your-leave-model-claude-code",
+      "version": "0.13.1",
+      "description": "By Your Leave's model adapter that runs headless Claude Code on the user's subscription.",
+      "url": "https://crates.io/crates/by-your-leave-model-claude-code",
+      "created_at": "2026-11-29T14:08:53.287712Z"
     },
     {
-      "name": "harmos-protocol",
-      "version": "0.1.15",
-      "description": "Harmos v1 plugin protobuf messages and gRPC client and server.",
-      "url": "https://crates.io/crates/harmos-protocol",
-      "created_at": "2026-11-28T14:06:48.079760Z"
+      "name": "by-your-leave-model-scripted",
+      "version": "0.13.1",
+      "description": "A model adapter for By Your Leave that answers from rules instead of calling a model, for tests and dry runs.",
+      "url": "https://crates.io/crates/by-your-leave-model-scripted",
+      "created_at": "2026-11-29T14:08:34.606755Z"
     },
     {
-      "name": "egraph-layout-multilevel",
-      "version": "6.0.0-beta.2",
-      "description": "Single-threaded multilevel coarse backbone, GRIP, and space-filling curve graph layouts for egraph-rs",
-      "url": "https://crates.io/crates/egraph-layout-multilevel",
-      "created_at": "2026-11-28T14:05:59.717702Z"
+      "name": "by-your-leave-agent",
+      "version": "0.13.1",
+      "description": "The agent process of By Your Leave: each role's runtime, run inside the agent sandbox.",
+      "url": "https://crates.io/crates/by-your-leave-agent",
+      "created_at": "2026-11-29T14:08:03.452091Z"
     },
     {
-      "name": "unmbt-test-moonset-app",
-      "version": "0.1.1",
-      "description": "Rust app crate for moonset testing",
-      "url": "https://crates.io/crates/unmbt-test-moonset-app",
-      "created_at": "2026-11-28T14:05:51.218082Z"
+      "name": "comp-rs",
+      "version": "0.1.0-beta.1",
+      "description": "Fast image directory scanner and compressor with CLI and GUI",
+      "url": "https://crates.io/crates/comp-rs",
+      "created_at": "2026-11-29T14:08:03.086739Z"
+    },
+    {
+      "name": "by-your-leave-probe",
+      "version": "0.13.1",
+      "description": "The probes By Your Leave's agent runs inside its sandbox, to show that every route out is closed.",
+      "url": "https://crates.io/crates/by-your-leave-probe",
+      "created_at": "2026-11-29T14:07:42.744636Z"
+    },
+    {
+      "name": "token-autopsy",
+      "version": "0.1.0",
+      "description": "Local-first performance engineering for AI coding agents.",
+      "url": "https://crates.io/crates/token-autopsy",
+      "created_at": "2026-11-29T14:07:14.271606Z"
+    },
+    {
+      "name": "akio",
+      "version": "0.0.1",
+      "description": "An AI harness with in-binary inference, written in Rust.",
+      "url": "https://crates.io/crates/akio",
+      "created_at": "2026-11-29T13:56:47.631087Z"
+    },
+    {
+      "name": "token-autopsy-sdk",
+      "version": "0.1.0",
+      "description": "Write canonical AIR v1 JSONL that Token Autopsy imports: schemas, a converter trait, a writer and a checker.",
+      "url": "https://crates.io/crates/token-autopsy-sdk",
+      "created_at": "2026-11-29T13:54:55.327779Z"
+    },
+    {
+      "name": "xash3d-api-phys",
+      "version": "0.1.0",
+      "description": "Phys extension FFI definitions for Xash3D FWGS engine",
+      "url": "https://crates.io/crates/xash3d-api-phys",
+      "created_at": "2026-11-29T13:52:23.915272Z"
+    },
+    {
+      "name": "xash3d-api-server",
+      "version": "0.1.0",
+      "description": "Server FFI definitions for Xash3D FWGS engine",
+      "url": "https://crates.io/crates/xash3d-api-server",
+      "created_at": "2026-11-29T13:52:20.408051Z"
+    },
+    {
+      "name": "xash3d-api-ref",
+      "version": "0.1.0",
+      "description": "Render FFI definitions for Xash3D FWGS engine",
+      "url": "https://crates.io/crates/xash3d-api-ref",
+      "created_at": "2026-11-29T13:52:20.039330Z"
+    },
+    {
+      "name": "xash3d-api-menu",
+      "version": "0.1.0",
+      "description": "Menu FFI definitions for Xash3D FWGS engine",
+      "url": "https://crates.io/crates/xash3d-api-menu",
+      "created_at": "2026-11-29T13:52:19.607794Z"
+    },
+    {
+      "name": "xash3d-api-client",
+      "version": "0.1.0",
+      "description": "Client FFI definitions for Xash3D FWGS engine",
+      "url": "https://crates.io/crates/xash3d-api-client",
+      "created_at": "2026-11-29T13:52:18.838780Z"
+    },
+    {
+      "name": "larder-testkit",
+      "version": "0.1.0",
+      "description": "Test fakes for larder",
+      "url": "https://crates.io/crates/larder-testkit",
+      "created_at": "2026-11-29T13:51:35.972978Z"
+    },
+    {
+      "name": "admit",
+      "version": "0.5.0",
+      "description": "admit: a machine-wide admission queue for heavy jobs (builds, tests, GPU work). Reserves cores, RAM, VRAM and disk, runs jobs when they fit, and prints what each one used.",
+      "url": "https://crates.io/crates/admit",
+      "created_at": "2026-11-29T13:50:51.261340Z"
+    },
+    {
+      "name": "egui_dockspace",
+      "version": "0.1.0",
+      "description": "Deterministic single-surface docking adapter for egui",
+      "url": "https://crates.io/crates/egui_dockspace",
+      "created_at": "2026-11-29T13:48:35.408491Z"
+    },
+    {
+      "name": "dockspace_winit",
+      "version": "0.1.0",
+      "description": "Input, repaint and optional native-window integration for winit-based dockspace hosts",
+      "url": "https://crates.io/crates/dockspace_winit",
+      "created_at": "2026-11-29T13:48:31.493271Z"
     }
   ]
 }
