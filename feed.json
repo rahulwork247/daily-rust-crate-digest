@@ -1,215 +1,215 @@
 {
-  "updated": "2026-11-29T14:39:20.823874+00:00",
+  "updated": "2026-11-30T17:35:41.240449+00:00",
   "items": [
     {
-      "name": "themis-icp",
-      "version": "0.5.0",
-      "description": "Themis: assinatura digital ICP-Brasil (PAdES) de PDFs via VIDaaS, SafeWeb e Bird ID.",
-      "url": "https://crates.io/crates/themis-icp",
-      "created_at": "2026-11-29T14:37:50.009319Z"
-    },
-    {
-      "name": "memory-module",
-      "version": "0.3.0",
-      "description": "Rust PE memory loader with optional Windows module registration",
-      "url": "https://crates.io/crates/memory-module",
-      "created_at": "2026-11-29T14:37:26.910195Z"
-    },
-    {
-      "name": "grepvine",
-      "version": "0.1.0",
-      "description": "Terminal UI for searching text, PDFs and office documents, built on ripgrep-all",
-      "url": "https://crates.io/crates/grepvine",
-      "created_at": "2026-11-29T14:35:19.856885Z"
-    },
-    {
-      "name": "downkit-cli",
-      "version": "0.1.0",
-      "description": "`dk` command line downloader built on downkit: resumable batch downloads with an aria2-style console readout",
-      "url": "https://crates.io/crates/downkit-cli",
-      "created_at": "2026-11-29T14:34:51.495034Z"
-    },
-    {
-      "name": "konectl-gui",
-      "version": "0.4.0",
-      "description": "Desktop app to configure the ROCCAT Kone Pro Air mouse on Linux (unofficial)",
-      "url": "https://crates.io/crates/konectl-gui",
-      "created_at": "2026-11-29T14:34:24.573725Z"
-    },
-    {
-      "name": "mc-bridge",
-      "version": "0.1.0",
-      "description": "Minecraft facade for native code running inside a Java 21 JVM on Windows x64",
-      "url": "https://crates.io/crates/mc-bridge",
-      "created_at": "2026-11-29T14:32:18.683200Z"
-    },
-    {
-      "name": "pnwkit-rs",
-      "version": "3.0.0",
-      "description": "A Rust wrapper for the Politics and War API.",
-      "url": "https://crates.io/crates/pnwkit-rs",
-      "created_at": "2026-11-29T14:31:13.868673Z"
-    },
-    {
-      "name": "pnwkit-core-rs",
-      "version": "1.0.0",
-      "description": "Core query builder and runtime for pnwkit-rs, a Politics and War API wrapper.",
-      "url": "https://crates.io/crates/pnwkit-core-rs",
-      "created_at": "2026-11-29T14:29:08.872418Z"
-    },
-    {
-      "name": "hazard3-hcsr505",
-      "version": "0.3.0",
-      "description": "Minimal async no_std driver for the HC-SR505 PIR sensor via Embassy.",
-      "url": "https://crates.io/crates/hazard3-hcsr505",
-      "created_at": "2026-11-29T14:27:12.764176Z"
-    },
-    {
-      "name": "konomanoasa-tree-sitter-rust",
+      "name": "irkless",
       "version": "0.2.0",
-      "description": "Tree-sitter grammar for Rust.",
-      "url": "https://crates.io/crates/konomanoasa-tree-sitter-rust",
-      "created_at": "2026-11-29T14:25:27.812691Z"
+      "description": "Desktop-class GTD task manager for the terminal: a fullscreen TUI todo list, action list and project manager",
+      "url": "https://crates.io/crates/irkless",
+      "created_at": "2026-11-30T17:31:49.885737Z"
     },
     {
-      "name": "workforce-planning-management-domain",
+      "name": "zero-rs-jmap",
+      "version": "0.2.0",
+      "description": "zero-rs: the JMAP core envelope as a binding over the HTTP request model.",
+      "url": "https://crates.io/crates/zero-rs-jmap",
+      "created_at": "2026-11-30T17:31:14.779765Z"
+    },
+    {
+      "name": "uast-machine",
       "version": "0.1.0",
-      "description": "Workforce Planning Management (WPM): the domain logic and business rules, DB-free and clock-free, apart from the web routes and the database storage of the service.",
-      "url": "https://crates.io/crates/workforce-planning-management-domain",
-      "created_at": "2026-11-29T14:25:02.160980Z"
+      "description": "Machine code decoded into the uast machine dialect: CPUs through Capstone and yaxpeax, WebAssembly, SPIR-V, DXBC, LLVM bitcode, SASS, AMDGPU",
+      "url": "https://crates.io/crates/uast-machine",
+      "created_at": "2026-11-30T17:29:31.378757Z"
     },
     {
-      "name": "litz-asm",
+      "name": "quadraui-lua",
       "version": "0.13.0",
-      "description": "Assemble hand-written machine code into the flat image a Litz board runs.",
-      "url": "https://crates.io/crates/litz-asm",
-      "created_at": "2026-11-29T14:19:00.839929Z"
+      "description": "Embeddable Lua 5.4/5.3/LuaJIT binding over the quadraui widget kind registry. A Rust host owns the event loop, the window and the placement; Lua scripts only build descriptors (validated against the derived wire schema) and receive the registry's typed events through per-widget callbacks. Depends on quadraui and quadraui-binding-core only -- no per-kind code.",
+      "url": "https://crates.io/crates/quadraui-lua",
+      "created_at": "2026-11-30T17:25:06.881182Z"
     },
     {
-      "name": "by-your-leave-tool-workspace",
-      "version": "0.13.1",
-      "description": "By Your Leave's workspace tool: files in a git working tree.",
-      "url": "https://crates.io/crates/by-your-leave-tool-workspace",
-      "created_at": "2026-11-29T14:09:05.513739Z"
+      "name": "quadraui-binding-core",
+      "version": "0.13.0",
+      "description": "Language-neutral interaction wiring (hit testing, semantic event synthesis, text-input/drag controllers, the retained descriptor model, the event -> hit -> semantic -> render engine, and render->frame assembly) shared by every native quadraui binding. Carries no language-specific dependency -- a binding crate (quadraui-py today, quadraui-node next) supplies only descriptor decode and a callback boundary around this engine.",
+      "url": "https://crates.io/crates/quadraui-binding-core",
+      "created_at": "2026-11-30T17:24:05.981205Z"
     },
     {
-      "name": "by-your-leave-model-claude-code",
-      "version": "0.13.1",
-      "description": "By Your Leave's model adapter that runs headless Claude Code on the user's subscription.",
-      "url": "https://crates.io/crates/by-your-leave-model-claude-code",
-      "created_at": "2026-11-29T14:08:53.287712Z"
+      "name": "zero-rs-io",
+      "version": "0.2.0",
+      "description": "zero-rs: the only layer that touches the disk and the clock, with a simulated backend that injects crashes and faults.",
+      "url": "https://crates.io/crates/zero-rs-io",
+      "created_at": "2026-11-30T17:21:17.373386Z"
     },
     {
-      "name": "by-your-leave-model-scripted",
-      "version": "0.13.1",
-      "description": "A model adapter for By Your Leave that answers from rules instead of calling a model, for tests and dry runs.",
-      "url": "https://crates.io/crates/by-your-leave-model-scripted",
-      "created_at": "2026-11-29T14:08:34.606755Z"
-    },
-    {
-      "name": "by-your-leave-agent",
-      "version": "0.13.1",
-      "description": "The agent process of By Your Leave: each role's runtime, run inside the agent sandbox.",
-      "url": "https://crates.io/crates/by-your-leave-agent",
-      "created_at": "2026-11-29T14:08:03.452091Z"
-    },
-    {
-      "name": "comp-rs",
-      "version": "0.1.0-beta.1",
-      "description": "Fast image directory scanner and compressor with CLI and GUI",
-      "url": "https://crates.io/crates/comp-rs",
-      "created_at": "2026-11-29T14:08:03.086739Z"
-    },
-    {
-      "name": "by-your-leave-probe",
-      "version": "0.13.1",
-      "description": "The probes By Your Leave's agent runs inside its sandbox, to show that every route out is closed.",
-      "url": "https://crates.io/crates/by-your-leave-probe",
-      "created_at": "2026-11-29T14:07:42.744636Z"
-    },
-    {
-      "name": "token-autopsy",
+      "name": "uast-geo",
       "version": "0.1.0",
-      "description": "Local-first performance engineering for AI coding agents.",
-      "url": "https://crates.io/crates/token-autopsy",
-      "created_at": "2026-11-29T14:07:14.271606Z"
+      "description": "Geospatial formats (GeoJSON, WKT, WKB, shapefiles, KML, GPX, GML, WKT CRS, GeoTIFF and more) read into a lossless uast tree and Simple Features geometry",
+      "url": "https://crates.io/crates/uast-geo",
+      "created_at": "2026-11-30T17:19:31.359551Z"
     },
     {
-      "name": "akio",
-      "version": "0.0.1",
-      "description": "An AI harness with in-binary inference, written in Rust.",
-      "url": "https://crates.io/crates/akio",
-      "created_at": "2026-11-29T13:56:47.631087Z"
-    },
-    {
-      "name": "token-autopsy-sdk",
+      "name": "uast-deps",
       "version": "0.1.0",
-      "description": "Write canonical AIR v1 JSONL that Token Autopsy imports: schemas, a converter trait, a writer and a checker.",
-      "url": "https://crates.io/crates/token-autopsy-sdk",
-      "created_at": "2026-11-29T13:54:55.327779Z"
+      "description": "A non-executing depot_tools DEPS frontend: lossless syntax trees and gclient-compatible declarative evaluation",
+      "url": "https://crates.io/crates/uast-deps",
+      "created_at": "2026-11-30T17:19:07.186267Z"
     },
     {
-      "name": "xash3d-api-phys",
+      "name": "uast-contents",
       "version": "0.1.0",
-      "description": "Phys extension FFI definitions for Xash3D FWGS engine",
-      "url": "https://crates.io/crates/xash3d-api-phys",
-      "created_at": "2026-11-29T13:52:23.915272Z"
+      "description": "Reads the languages inside string literals, docstrings and comments (regex, JSON, XML, SQL, format strings, prose) for the uast tree-sitter bridge",
+      "url": "https://crates.io/crates/uast-contents",
+      "created_at": "2026-11-30T17:19:04.569701Z"
     },
     {
-      "name": "xash3d-api-server",
+      "name": "uast-chumsky",
       "version": "0.1.0",
-      "description": "Server FFI definitions for Xash3D FWGS engine",
-      "url": "https://crates.io/crates/xash3d-api-server",
-      "created_at": "2026-11-29T13:52:20.408051Z"
+      "description": "A textual notation for uast values and spine trees, parsed with chumsky",
+      "url": "https://crates.io/crates/uast-chumsky",
+      "created_at": "2026-11-30T17:19:01.396446Z"
     },
     {
-      "name": "xash3d-api-ref",
+      "name": "uast-cad",
       "version": "0.1.0",
-      "description": "Render FFI definitions for Xash3D FWGS engine",
-      "url": "https://crates.io/crates/xash3d-api-ref",
-      "created_at": "2026-11-29T13:52:20.039330Z"
+      "description": "STEP (ISO 10303-21: AP203, AP214, AP242, IFC) and IGES files read losslessly into a uast tree, with STEP instance references resolved",
+      "url": "https://crates.io/crates/uast-cad",
+      "created_at": "2026-11-30T17:18:53.787677Z"
     },
     {
-      "name": "xash3d-api-menu",
+      "name": "uast-asm",
       "version": "0.1.0",
-      "description": "Menu FFI definitions for Xash3D FWGS engine",
-      "url": "https://crates.io/crates/xash3d-api-menu",
-      "created_at": "2026-11-29T13:52:19.607794Z"
+      "description": "Assembly text read losslessly into the uast machine dialect: GNU syntax for any instruction set; Intel, NASM and MASM for x86; WAT, SPIR-V, fxc",
+      "url": "https://crates.io/crates/uast-asm",
+      "created_at": "2026-11-30T17:18:51.294026Z"
     },
     {
-      "name": "xash3d-api-client",
+      "name": "zero-rs-h3",
+      "version": "0.2.0",
+      "description": "zero-rs: the HTTP/3 carrier.",
+      "url": "https://crates.io/crates/zero-rs-h3",
+      "created_at": "2026-11-30T17:11:15.481344Z"
+    },
+    {
+      "name": "migemo",
       "version": "0.1.0",
-      "description": "Client FFI definitions for Xash3D FWGS engine",
-      "url": "https://crates.io/crates/xash3d-api-client",
-      "created_at": "2026-11-29T13:52:18.838780Z"
+      "description": "Generate regular expressions that match Japanese text from romaji queries (a Rust port of C/Migemo)",
+      "url": "https://crates.io/crates/migemo",
+      "created_at": "2026-11-30T17:10:07.119319Z"
     },
     {
-      "name": "larder-testkit",
+      "name": "kog",
       "version": "0.1.0",
-      "description": "Test fakes for larder",
-      "url": "https://crates.io/crates/larder-testkit",
-      "created_at": "2026-11-29T13:51:35.972978Z"
+      "description": "K\u014dgnitara local cognitive dashboard and knowledge format",
+      "url": "https://crates.io/crates/kog",
+      "created_at": "2026-11-30T17:08:31.539868Z"
     },
     {
-      "name": "admit",
-      "version": "0.5.0",
-      "description": "admit: a machine-wide admission queue for heavy jobs (builds, tests, GPU work). Reserves cores, RAM, VRAM and disk, runs jobs when they fit, and prints what each one used.",
-      "url": "https://crates.io/crates/admit",
-      "created_at": "2026-11-29T13:50:51.261340Z"
+      "name": "hypergraph-rs",
+      "version": "0.3.0",
+      "description": "Hypergraphs for Rust: a port of XGI built on rustworkx-core, with a value on every membership",
+      "url": "https://crates.io/crates/hypergraph-rs",
+      "created_at": "2026-11-30T17:05:51.907041Z"
     },
     {
-      "name": "egui_dockspace",
+      "name": "gptguid",
       "version": "0.1.0",
-      "description": "Deterministic single-surface docking adapter for egui",
-      "url": "https://crates.io/crates/egui_dockspace",
-      "created_at": "2026-11-29T13:48:35.408491Z"
+      "description": "Lookup table and helpers for GPT partition type GUIDs, including the Discoverable Partitions Specification",
+      "url": "https://crates.io/crates/gptguid",
+      "created_at": "2026-11-30T17:05:19.538587Z"
     },
     {
-      "name": "dockspace_winit",
+      "name": "gardawg",
+      "version": "0.4.7",
+      "description": "Unified deterministic AI code guardrails, physical-layer link analyzer & chaos/impairment proxy",
+      "url": "https://crates.io/crates/gardawg",
+      "created_at": "2026-11-30T17:03:20.313705Z"
+    },
+    {
+      "name": "zero-rs-h2",
+      "version": "0.2.0",
+      "description": "zero-rs: the HTTP/2 carrier.",
+      "url": "https://crates.io/crates/zero-rs-h2",
+      "created_at": "2026-11-30T17:01:14.721964Z"
+    },
+    {
+      "name": "rstu_config",
+      "version": "0.0.13",
+      "description": "Configuration types for rstu.",
+      "url": "https://crates.io/crates/rstu_config",
+      "created_at": "2026-11-30T16:53:36.640Z"
+    },
+    {
+      "name": "zero-rs-h1",
+      "version": "0.2.0",
+      "description": "zero-rs: the HTTP/1.1 carrier.",
+      "url": "https://crates.io/crates/zero-rs-h1",
+      "created_at": "2026-11-30T16:51:16.223897Z"
+    },
+    {
+      "name": "spock_trace",
+      "version": "0.2.0",
+      "description": "Record a run of your system as a trace, and check it against its spock spec in a test",
+      "url": "https://crates.io/crates/spock_trace",
+      "created_at": "2026-11-30T16:51:09.510284Z"
+    },
+    {
+      "name": "spock_report",
+      "version": "0.2.0",
+      "description": "What spock prints for people: a check's report, a trace's, and the values and errors in them",
+      "url": "https://crates.io/crates/spock_report",
+      "created_at": "2026-11-30T16:51:05.319719Z"
+    },
+    {
+      "name": "fsmanifest",
       "version": "0.1.0",
-      "description": "Input, repaint and optional native-window integration for winit-based dockspace hosts",
-      "url": "https://crates.io/crates/dockspace_winit",
-      "created_at": "2026-11-29T13:48:31.493271Z"
+      "description": "Generates and checks UAPI.16 file manifests",
+      "url": "https://crates.io/crates/fsmanifest",
+      "created_at": "2026-11-30T16:49:21.847376Z"
+    },
+    {
+      "name": "uapi16",
+      "version": "0.1.0",
+      "description": "Reading, checking and writing UAPI.16 file manifests",
+      "url": "https://crates.io/crates/uapi16",
+      "created_at": "2026-11-30T16:49:18.418200Z"
+    },
+    {
+      "name": "compositron",
+      "version": "0.0.1-alpha.1",
+      "description": "High-Performance All-In-One Data Analysis Toolkit for Multi-Technique Positron Annihiliation Spectroscopy",
+      "url": "https://crates.io/crates/compositron",
+      "created_at": "2026-11-30T16:46:19.282648Z"
+    },
+    {
+      "name": "atom-rs",
+      "version": "0.1.8",
+      "description": "A cycle-accurate Acorn Atom emulator (learning project)",
+      "url": "https://crates.io/crates/atom-rs",
+      "created_at": "2026-11-30T16:42:44.185223Z"
+    },
+    {
+      "name": "amanecer",
+      "version": "0.0.0",
+      "description": "Name reserved for amanecer, a tool that recovers data from damaged or deleted disk containers. The program is published at the repository.",
+      "url": "https://crates.io/crates/amanecer",
+      "created_at": "2026-11-30T16:42:00.567964Z"
+    },
+    {
+      "name": "zero-rs-http",
+      "version": "0.2.0",
+      "description": "zero-rs: the HTTP request model and the interfaces between HTTP framing, request handling and bindings.",
+      "url": "https://crates.io/crates/zero-rs-http",
+      "created_at": "2026-11-30T16:41:14.147643Z"
+    },
+    {
+      "name": "npk-student-grpc",
+      "version": "0.1.1",
+      "description": "Shared gRPC client infrastructure for NPK Student App",
+      "url": "https://crates.io/crates/npk-student-grpc",
+      "created_at": "2026-11-30T16:37:50.978766Z"
     }
   ]
 }
