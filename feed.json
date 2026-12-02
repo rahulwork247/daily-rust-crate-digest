@@ -1,215 +1,215 @@
 {
-  "updated": "2026-11-30T17:35:41.240449+00:00",
+  "updated": "2026-12-02T00:34:55.359529+00:00",
   "items": [
     {
-      "name": "irkless",
+      "name": "cdk-rsx-collections",
+      "version": "0.1.0",
+      "description": "Owner-scoped persistent collections for Nyxus and Hylix",
+      "url": "https://crates.io/crates/cdk-rsx-collections",
+      "created_at": "2026-12-02T00:34:37.571544Z"
+    },
+    {
+      "name": "united-kingdom-national-insurance-number",
+      "version": "0.1.0",
+      "description": "Validate the National Insurance Number (NINO) of United Kingdom: format, embedded date and check digit where published.",
+      "url": "https://crates.io/crates/united-kingdom-national-insurance-number",
+      "created_at": "2026-12-02T00:33:06.175504Z"
+    },
+    {
+      "name": "usagi-object",
+      "version": "0.6.0",
+      "description": "Unreal Engine 2 objects' properties and values: class layouts, default properties and their text",
+      "url": "https://crates.io/crates/usagi-object",
+      "created_at": "2026-12-02T00:31:43.524530Z"
+    },
+    {
+      "name": "sashiko-linux-notes-7-3",
+      "version": "0.1.0",
+      "description": "Bundled Linux 7.3 code notes for Sashiko",
+      "url": "https://crates.io/crates/sashiko-linux-notes-7-3",
+      "created_at": "2026-12-02T00:27:42.813452Z"
+    },
+    {
+      "name": "sashiko-linux-notes-6-18",
+      "version": "0.1.0",
+      "description": "Bundled Linux 6.18 code notes for Sashiko",
+      "url": "https://crates.io/crates/sashiko-linux-notes-6-18",
+      "created_at": "2026-12-02T00:27:33.707702Z"
+    },
+    {
+      "name": "sashiko-notes-pack",
+      "version": "0.1.0",
+      "description": "Build-time packer and runtime unpacker for bundled Sashiko code-notes crates",
+      "url": "https://crates.io/crates/sashiko-notes-pack",
+      "created_at": "2026-12-02T00:27:24.653201Z"
+    },
+    {
+      "name": "axion-turso",
+      "version": "0.0.5",
+      "description": "Turso Database (v0.7.2) driver plugin for Axion",
+      "url": "https://crates.io/crates/axion-turso",
+      "created_at": "2026-12-02T00:26:07.914646Z"
+    },
+    {
+      "name": "cdk-rsx-candid",
+      "version": "0.10.38",
+      "description": "Candid is an interface description language (IDL) for interacting with canisters running on the Internet Computer.",
+      "url": "https://crates.io/crates/cdk-rsx-candid",
+      "created_at": "2026-12-02T00:24:32.176680Z"
+    },
+    {
+      "name": "axion-surrealql",
+      "version": "0.0.5",
+      "description": "SurrealDB 4.0.1 (SurrealQL) driver plugin for Axion",
+      "url": "https://crates.io/crates/axion-surrealql",
+      "created_at": "2026-12-02T00:21:29.588451Z"
+    },
+    {
+      "name": "axion-sqlite",
+      "version": "0.0.5",
+      "description": "SQLite driver plugin for Axion",
+      "url": "https://crates.io/crates/axion-sqlite",
+      "created_at": "2026-12-02T00:21:29.033797Z"
+    },
+    {
+      "name": "axion-server",
+      "version": "0.0.5",
+      "description": "Driver-agnostic Axum HTTP runtime, matchit router, and OpenAPI/Scalar/Swagger/ReDoc docs for Axion",
+      "url": "https://crates.io/crates/axion-server",
+      "created_at": "2026-12-02T00:21:28.567701Z"
+    },
+    {
+      "name": "axion-postgres",
+      "version": "0.0.5",
+      "description": "PostgreSQL driver plugin for Axion",
+      "url": "https://crates.io/crates/axion-postgres",
+      "created_at": "2026-12-02T00:21:28.022444Z"
+    },
+    {
+      "name": "axion-macros",
+      "version": "0.0.5",
+      "description": "Procedural macros for Axion (#[axion_authorizer], #[axion_context], #[derive(AxionResource)])",
+      "url": "https://crates.io/crates/axion-macros",
+      "created_at": "2026-12-02T00:21:26.872969Z"
+    },
+    {
+      "name": "cdk-rsx-wasm",
+      "version": "0.1.0",
+      "description": "Host tools for preparing and validating CDK RSX canister artifacts",
+      "url": "https://crates.io/crates/cdk-rsx-wasm",
+      "created_at": "2026-12-02T00:14:27.665784Z"
+    },
+    {
+      "name": "ukrayina-rnokpp",
+      "version": "0.1.0",
+      "description": "Validate the Taxpayer Registration Card Number (RNOKPP) of Ukraine: format, embedded date and check digit where published.",
+      "url": "https://crates.io/crates/ukrayina-rnokpp",
+      "created_at": "2026-12-02T00:10:59.739242Z"
+    },
+    {
+      "name": "cdk-rsx-executor",
+      "version": "0.1.0",
+      "description": "Async executor for CDK RSX canisters",
+      "url": "https://crates.io/crates/cdk-rsx-executor",
+      "created_at": "2026-12-02T00:04:23.586820Z"
+    },
+    {
+      "name": "laravel-rust-tauri",
+      "version": "0.0.1",
+      "description": "Build native desktop applications with Laravel for Rust and Tauri v2: single-binary Rust server + OS WebView, native windows, tray, menus, dialogs, notifications, and Laravel DI/events integration.",
+      "url": "https://crates.io/crates/laravel-rust-tauri",
+      "created_at": "2026-12-02T00:04:13.432697Z"
+    },
+    {
+      "name": "psbt-guard",
+      "version": "0.0.1",
+      "description": "Verify a PSBT against your wallet before signing it. no_std, for Bitcoin signers.",
+      "url": "https://crates.io/crates/psbt-guard",
+      "created_at": "2026-12-02T00:01:48.625599Z"
+    },
+    {
+      "name": "turkiye-tc-kimlik-numarasi",
+      "version": "0.1.0",
+      "description": "Validate the Turkish Republic Identity Number of Turkey: format, embedded date and check digit where published.",
+      "url": "https://crates.io/crates/turkiye-tc-kimlik-numarasi",
+      "created_at": "2026-12-01T23:59:53.396465Z"
+    },
+    {
+      "name": "xynthex-cli",
+      "version": "0.1.0",
+      "description": "The `xynthex` command: replay, resim, serve and registry.",
+      "url": "https://crates.io/crates/xynthex-cli",
+      "created_at": "2026-12-01T23:56:01.273973Z"
+    },
+    {
+      "name": "cdk-rsx-engine-nyxus",
+      "version": "0.1.0",
+      "description": "Retained heap engine for CDK RSX",
+      "url": "https://crates.io/crates/cdk-rsx-engine-nyxus",
+      "created_at": "2026-12-01T23:54:20.005822Z"
+    },
+    {
+      "name": "codetrotter_aoc_solutions",
+      "version": "0.10.0",
+      "description": "Advent of Code Solutions",
+      "url": "https://crates.io/crates/codetrotter_aoc_solutions",
+      "created_at": "2026-12-01T23:54:11.481736Z"
+    },
+    {
+      "name": "pawsh",
+      "version": "0.1.0",
+      "description": "A cat-themed idle clicker for your shell",
+      "url": "https://crates.io/crates/pawsh",
+      "created_at": "2026-12-01T23:49:08.124659Z"
+    },
+    {
+      "name": "tuaisceart-eireann-health-and-care-number",
+      "version": "0.1.0",
+      "description": "Validate the Health and Care (H&C) Number of Tuaisceart Eireann: format, embedded date and check digit where published.",
+      "url": "https://crates.io/crates/tuaisceart-eireann-health-and-care-number",
+      "created_at": "2026-12-01T23:48:48.660344Z"
+    },
+    {
+      "name": "plumb-lang",
+      "version": "0.0.1",
+      "description": "Top-down verifier for physical correspondence, observational constraints, and explicit assumption lineage",
+      "url": "https://crates.io/crates/plumb-lang",
+      "created_at": "2026-12-01T23:46:13.864734Z"
+    },
+    {
+      "name": "php-dates",
       "version": "0.2.0",
-      "description": "Desktop-class GTD task manager for the terminal: a fullscreen TUI todo list, action list and project manager",
-      "url": "https://crates.io/crates/irkless",
-      "created_at": "2026-11-30T17:31:49.885737Z"
+      "description": "PHP date() patterns for Rust: strict createFromFormat-style parsing, a pattern resolution contract and a Day.js export, with no framework dependency",
+      "url": "https://crates.io/crates/php-dates",
+      "created_at": "2026-12-01T23:45:58.812791Z"
     },
     {
-      "name": "zero-rs-jmap",
-      "version": "0.2.0",
-      "description": "zero-rs: the JMAP core envelope as a binding over the HTTP request model.",
-      "url": "https://crates.io/crates/zero-rs-jmap",
-      "created_at": "2026-11-30T17:31:14.779765Z"
-    },
-    {
-      "name": "uast-machine",
+      "name": "xynthex-bench",
       "version": "0.1.0",
-      "description": "Machine code decoded into the uast machine dialect: CPUs through Capstone and yaxpeax, WebAssembly, SPIR-V, DXBC, LLVM bitcode, SASS, AMDGPU",
-      "url": "https://crates.io/crates/uast-machine",
-      "created_at": "2026-11-30T17:29:31.378757Z"
+      "description": "The reference benchmark harness: the baseline roster, its points, the baseline runs configuration and benchmark group, and the result table.",
+      "url": "https://crates.io/crates/xynthex-bench",
+      "created_at": "2026-12-01T23:45:46.662283Z"
     },
     {
-      "name": "quadraui-lua",
-      "version": "0.13.0",
-      "description": "Embeddable Lua 5.4/5.3/LuaJIT binding over the quadraui widget kind registry. A Rust host owns the event loop, the window and the placement; Lua scripts only build descriptors (validated against the derived wire schema) and receive the registry's typed events through per-widget callbacks. Depends on quadraui and quadraui-binding-core only -- no per-kind code.",
-      "url": "https://crates.io/crates/quadraui-lua",
-      "created_at": "2026-11-30T17:25:06.881182Z"
-    },
-    {
-      "name": "quadraui-binding-core",
-      "version": "0.13.0",
-      "description": "Language-neutral interaction wiring (hit testing, semantic event synthesis, text-input/drag controllers, the retained descriptor model, the event -> hit -> semantic -> render engine, and render->frame assembly) shared by every native quadraui binding. Carries no language-specific dependency -- a binding crate (quadraui-py today, quadraui-node next) supplies only descriptor decode and a callback boundary around this engine.",
-      "url": "https://crates.io/crates/quadraui-binding-core",
-      "created_at": "2026-11-30T17:24:05.981205Z"
-    },
-    {
-      "name": "zero-rs-io",
-      "version": "0.2.0",
-      "description": "zero-rs: the only layer that touches the disk and the clock, with a simulated backend that injects crashes and faults.",
-      "url": "https://crates.io/crates/zero-rs-io",
-      "created_at": "2026-11-30T17:21:17.373386Z"
-    },
-    {
-      "name": "uast-geo",
+      "name": "cdk-rsx-engine-hylix",
       "version": "0.1.0",
-      "description": "Geospatial formats (GeoJSON, WKT, WKB, shapefiles, KML, GPX, GML, WKT CRS, GeoTIFF and more) read into a lossless uast tree and Simple Features geometry",
-      "url": "https://crates.io/crates/uast-geo",
-      "created_at": "2026-11-30T17:19:31.359551Z"
+      "description": "Encoded stable-memory engine for CDK RSX",
+      "url": "https://crates.io/crates/cdk-rsx-engine-hylix",
+      "created_at": "2026-12-01T23:44:14.286016Z"
     },
     {
-      "name": "uast-deps",
-      "version": "0.1.0",
-      "description": "A non-executing depot_tools DEPS frontend: lossless syntax trees and gclient-compatible declarative evaluation",
-      "url": "https://crates.io/crates/uast-deps",
-      "created_at": "2026-11-30T17:19:07.186267Z"
+      "name": "fusion-stack-laravel-rust",
+      "version": "0.2.1",
+      "description": "Fusion Stack for Laravel for Rust: versioned, documented JSON APIs with standard errors",
+      "url": "https://crates.io/crates/fusion-stack-laravel-rust",
+      "created_at": "2026-12-01T23:41:56.837951Z"
     },
     {
-      "name": "uast-contents",
-      "version": "0.1.0",
-      "description": "Reads the languages inside string literals, docstrings and comments (regex, JSON, XML, SQL, format strings, prose) for the uast tree-sitter bridge",
-      "url": "https://crates.io/crates/uast-contents",
-      "created_at": "2026-11-30T17:19:04.569701Z"
-    },
-    {
-      "name": "uast-chumsky",
-      "version": "0.1.0",
-      "description": "A textual notation for uast values and spine trees, parsed with chumsky",
-      "url": "https://crates.io/crates/uast-chumsky",
-      "created_at": "2026-11-30T17:19:01.396446Z"
-    },
-    {
-      "name": "uast-cad",
-      "version": "0.1.0",
-      "description": "STEP (ISO 10303-21: AP203, AP214, AP242, IFC) and IGES files read losslessly into a uast tree, with STEP instance references resolved",
-      "url": "https://crates.io/crates/uast-cad",
-      "created_at": "2026-11-30T17:18:53.787677Z"
-    },
-    {
-      "name": "uast-asm",
-      "version": "0.1.0",
-      "description": "Assembly text read losslessly into the uast machine dialect: GNU syntax for any instruction set; Intel, NASM and MASM for x86; WAT, SPIR-V, fxc",
-      "url": "https://crates.io/crates/uast-asm",
-      "created_at": "2026-11-30T17:18:51.294026Z"
-    },
-    {
-      "name": "zero-rs-h3",
-      "version": "0.2.0",
-      "description": "zero-rs: the HTTP/3 carrier.",
-      "url": "https://crates.io/crates/zero-rs-h3",
-      "created_at": "2026-11-30T17:11:15.481344Z"
-    },
-    {
-      "name": "migemo",
-      "version": "0.1.0",
-      "description": "Generate regular expressions that match Japanese text from romaji queries (a Rust port of C/Migemo)",
-      "url": "https://crates.io/crates/migemo",
-      "created_at": "2026-11-30T17:10:07.119319Z"
-    },
-    {
-      "name": "kog",
-      "version": "0.1.0",
-      "description": "K\u014dgnitara local cognitive dashboard and knowledge format",
-      "url": "https://crates.io/crates/kog",
-      "created_at": "2026-11-30T17:08:31.539868Z"
-    },
-    {
-      "name": "hypergraph-rs",
-      "version": "0.3.0",
-      "description": "Hypergraphs for Rust: a port of XGI built on rustworkx-core, with a value on every membership",
-      "url": "https://crates.io/crates/hypergraph-rs",
-      "created_at": "2026-11-30T17:05:51.907041Z"
-    },
-    {
-      "name": "gptguid",
-      "version": "0.1.0",
-      "description": "Lookup table and helpers for GPT partition type GUIDs, including the Discoverable Partitions Specification",
-      "url": "https://crates.io/crates/gptguid",
-      "created_at": "2026-11-30T17:05:19.538587Z"
-    },
-    {
-      "name": "gardawg",
-      "version": "0.4.7",
-      "description": "Unified deterministic AI code guardrails, physical-layer link analyzer & chaos/impairment proxy",
-      "url": "https://crates.io/crates/gardawg",
-      "created_at": "2026-11-30T17:03:20.313705Z"
-    },
-    {
-      "name": "zero-rs-h2",
-      "version": "0.2.0",
-      "description": "zero-rs: the HTTP/2 carrier.",
-      "url": "https://crates.io/crates/zero-rs-h2",
-      "created_at": "2026-11-30T17:01:14.721964Z"
-    },
-    {
-      "name": "rstu_config",
-      "version": "0.0.13",
-      "description": "Configuration types for rstu.",
-      "url": "https://crates.io/crates/rstu_config",
-      "created_at": "2026-11-30T16:53:36.640Z"
-    },
-    {
-      "name": "zero-rs-h1",
-      "version": "0.2.0",
-      "description": "zero-rs: the HTTP/1.1 carrier.",
-      "url": "https://crates.io/crates/zero-rs-h1",
-      "created_at": "2026-11-30T16:51:16.223897Z"
-    },
-    {
-      "name": "spock_trace",
-      "version": "0.2.0",
-      "description": "Record a run of your system as a trace, and check it against its spock spec in a test",
-      "url": "https://crates.io/crates/spock_trace",
-      "created_at": "2026-11-30T16:51:09.510284Z"
-    },
-    {
-      "name": "spock_report",
-      "version": "0.2.0",
-      "description": "What spock prints for people: a check's report, a trace's, and the values and errors in them",
-      "url": "https://crates.io/crates/spock_report",
-      "created_at": "2026-11-30T16:51:05.319719Z"
-    },
-    {
-      "name": "fsmanifest",
-      "version": "0.1.0",
-      "description": "Generates and checks UAPI.16 file manifests",
-      "url": "https://crates.io/crates/fsmanifest",
-      "created_at": "2026-11-30T16:49:21.847376Z"
-    },
-    {
-      "name": "uapi16",
-      "version": "0.1.0",
-      "description": "Reading, checking and writing UAPI.16 file manifests",
-      "url": "https://crates.io/crates/uapi16",
-      "created_at": "2026-11-30T16:49:18.418200Z"
-    },
-    {
-      "name": "compositron",
-      "version": "0.0.1-alpha.1",
-      "description": "High-Performance All-In-One Data Analysis Toolkit for Multi-Technique Positron Annihiliation Spectroscopy",
-      "url": "https://crates.io/crates/compositron",
-      "created_at": "2026-11-30T16:46:19.282648Z"
-    },
-    {
-      "name": "atom-rs",
-      "version": "0.1.8",
-      "description": "A cycle-accurate Acorn Atom emulator (learning project)",
-      "url": "https://crates.io/crates/atom-rs",
-      "created_at": "2026-11-30T16:42:44.185223Z"
-    },
-    {
-      "name": "amanecer",
-      "version": "0.0.0",
-      "description": "Name reserved for amanecer, a tool that recovers data from damaged or deleted disk containers. The program is published at the repository.",
-      "url": "https://crates.io/crates/amanecer",
-      "created_at": "2026-11-30T16:42:00.567964Z"
-    },
-    {
-      "name": "zero-rs-http",
-      "version": "0.2.0",
-      "description": "zero-rs: the HTTP request model and the interfaces between HTTP framing, request handling and bindings.",
-      "url": "https://crates.io/crates/zero-rs-http",
-      "created_at": "2026-11-30T16:41:14.147643Z"
-    },
-    {
-      "name": "npk-student-grpc",
-      "version": "0.1.1",
-      "description": "Shared gRPC client infrastructure for NPK Student App",
-      "url": "https://crates.io/crates/npk-student-grpc",
-      "created_at": "2026-11-30T16:37:50.978766Z"
+      "name": "verctl-release",
+      "version": "0.8.6-rc.18",
+      "description": "Release planning, publishing, gating, assets, packslip, and verification for verctl",
+      "url": "https://crates.io/crates/verctl-release",
+      "created_at": "2026-12-01T23:37:55.728508Z"
     }
   ]
 }
