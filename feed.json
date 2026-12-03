@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-02T00:34:55.359529+00:00",
+  "updated": "2026-12-03T05:46:27.201226+00:00",
   "items": [
     {
-      "name": "cdk-rsx-collections",
+      "name": "lunaferra-package",
       "version": "0.1.0",
-      "description": "Owner-scoped persistent collections for Nyxus and Hylix",
-      "url": "https://crates.io/crates/cdk-rsx-collections",
-      "created_at": "2026-12-02T00:34:37.571544Z"
+      "description": "Lunaferra's package manifests, lock files, config files, versions, dependency resolver, and module graph.",
+      "url": "https://crates.io/crates/lunaferra-package",
+      "created_at": "2026-12-03T05:44:09.488067Z"
     },
     {
-      "name": "united-kingdom-national-insurance-number",
-      "version": "0.1.0",
-      "description": "Validate the National Insurance Number (NINO) of United Kingdom: format, embedded date and check digit where published.",
-      "url": "https://crates.io/crates/united-kingdom-national-insurance-number",
-      "created_at": "2026-12-02T00:33:06.175504Z"
+      "name": "jitpomi-google-cloud-iam-v1",
+      "version": "1.13.0",
+      "description": "JITPOMI-maintained compatibility build of google-cloud-iam-v1 for DogRS.",
+      "url": "https://crates.io/crates/jitpomi-google-cloud-iam-v1",
+      "created_at": "2026-12-03T05:41:35.060337Z"
     },
     {
-      "name": "usagi-object",
-      "version": "0.6.0",
-      "description": "Unreal Engine 2 objects' properties and values: class layouts, default properties and their text",
-      "url": "https://crates.io/crates/usagi-object",
-      "created_at": "2026-12-02T00:31:43.524530Z"
-    },
-    {
-      "name": "sashiko-linux-notes-7-3",
-      "version": "0.1.0",
-      "description": "Bundled Linux 7.3 code notes for Sashiko",
-      "url": "https://crates.io/crates/sashiko-linux-notes-7-3",
-      "created_at": "2026-12-02T00:27:42.813452Z"
-    },
-    {
-      "name": "sashiko-linux-notes-6-18",
-      "version": "0.1.0",
-      "description": "Bundled Linux 6.18 code notes for Sashiko",
-      "url": "https://crates.io/crates/sashiko-linux-notes-6-18",
-      "created_at": "2026-12-02T00:27:33.707702Z"
-    },
-    {
-      "name": "sashiko-notes-pack",
-      "version": "0.1.0",
-      "description": "Build-time packer and runtime unpacker for bundled Sashiko code-notes crates",
-      "url": "https://crates.io/crates/sashiko-notes-pack",
-      "created_at": "2026-12-02T00:27:24.653201Z"
-    },
-    {
-      "name": "axion-turso",
-      "version": "0.0.5",
-      "description": "Turso Database (v0.7.2) driver plugin for Axion",
-      "url": "https://crates.io/crates/axion-turso",
-      "created_at": "2026-12-02T00:26:07.914646Z"
-    },
-    {
-      "name": "cdk-rsx-candid",
-      "version": "0.10.38",
-      "description": "Candid is an interface description language (IDL) for interacting with canisters running on the Internet Computer.",
-      "url": "https://crates.io/crates/cdk-rsx-candid",
-      "created_at": "2026-12-02T00:24:32.176680Z"
-    },
-    {
-      "name": "axion-surrealql",
-      "version": "0.0.5",
-      "description": "SurrealDB 4.0.1 (SurrealQL) driver plugin for Axion",
-      "url": "https://crates.io/crates/axion-surrealql",
-      "created_at": "2026-12-02T00:21:29.588451Z"
-    },
-    {
-      "name": "axion-sqlite",
-      "version": "0.0.5",
-      "description": "SQLite driver plugin for Axion",
-      "url": "https://crates.io/crates/axion-sqlite",
-      "created_at": "2026-12-02T00:21:29.033797Z"
-    },
-    {
-      "name": "axion-server",
-      "version": "0.0.5",
-      "description": "Driver-agnostic Axum HTTP runtime, matchit router, and OpenAPI/Scalar/Swagger/ReDoc docs for Axion",
-      "url": "https://crates.io/crates/axion-server",
-      "created_at": "2026-12-02T00:21:28.567701Z"
-    },
-    {
-      "name": "axion-postgres",
-      "version": "0.0.5",
-      "description": "PostgreSQL driver plugin for Axion",
-      "url": "https://crates.io/crates/axion-postgres",
-      "created_at": "2026-12-02T00:21:28.022444Z"
-    },
-    {
-      "name": "axion-macros",
-      "version": "0.0.5",
-      "description": "Procedural macros for Axion (#[axion_authorizer], #[axion_context], #[derive(AxionResource)])",
-      "url": "https://crates.io/crates/axion-macros",
-      "created_at": "2026-12-02T00:21:26.872969Z"
-    },
-    {
-      "name": "cdk-rsx-wasm",
-      "version": "0.1.0",
-      "description": "Host tools for preparing and validating CDK RSX canister artifacts",
-      "url": "https://crates.io/crates/cdk-rsx-wasm",
-      "created_at": "2026-12-02T00:14:27.665784Z"
-    },
-    {
-      "name": "ukrayina-rnokpp",
-      "version": "0.1.0",
-      "description": "Validate the Taxpayer Registration Card Number (RNOKPP) of Ukraine: format, embedded date and check digit where published.",
-      "url": "https://crates.io/crates/ukrayina-rnokpp",
-      "created_at": "2026-12-02T00:10:59.739242Z"
-    },
-    {
-      "name": "cdk-rsx-executor",
-      "version": "0.1.0",
-      "description": "Async executor for CDK RSX canisters",
-      "url": "https://crates.io/crates/cdk-rsx-executor",
-      "created_at": "2026-12-02T00:04:23.586820Z"
-    },
-    {
-      "name": "laravel-rust-tauri",
+      "name": "horo",
       "version": "0.0.1",
-      "description": "Build native desktop applications with Laravel for Rust and Tauri v2: single-binary Rust server + OS WebView, native windows, tray, menus, dialogs, notifications, and Laravel DI/events integration.",
-      "url": "https://crates.io/crates/laravel-rust-tauri",
-      "created_at": "2026-12-02T00:04:13.432697Z"
+      "description": "Local-first personal agent harness and daemon",
+      "url": "https://crates.io/crates/horo",
+      "created_at": "2026-12-03T05:41:34.688920Z"
     },
     {
-      "name": "psbt-guard",
-      "version": "0.0.1",
-      "description": "Verify a PSBT against your wallet before signing it. no_std, for Bitcoin signers.",
-      "url": "https://crates.io/crates/psbt-guard",
-      "created_at": "2026-12-02T00:01:48.625599Z"
+      "name": "configguard-cli",
+      "version": "0.1.2",
+      "description": "ConfigGuard command line: detect, explain, remediate and verify configuration secrets.",
+      "url": "https://crates.io/crates/configguard-cli",
+      "created_at": "2026-12-03T05:39:05.051570Z"
     },
     {
-      "name": "turkiye-tc-kimlik-numarasi",
-      "version": "0.1.0",
-      "description": "Validate the Turkish Republic Identity Number of Turkey: format, embedded date and check digit where published.",
-      "url": "https://crates.io/crates/turkiye-tc-kimlik-numarasi",
-      "created_at": "2026-12-01T23:59:53.396465Z"
-    },
-    {
-      "name": "xynthex-cli",
-      "version": "0.1.0",
-      "description": "The `xynthex` command: replay, resim, serve and registry.",
-      "url": "https://crates.io/crates/xynthex-cli",
-      "created_at": "2026-12-01T23:56:01.273973Z"
-    },
-    {
-      "name": "cdk-rsx-engine-nyxus",
-      "version": "0.1.0",
-      "description": "Retained heap engine for CDK RSX",
-      "url": "https://crates.io/crates/cdk-rsx-engine-nyxus",
-      "created_at": "2026-12-01T23:54:20.005822Z"
-    },
-    {
-      "name": "codetrotter_aoc_solutions",
-      "version": "0.10.0",
-      "description": "Advent of Code Solutions",
-      "url": "https://crates.io/crates/codetrotter_aoc_solutions",
-      "created_at": "2026-12-01T23:54:11.481736Z"
-    },
-    {
-      "name": "pawsh",
-      "version": "0.1.0",
-      "description": "A cat-themed idle clicker for your shell",
-      "url": "https://crates.io/crates/pawsh",
-      "created_at": "2026-12-01T23:49:08.124659Z"
-    },
-    {
-      "name": "tuaisceart-eireann-health-and-care-number",
-      "version": "0.1.0",
-      "description": "Validate the Health and Care (H&C) Number of Tuaisceart Eireann: format, embedded date and check digit where published.",
-      "url": "https://crates.io/crates/tuaisceart-eireann-health-and-care-number",
-      "created_at": "2026-12-01T23:48:48.660344Z"
-    },
-    {
-      "name": "plumb-lang",
-      "version": "0.0.1",
-      "description": "Top-down verifier for physical correspondence, observational constraints, and explicit assumption lineage",
-      "url": "https://crates.io/crates/plumb-lang",
-      "created_at": "2026-12-01T23:46:13.864734Z"
-    },
-    {
-      "name": "php-dates",
-      "version": "0.2.0",
-      "description": "PHP date() patterns for Rust: strict createFromFormat-style parsing, a pattern resolution contract and a Day.js export, with no framework dependency",
-      "url": "https://crates.io/crates/php-dates",
-      "created_at": "2026-12-01T23:45:58.812791Z"
-    },
-    {
-      "name": "xynthex-bench",
-      "version": "0.1.0",
-      "description": "The reference benchmark harness: the baseline roster, its points, the baseline runs configuration and benchmark group, and the result table.",
-      "url": "https://crates.io/crates/xynthex-bench",
-      "created_at": "2026-12-01T23:45:46.662283Z"
-    },
-    {
-      "name": "cdk-rsx-engine-hylix",
-      "version": "0.1.0",
-      "description": "Encoded stable-memory engine for CDK RSX",
-      "url": "https://crates.io/crates/cdk-rsx-engine-hylix",
-      "created_at": "2026-12-01T23:44:14.286016Z"
-    },
-    {
-      "name": "fusion-stack-laravel-rust",
+      "name": "coco-disk",
       "version": "0.2.1",
-      "description": "Fusion Stack for Laravel for Rust: versioned, documented JSON APIs with standard errors",
-      "url": "https://crates.io/crates/fusion-stack-laravel-rust",
-      "created_at": "2026-12-01T23:41:56.837951Z"
+      "description": "Read and write TRS-80 Color Computer and Dragon disk images (DSK, JVC, VDK, DMK, SDF) and their file systems (RS-DOS, OS-9, DragonDOS)",
+      "url": "https://crates.io/crates/coco-disk",
+      "created_at": "2026-12-03T05:37:25.445047Z"
     },
     {
-      "name": "verctl-release",
-      "version": "0.8.6-rc.18",
-      "description": "Release planning, publishing, gating, assets, packslip, and verification for verctl",
-      "url": "https://crates.io/crates/verctl-release",
-      "created_at": "2026-12-01T23:37:55.728508Z"
+      "name": "kodecs-srt",
+      "version": "0.1.0",
+      "description": "Sans-io SRT (Secure Reliable Transport) in live mode: handshake, ARQ, TSBPD, and statistics",
+      "url": "https://crates.io/crates/kodecs-srt",
+      "created_at": "2026-12-03T05:34:59.790110Z"
+    },
+    {
+      "name": "lunaferra-math",
+      "version": "0.1.0",
+      "description": "Floating-point math functions for Lunaferra, with the same bits on every target.",
+      "url": "https://crates.io/crates/lunaferra-math",
+      "created_at": "2026-12-03T05:33:51.784207Z"
+    },
+    {
+      "name": "jitpomi-google-cloud-type",
+      "version": "1.6.0",
+      "description": "JITPOMI-maintained compatibility build of google-cloud-type for DogRS.",
+      "url": "https://crates.io/crates/jitpomi-google-cloud-type",
+      "created_at": "2026-12-03T05:31:34.278439Z"
+    },
+    {
+      "name": "configguard-lsp",
+      "version": "0.1.2",
+      "description": "ConfigGuard language server: diagnostics, hover and code actions over the core engine.",
+      "url": "https://crates.io/crates/configguard-lsp",
+      "created_at": "2026-12-03T05:28:40.935381Z"
+    },
+    {
+      "name": "femtocut",
+      "version": "0.2.0",
+      "description": "Small, fast linear SVM for dense data (dual coordinate descent) with warm-start incremental updates",
+      "url": "https://crates.io/crates/femtocut",
+      "created_at": "2026-12-03T05:23:52.202739Z"
+    },
+    {
+      "name": "lunaferra-lsp",
+      "version": "0.1.0",
+      "description": "The language server of Lunaferra, a scripting language derived from Lua 5.5.",
+      "url": "https://crates.io/crates/lunaferra-lsp",
+      "created_at": "2026-12-03T05:23:31.404944Z"
+    },
+    {
+      "name": "weft-xpointer",
+      "version": "0.2.1",
+      "description": "XPointer: the framework's shorthand and scheme-based pointers, the element() and xmlns() schemes, and the xpointer() scheme on weft's XPath 3.1.",
+      "url": "https://crates.io/crates/weft-xpointer",
+      "created_at": "2026-12-03T05:23:12.443415Z"
+    },
+    {
+      "name": "jitpomi-google-cloud-gax-internal",
+      "version": "0.7.22",
+      "description": "JITPOMI-maintained compatibility build of google-cloud-gax-internal for DogRS.",
+      "url": "https://crates.io/crates/jitpomi-google-cloud-gax-internal",
+      "created_at": "2026-12-03T05:21:35.432807Z"
+    },
+    {
+      "name": "winterbaume-lambda-vm",
+      "version": "0.1.0",
+      "description": "Runs Lambda functions for winterbaume in libkrun microVMs booted from the stock AWS Lambda base images",
+      "url": "https://crates.io/crates/winterbaume-lambda-vm",
+      "created_at": "2026-12-03T05:19:12.123583Z"
+    },
+    {
+      "name": "configguard-core",
+      "version": "0.1.2",
+      "description": "ConfigGuard engine: orchestration, capability gate, scan/plan/apply/verify and reporting.",
+      "url": "https://crates.io/crates/configguard-core",
+      "created_at": "2026-12-03T05:18:22.046489Z"
+    },
+    {
+      "name": "neko-maid",
+      "version": "0.1.0",
+      "description": "A hot-reloadable, HTML/CSS-inspired UI templating language for Bevy.",
+      "url": "https://crates.io/crates/neko-maid",
+      "created_at": "2026-12-03T05:17:41.362639Z"
+    },
+    {
+      "name": "lunaferra-lint",
+      "version": "0.1.0",
+      "description": "The lint rules of Lunaferra, a scripting language derived from Lua 5.5.",
+      "url": "https://crates.io/crates/lunaferra-lint",
+      "created_at": "2026-12-03T05:13:16.609149Z"
+    },
+    {
+      "name": "weft-xpath-ffi",
+      "version": "0.2.1",
+      "description": "XPath 3.1 for Swift and Kotlin through uniffi: compile an expression once, evaluate it from any thread over parsed documents to typed results, W3C error codes and host functions.",
+      "url": "https://crates.io/crates/weft-xpath-ffi",
+      "created_at": "2026-12-03T05:13:12.406902Z"
+    },
+    {
+      "name": "jitpomi-google-cloud-api",
+      "version": "1.8.0",
+      "description": "JITPOMI-maintained compatibility build of google-cloud-api for DogRS.",
+      "url": "https://crates.io/crates/jitpomi-google-cloud-api",
+      "created_at": "2026-12-03T05:11:34.863378Z"
+    },
+    {
+      "name": "configguard-remediation",
+      "version": "0.1.2",
+      "description": "ConfigGuard remediation: lifecycle classification, secret generation, planning and redacted diffs.",
+      "url": "https://crates.io/crates/configguard-remediation",
+      "created_at": "2026-12-03T05:08:03.370572Z"
+    },
+    {
+      "name": "weft-xml",
+      "version": "0.2.1",
+      "description": "XPath 3.1, XQuery 3.1 and XSLT 3.0 in Rust: a command and the libraries under it, tested on the W3C suites",
+      "url": "https://crates.io/crates/weft-xml",
+      "created_at": "2026-12-03T05:03:09.217759Z"
+    },
+    {
+      "name": "lunaferra-json",
+      "version": "0.1.0",
+      "description": "JSON values, parser, and writer for Lunaferra, with the message framing of the Language Server and Debug Adapter Protocols.",
+      "url": "https://crates.io/crates/lunaferra-json",
+      "created_at": "2026-12-03T05:03:01.031042Z"
+    },
+    {
+      "name": "laravel-permission-role-rust",
+      "version": "0.1.0",
+      "description": "Roles and permissions for Laravel for Rust applications.",
+      "url": "https://crates.io/crates/laravel-permission-role-rust",
+      "created_at": "2026-12-03T05:02:48.230209Z"
+    },
+    {
+      "name": "jitpomi-google-cloud-auth",
+      "version": "1.19.0",
+      "description": "JITPOMI-maintained compatibility build of google-cloud-auth for DogRS.",
+      "url": "https://crates.io/crates/jitpomi-google-cloud-auth",
+      "created_at": "2026-12-03T05:01:35.393402Z"
+    },
+    {
+      "name": "configguard-adapters",
+      "version": "0.1.2",
+      "description": "ConfigGuard I/O adapters: filesystem, processes, Docker/OCI, secret providers, storage.",
+      "url": "https://crates.io/crates/configguard-adapters",
+      "created_at": "2026-12-03T04:57:52.356736Z"
+    },
+    {
+      "name": "bare-shim-kvm",
+      "version": "0.1.7",
+      "description": "Native Linux /dev/kvm bare-metal micro-VM shim for runbare",
+      "url": "https://crates.io/crates/bare-shim-kvm",
+      "created_at": "2026-12-03T04:54:14.471738Z"
+    },
+    {
+      "name": "weft-xforms",
+      "version": "0.2.1",
+      "description": "The XForms processing model over a compiled form, on weft's XPath, and the frames of an SVG scene.",
+      "url": "https://crates.io/crates/weft-xforms",
+      "created_at": "2026-12-03T04:53:09.100480Z"
+    },
+    {
+      "name": "lunaferra-jit",
+      "version": "0.1.0",
+      "description": "The just-in-time compiler of Lunaferra, for x86-64 and AArch64.",
+      "url": "https://crates.io/crates/lunaferra-jit",
+      "created_at": "2026-12-03T04:52:45.631184Z"
+    },
+    {
+      "name": "jitpomi-google-cloud-gax",
+      "version": "1.15.0",
+      "description": "JITPOMI-maintained compatibility build of google-cloud-gax for DogRS.",
+      "url": "https://crates.io/crates/jitpomi-google-cloud-gax",
+      "created_at": "2026-12-03T04:51:34.480160Z"
+    },
+    {
+      "name": "isis-report-lib",
+      "version": "0.1.0",
+      "description": "Tabular reports with hierarchical layouts: HTML, PDF, XLSX, CSV and plain text",
+      "url": "https://crates.io/crates/isis-report-lib",
+      "created_at": "2026-12-03T04:51:10.826696Z"
     }
   ]
 }
