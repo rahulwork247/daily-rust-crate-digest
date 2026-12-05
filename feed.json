@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-04T06:28:33.895963+00:00",
+  "updated": "2026-12-05T14:48:43.460446+00:00",
   "items": [
     {
-      "name": "gpt_image2",
-      "version": "0.1.0",
-      "description": "Prompt toolkit and website helper for GPT Image 2, a free AI image generator and photo editor (https://gpt-image2.net/)",
-      "url": "https://crates.io/crates/gpt_image2",
-      "created_at": "2026-12-04T06:27:26.264635Z"
+      "name": "clarypt-egress",
+      "version": "0.0.1",
+      "description": "Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder.",
+      "url": "https://crates.io/crates/clarypt-egress",
+      "created_at": "2026-12-05T14:47:50.364504Z"
     },
     {
-      "name": "envoy-jwt-authz",
+      "name": "clarypt-net",
+      "version": "0.0.1",
+      "description": "Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder.",
+      "url": "https://crates.io/crates/clarypt-net",
+      "created_at": "2026-12-05T14:47:47.712723Z"
+    },
+    {
+      "name": "clarypt-tls",
+      "version": "0.0.1",
+      "description": "Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder.",
+      "url": "https://crates.io/crates/clarypt-tls",
+      "created_at": "2026-12-05T14:47:44.496213Z"
+    },
+    {
+      "name": "clarypt-core",
+      "version": "0.0.1",
+      "description": "Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder.",
+      "url": "https://crates.io/crates/clarypt-core",
+      "created_at": "2026-12-05T14:47:41.221935Z"
+    },
+    {
+      "name": "clarypt",
+      "version": "0.0.1",
+      "description": "Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder.",
+      "url": "https://crates.io/crates/clarypt",
+      "created_at": "2026-12-05T14:47:38.007416Z"
+    },
+    {
+      "name": "oxidems",
       "version": "0.2.0",
-      "description": "Envoy ext_authz service verifying JWTs, including ML-DSA-65 post-quantum signatures",
-      "url": "https://crates.io/crates/envoy-jwt-authz",
-      "created_at": "2026-12-04T06:25:59.764091Z"
+      "description": "Spectral clustering and SIRIUS-style annotation for mass spectrometry",
+      "url": "https://crates.io/crates/oxidems",
+      "created_at": "2026-12-05T14:47:04.220425Z"
     },
     {
-      "name": "cortexa-aws-arc-region-switch",
+      "name": "cortexa-aws-chime-sdk-messaging",
       "version": "0.1.0",
-      "description": "AWS ARC-REGION-SWITCH service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-arc-region-switch",
-      "created_at": "2026-12-04T06:25:52.976658Z"
+      "description": "AWS CHIME-SDK-MESSAGING service client and resource abstractions for cortexa-rust-aws.",
+      "url": "https://crates.io/crates/cortexa-aws-chime-sdk-messaging",
+      "created_at": "2026-12-05T14:45:51.620024Z"
     },
     {
-      "name": "capyshield-pq",
+      "name": "meetrs",
       "version": "0.3.0",
-      "description": "Post-quantum readiness from observed TLS traffic: classify, probe, CBOM",
-      "url": "https://crates.io/crates/capyshield-pq",
-      "created_at": "2026-12-04T06:25:02.426728Z"
+      "description": "Terminal meeting recorder: captures mic + system audio, chunked on natural pauses",
+      "url": "https://crates.io/crates/meetrs",
+      "created_at": "2026-12-05T14:42:25.350901Z"
     },
     {
-      "name": "moonproof-session",
-      "version": "0.2.1",
-      "description": "Shared session helpers used by the moonproof CLI and console: keystore unlock, network resolution, wallet sync, contract-arg encoding, sentinels.",
-      "url": "https://crates.io/crates/moonproof-session",
-      "created_at": "2026-12-04T06:24:51.270621Z"
-    },
-    {
-      "name": "kargo-build-cli",
-      "version": "0.7.0",
-      "description": "Kargo CLI binary: command-line interface for the Kargo Kotlin build tool",
-      "url": "https://crates.io/crates/kargo-build-cli",
-      "created_at": "2026-12-04T06:22:59.526899Z"
-    },
-    {
-      "name": "zap-guru",
+      "name": "laravel-heroicons",
       "version": "0.1.0",
-      "description": "Uber Zap-style structured logging for Rust - typed fields, levels, JSON and console encoders, base fields, sampling and an in-memory sink for tests. Zero dependencies.",
-      "url": "https://crates.io/crates/zap-guru",
-      "created_at": "2026-12-04T06:22:50.100873Z"
+      "description": "Heroicons for Laravel Rust views: all 1,288 icons embedded, rendered with the svg() template function",
+      "url": "https://crates.io/crates/laravel-heroicons",
+      "created_at": "2026-12-05T14:42:19.680977Z"
     },
     {
-      "name": "tailwind-typed",
-      "version": "0.1.1",
-      "description": "Tailwind v4 classes verified at build time against your Tailwind setup",
-      "url": "https://crates.io/crates/tailwind-typed",
-      "created_at": "2026-12-04T06:19:43.536388Z"
-    },
-    {
-      "name": "tailwind-typed-macros",
-      "version": "0.1.1",
-      "description": "Proc macros for tailwind-typed",
-      "url": "https://crates.io/crates/tailwind-typed-macros",
-      "created_at": "2026-12-04T06:19:41.945172Z"
-    },
-    {
-      "name": "cargo-tw",
-      "version": "0.1.1",
-      "description": "cargo tw: manifest, fmt, inline and dead-class tools for tailwind-typed",
-      "url": "https://crates.io/crates/cargo-tw",
-      "created_at": "2026-12-04T06:19:40.904130Z"
-    },
-    {
-      "name": "tailwind-typed-core",
-      "version": "0.1.1",
-      "description": "Manifest model and class checker behind the tailwind-typed `tw!` macro",
-      "url": "https://crates.io/crates/tailwind-typed-core",
-      "created_at": "2026-12-04T06:19:38.460168Z"
-    },
-    {
-      "name": "blenderesque_transform_gizmos",
+      "name": "laravel-icons",
       "version": "0.1.0",
-      "description": "Blender-like transform gizmos for the bevy game engine",
-      "url": "https://crates.io/crates/blenderesque_transform_gizmos",
-      "created_at": "2026-12-04T06:18:31.280932Z"
+      "description": "SVG icons for Laravel Rust views: icon sets, default classes and attributes, and an svg() template function",
+      "url": "https://crates.io/crates/laravel-icons",
+      "created_at": "2026-12-05T14:42:17.884470Z"
     },
     {
-      "name": "rustcanvas-cli",
+      "name": "hazard3-cli",
       "version": "0.1.0",
-      "description": "The `rustcanvas` command: scaffold, build and run rustcanvas apps for iOS and Android (scriptable, --json).",
-      "url": "https://crates.io/crates/rustcanvas-cli",
-      "created_at": "2026-12-04T06:15:53.039842Z"
+      "description": "Project generator for the Hazard3 embedded Rust ecosystem.",
+      "url": "https://crates.io/crates/hazard3-cli",
+      "created_at": "2026-12-05T14:41:50.440724Z"
     },
     {
-      "name": "cortexa-aws-appsync",
+      "name": "bald-wasm-names",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-wasm-names",
+      "created_at": "2026-12-05T14:39:58.743327Z"
+    },
+    {
+      "name": "sagax-jit",
       "version": "0.1.0",
-      "description": "AWS APPSYNC service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-appsync",
-      "created_at": "2026-12-04T06:15:46.650926Z"
+      "description": "SAGAX: Cranelift native compilation tier, helper table, relocation/trap checker, code tags, and executable memory loader",
+      "url": "https://crates.io/crates/sagax-jit",
+      "created_at": "2026-12-05T14:39:50.515547Z"
     },
     {
-      "name": "rustcanvas",
+      "name": "cortexa-aws-chime-sdk-meetings",
       "version": "0.1.0",
-      "description": "Write the whole app UI once in Rust; each platform host is one thin canvas view.",
-      "url": "https://crates.io/crates/rustcanvas",
-      "created_at": "2026-12-04T06:15:39.085213Z"
+      "description": "AWS CHIME-SDK-MEETINGS service client and resource abstractions for cortexa-rust-aws.",
+      "url": "https://crates.io/crates/cortexa-aws-chime-sdk-meetings",
+      "created_at": "2026-12-05T14:35:49.591390Z"
     },
     {
-      "name": "moonproof-witness-adapters",
-      "version": "0.2.1",
-      "description": "Witness backends for the IR-driven runtime: in-process constants and child-process JSON-stdio scripts.",
-      "url": "https://crates.io/crates/moonproof-witness-adapters",
-      "created_at": "2026-12-04T06:14:52.153952Z"
+      "name": "bald-wasm-binary",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-wasm-binary",
+      "created_at": "2026-12-05T14:29:59.018181Z"
     },
     {
-      "name": "tc_sm2",
+      "name": "devdoctor-cli",
+      "version": "0.1.2",
+      "description": "Local-first developer environment diagnostics CLI.",
+      "url": "https://crates.io/crates/devdoctor-cli",
+      "created_at": "2026-12-05T14:29:50.121179Z"
+    },
+    {
+      "name": "sagax-vm",
       "version": "0.1.0",
-      "description": "SM2 public-key cryptography of GM/T 0003 after Bouncy Castle: encryption, key exchange and signatures over tc_ec_key keys.",
-      "url": "https://crates.io/crates/tc_sm2",
-      "created_at": "2026-12-04T06:13:48.309687Z"
+      "description": "SAGAX: Platform-independent register bytecode, verifier, lowerer, vectorized interpreter, blocking spill operators, and resumable effect driver",
+      "url": "https://crates.io/crates/sagax-vm",
+      "created_at": "2026-12-05T14:29:03.604560Z"
     },
     {
-      "name": "anvil-md",
+      "name": "sagax-simd",
       "version": "0.1.0",
-      "description": "ANVIL, the fenced-block UI language an agent writes mid-answer: a total parser and the stamp a host sends back. Zero dependencies.",
-      "url": "https://crates.io/crates/anvil-md",
-      "created_at": "2026-12-04T06:13:43.882847Z"
+      "description": "SAGAX: Per-CPU-tier hand-written SIMD primitives shared by the interpreter and native tier",
+      "url": "https://crates.io/crates/sagax-simd",
+      "created_at": "2026-12-05T14:29:01.056974Z"
     },
     {
-      "name": "kargo-build-ops",
-      "version": "0.7.0",
-      "description": "High-level operations wiring CLI commands to core subsystems: build, run, test, add, remove, publish, package, audit, etc.",
-      "url": "https://crates.io/crates/kargo-build-ops",
-      "created_at": "2026-12-04T06:12:21.959760Z"
-    },
-    {
-      "name": "xnihilo-implicit-magic-sys",
-      "version": "0.0.0",
-      "description": "Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com",
-      "url": "https://crates.io/crates/xnihilo-implicit-magic-sys",
-      "created_at": "2026-12-04T06:09:20.055058Z"
-    },
-    {
-      "name": "cortexa-aws-appstream",
+      "name": "sagax-plan",
       "version": "0.1.0",
-      "description": "AWS APPSTREAM service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-appstream",
-      "created_at": "2026-12-04T06:05:50.487618Z"
+      "description": "SAGAX: Typed query plans, canonical zero-copy plan builder, plan keys, type checker, and reference evaluator",
+      "url": "https://crates.io/crates/sagax-plan",
+      "created_at": "2026-12-05T14:29:00.254502Z"
     },
     {
-      "name": "moonproof-wallet-server",
-      "version": "0.2.1",
-      "description": "HTTP wallet host for Moonproof \u2014 exposes a continuously-synced Midnight wallet to web services",
-      "url": "https://crates.io/crates/moonproof-wallet-server",
-      "created_at": "2026-12-04T06:04:51.724135Z"
-    },
-    {
-      "name": "gizmo-rs-cli",
-      "version": "0.1.1",
-      "description": "CLI tool for Gizmo native desktop application framework",
-      "url": "https://crates.io/crates/gizmo-rs-cli",
-      "created_at": "2026-12-04T06:03:45.345341Z"
-    },
-    {
-      "name": "gizmo-rs",
+      "name": "sagax-data",
       "version": "0.1.0",
-      "description": "Native desktop application framework in pure Rust",
-      "url": "https://crates.io/crates/gizmo-rs",
-      "created_at": "2026-12-04T06:02:42.492108Z"
+      "description": "SAGAX: String views, validity bitmaps, selection vectors, row layouts, column batches, and normalized sort keys",
+      "url": "https://crates.io/crates/sagax-data",
+      "created_at": "2026-12-05T14:28:59.553965Z"
     },
     {
-      "name": "kargo-build-resolver",
-      "version": "0.7.0",
-      "description": "Dependency resolution engine: Maven-compatible nearest-wins algorithm, transitive deps, scope propagation, lockfile management",
-      "url": "https://crates.io/crates/kargo-build-resolver",
-      "created_at": "2026-12-04T06:01:42.478784Z"
-    },
-    {
-      "name": "gizmo-rs-bundler",
+      "name": "sagax-core",
       "version": "0.1.0",
-      "description": "Cross-platform bundler for Gizmo native desktop applications",
-      "url": "https://crates.io/crates/gizmo-rs-bundler",
-      "created_at": "2026-12-04T06:01:41.289877Z"
+      "description": "SAGAX: Core types, error enum, and host plug traits for the sagax query engine",
+      "url": "https://crates.io/crates/sagax-core",
+      "created_at": "2026-12-05T14:28:57.346131Z"
     },
     {
-      "name": "gizmo-rs-core",
+      "name": "archbook",
       "version": "0.1.0",
-      "description": "Core data structures for Gizmo native desktop application framework",
-      "url": "https://crates.io/crates/gizmo-rs-core",
-      "created_at": "2026-12-04T06:01:26.586764Z"
+      "description": "Mirrors a crate's module folders as mdBook chapters that include each folder's README, and flags READMEs whose code changed",
+      "url": "https://crates.io/crates/archbook",
+      "created_at": "2026-12-05T14:28:14.672727Z"
     },
     {
-      "name": "xnihilo-implicit-magic",
-      "version": "0.0.0",
-      "description": "Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com",
-      "url": "https://crates.io/crates/xnihilo-implicit-magic",
-      "created_at": "2026-12-04T06:01:21.712969Z"
-    },
-    {
-      "name": "hostbound",
+      "name": "laravel-uuid",
       "version": "0.1.0",
-      "description": "Run untrusted WebAssembly on Wasmtime with a validated policy, one shared memory budget for guest and host allocations, and a hostile-guest audit suite.",
-      "url": "https://crates.io/crates/hostbound",
-      "created_at": "2026-12-04T05:55:58.260553Z"
+      "description": "OzSuite: UUIDs for Laravel Rust, a port of webpatser/laravel-uuid: versions 1, 3, 4, 5, 6, 7 and 8, binary and SQL Server GUID storage, a validation rule and model key helpers",
+      "url": "https://crates.io/crates/laravel-uuid",
+      "created_at": "2026-12-05T14:27:15.116671Z"
     },
     {
-      "name": "cortexa-aws-apprunner",
+      "name": "cortexa-aws-chime-sdk-media-pipelines",
       "version": "0.1.0",
-      "description": "AWS APPRUNNER service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-apprunner",
-      "created_at": "2026-12-04T05:55:48.938925Z"
+      "description": "AWS CHIME-SDK-MEDIA-PIPELINES service client and resource abstractions for cortexa-rust-aws.",
+      "url": "https://crates.io/crates/cortexa-aws-chime-sdk-media-pipelines",
+      "created_at": "2026-12-05T14:25:50.145592Z"
+    },
+    {
+      "name": "laravel-fastexcel",
+      "version": "0.1.0",
+      "description": "OzSuite: fast Excel import and export for Laravel Rust: xlsx, csv and ods, streaming rows, multiple sheets, styles and download responses",
+      "url": "https://crates.io/crates/laravel-fastexcel",
+      "created_at": "2026-12-05T14:25:29.445149Z"
+    },
+    {
+      "name": "nclex",
+      "version": "0.1.0",
+      "description": "Lossless, dialect-aware lexer for CNC (G-code) programs with exact decimal values",
+      "url": "https://crates.io/crates/nclex",
+      "created_at": "2026-12-05T14:25:00.616922Z"
+    },
+    {
+      "name": "laravel-localized-routes",
+      "version": "0.1.0",
+      "description": "OzSuite: Locale URL prefixes, translated routes, language selector helpers and session/cookie redirects for Laravel Rust, a port of mcamara/laravel-localization",
+      "url": "https://crates.io/crates/laravel-localized-routes",
+      "created_at": "2026-12-05T14:21:12.902442Z"
+    },
+    {
+      "name": "laravel-fcm",
+      "version": "0.1.0",
+      "description": "OzSuite: Firebase Cloud Messaging (FCM HTTP v1) push notification channel for Laravel Rust, with a framework-independent client",
+      "url": "https://crates.io/crates/laravel-fcm",
+      "created_at": "2026-12-05T14:20:14.178645Z"
+    },
+    {
+      "name": "bald-symbol-pattern",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-symbol-pattern",
+      "created_at": "2026-12-05T14:19:59.547479Z"
+    },
+    {
+      "name": "pspdec",
+      "version": "0.1.0",
+      "description": "Pure-Rust decryption crate for PSOne Classics / PSP PGD/AMCTRL containers, legacy DES DOCUMENT.DAT, and DATA.PSAR encrypted sections",
+      "url": "https://crates.io/crates/pspdec",
+      "created_at": "2026-12-05T14:19:35.278084Z"
     }
   ]
 }
