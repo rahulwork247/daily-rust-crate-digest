@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-05T14:48:43.460446+00:00",
+  "updated": "2026-12-06T14:46:56.749541+00:00",
   "items": [
     {
-      "name": "clarypt-egress",
-      "version": "0.0.1",
-      "description": "Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder.",
-      "url": "https://crates.io/crates/clarypt-egress",
-      "created_at": "2026-12-05T14:47:50.364504Z"
-    },
-    {
-      "name": "clarypt-net",
-      "version": "0.0.1",
-      "description": "Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder.",
-      "url": "https://crates.io/crates/clarypt-net",
-      "created_at": "2026-12-05T14:47:47.712723Z"
-    },
-    {
-      "name": "clarypt-tls",
-      "version": "0.0.1",
-      "description": "Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder.",
-      "url": "https://crates.io/crates/clarypt-tls",
-      "created_at": "2026-12-05T14:47:44.496213Z"
-    },
-    {
-      "name": "clarypt-core",
-      "version": "0.0.1",
-      "description": "Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder.",
-      "url": "https://crates.io/crates/clarypt-core",
-      "created_at": "2026-12-05T14:47:41.221935Z"
-    },
-    {
-      "name": "clarypt",
-      "version": "0.0.1",
-      "description": "Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder.",
-      "url": "https://crates.io/crates/clarypt",
-      "created_at": "2026-12-05T14:47:38.007416Z"
-    },
-    {
-      "name": "oxidems",
-      "version": "0.2.0",
-      "description": "Spectral clustering and SIRIUS-style annotation for mass spectrometry",
-      "url": "https://crates.io/crates/oxidems",
-      "created_at": "2026-12-05T14:47:04.220425Z"
-    },
-    {
-      "name": "cortexa-aws-chime-sdk-messaging",
+      "name": "cortexa-aws-dsql",
       "version": "0.1.0",
-      "description": "AWS CHIME-SDK-MESSAGING service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-chime-sdk-messaging",
-      "created_at": "2026-12-05T14:45:51.620024Z"
+      "description": "AWS DSQL service client and resource abstractions for cortexa-rust-aws.",
+      "url": "https://crates.io/crates/cortexa-aws-dsql",
+      "created_at": "2026-12-06T14:45:45.807938Z"
     },
     {
-      "name": "meetrs",
+      "name": "laravel-rusty",
+      "version": "1.0.0",
+      "description": "A minimal Laravel Rust application skeleton and developer CLI",
+      "url": "https://crates.io/crates/laravel-rusty",
+      "created_at": "2026-12-06T14:42:42.970812Z"
+    },
+    {
+      "name": "clapshim",
+      "version": "0.1.0",
+      "description": "Instant native Rust clap frontend & shell-completion shim for any Python CLI (powered by clinspector)",
+      "url": "https://crates.io/crates/clapshim",
+      "created_at": "2026-12-06T14:41:18.762183Z"
+    },
+    {
+      "name": "bald-macho-copy-shape",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-macho-copy-shape",
+      "created_at": "2026-12-06T14:40:00.072512Z"
+    },
+    {
+      "name": "vf_input-res",
+      "version": "0.1.0",
+      "description": "Built-in translations of vf_input's key, button and axis names, and of vf_input-bindings and vf_input-macro (14 languages)",
+      "url": "https://crates.io/crates/vf_input-res",
+      "created_at": "2026-12-06T14:39:25.870238Z"
+    },
+    {
+      "name": "cortexa-aws-drs",
+      "version": "0.1.0",
+      "description": "AWS DRS service client and resource abstractions for cortexa-rust-aws.",
+      "url": "https://crates.io/crates/cortexa-aws-drs",
+      "created_at": "2026-12-06T14:35:49.769252Z"
+    },
+    {
+      "name": "openjoc-cli",
+      "version": "0.21.1",
+      "description": "Research-grade E-AC-3 JOC metadata and reconstruction-basis decoder",
+      "url": "https://crates.io/crates/openjoc-cli",
+      "created_at": "2026-12-06T14:34:50.632590Z"
+    },
+    {
+      "name": "mopenzl-macros",
+      "version": "0.0.1",
+      "description": "Placeholder for the procedural macros of mopenzl; use mopenzl's `serde` feature instead",
+      "url": "https://crates.io/crates/mopenzl-macros",
+      "created_at": "2026-12-06T14:34:36.963116Z"
+    },
+    {
+      "name": "nimuo-skia-safe",
+      "version": "0.158.0",
+      "description": "Safe Skia Bindings for Rust",
+      "url": "https://crates.io/crates/nimuo-skia-safe",
+      "created_at": "2026-12-06T14:34:14.865037Z"
+    },
+    {
+      "name": "deployport-corelib",
+      "version": "0.1.1",
+      "description": "Deployport core library package and the signing v1 request signer",
+      "url": "https://crates.io/crates/deployport-corelib",
+      "created_at": "2026-12-06T14:34:14.231972Z"
+    },
+    {
+      "name": "boltz-hono",
+      "version": "0.1.0",
+      "description": "Small, fast web framework on standard HTTP types: five interchangeable routers (RegExp, Trie, Smart, Linear, Pattern), a shared per-request Context, onion middleware and helpers; runtime-agnostic",
+      "url": "https://crates.io/crates/boltz-hono",
+      "created_at": "2026-12-06T14:34:06.220912Z"
+    },
+    {
+      "name": "specular-runtime",
+      "version": "0.1.1",
+      "description": "Runtime for clients generated by the specular compiler",
+      "url": "https://crates.io/crates/specular-runtime",
+      "created_at": "2026-12-06T14:33:45.120349Z"
+    },
+    {
+      "name": "boltz-hono-macros",
+      "version": "0.1.0",
+      "description": "JSX-style `jsx!` markup macro and `#[component]` attribute for boltz-hono",
+      "url": "https://crates.io/crates/boltz-hono-macros",
+      "created_at": "2026-12-06T14:33:39.824914Z"
+    },
+    {
+      "name": "coxswain-plugin",
+      "version": "2.39.0",
+      "description": "Write Coxswain plugins in Rust: the contract's bindings, a file handle with Read and Seek, and builders that keep within the host's limits",
+      "url": "https://crates.io/crates/coxswain-plugin",
+      "created_at": "2026-12-06T14:32:11.880905Z"
+    },
+    {
+      "name": "vf_localizer",
+      "version": "0.1.0",
+      "description": "Localization: translated strings from JSON, TOML or YAML files with fallbacks, placeholders, plurals, numbers and dates",
+      "url": "https://crates.io/crates/vf_localizer",
+      "created_at": "2026-12-06T14:31:19.976401Z"
+    },
+    {
+      "name": "vf_localizer-yaml",
+      "version": "0.1.0",
+      "description": "YAML resource files for the vf_localizer crate",
+      "url": "https://crates.io/crates/vf_localizer-yaml",
+      "created_at": "2026-12-06T14:31:17.416590Z"
+    },
+    {
+      "name": "vf_localizer-toml",
+      "version": "0.1.0",
+      "description": "TOML resource files for the vf_localizer crate",
+      "url": "https://crates.io/crates/vf_localizer-toml",
+      "created_at": "2026-12-06T14:31:17.111827Z"
+    },
+    {
+      "name": "vf_localizer-json",
+      "version": "0.1.0",
+      "description": "JSON resource files for the vf_localizer crate",
+      "url": "https://crates.io/crates/vf_localizer-json",
+      "created_at": "2026-12-06T14:31:16.527317Z"
+    },
+    {
+      "name": "vf_localizer-parser",
+      "version": "0.1.0",
+      "description": "Parser trait for the resource file formats of the vf_localizer crate",
+      "url": "https://crates.io/crates/vf_localizer-parser",
+      "created_at": "2026-12-06T14:31:14.526866Z"
+    },
+    {
+      "name": "bald-macho-chained",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-macho-chained",
+      "created_at": "2026-12-06T14:29:59.076486Z"
+    },
+    {
+      "name": "wasmnest-os-contract",
+      "version": "0.1.0",
+      "description": "WasmNest OS \u80fd\u529b\u5951\u7ea6\u623f\uff08\u526a\u8d34\u677f / \u901a\u77e5\uff1b\u53ea\u6301 WIT \u5951\u7ea6\uff0c\u96f6\u5b9e\u73b0\uff09\u2014 \u53cc\u7aef host-clipboard \u4e0e host-notify \u7684\u552f\u4e00\u771f\u6e90\u3002\u4e24\u57df\u540c\u5c5e\u300c\u53cc\u7aef\u540c\u529f\u80fd\u3001\u5171\u4eab\u5f15\u64ce\u4e3a\u96f6\u300d\u7684 OS \u9762\u80fd\u529b\uff0c\u540c\u53d8\u66f4\u539f\u56e0 / \u540c\u53d1\u5e03\u8282\u594f / \u65e0 feature \u5206\u53c9\uff0c\u6545\u5408\u4f4f\u4e00\u4e2a crate\uff1b\u6bcf\u4e2a\u57df\u4ecd\u662f\u72ec\u7acb WIT \u5305\uff08wasmnest:clipboard@0.0.1 / wasmnest:notify@0.0.1\uff09\uff0c\u7248\u672c\u5404\u81ea bump",
+      "url": "https://crates.io/crates/wasmnest-os-contract",
+      "created_at": "2026-12-06T14:29:38.955986Z"
+    },
+    {
+      "name": "harsync",
       "version": "0.3.0",
-      "description": "Terminal meeting recorder: captures mic + system audio, chunked on natural pauses",
-      "url": "https://crates.io/crates/meetrs",
-      "created_at": "2026-12-05T14:42:25.350901Z"
+      "description": "One desired state for every AI coding harness: sync skills, global instructions, MCP servers, accounts and bundles",
+      "url": "https://crates.io/crates/harsync",
+      "created_at": "2026-12-06T14:28:02.872616Z"
     },
     {
-      "name": "laravel-heroicons",
+      "name": "harsync-core",
+      "version": "0.3.0",
+      "description": "Core configuration, harness registry, planning and sync engine behind harsync",
+      "url": "https://crates.io/crates/harsync-core",
+      "created_at": "2026-12-06T14:27:59.231903Z"
+    },
+    {
+      "name": "cortexa-aws-docdb-elastic",
       "version": "0.1.0",
-      "description": "Heroicons for Laravel Rust views: all 1,288 icons embedded, rendered with the svg() template function",
-      "url": "https://crates.io/crates/laravel-heroicons",
-      "created_at": "2026-12-05T14:42:19.680977Z"
+      "description": "AWS DOCDB-ELASTIC service client and resource abstractions for cortexa-rust-aws.",
+      "url": "https://crates.io/crates/cortexa-aws-docdb-elastic",
+      "created_at": "2026-12-06T14:25:36.200535Z"
     },
     {
-      "name": "laravel-icons",
+      "name": "omnifob",
+      "version": "0.21.1",
+      "description": "One sign-in for every cloud: short-lived credentials for AWS, Google Cloud, Azure, Cloudflare and more",
+      "url": "https://crates.io/crates/omnifob",
+      "created_at": "2026-12-06T14:25:00.055420Z"
+    },
+    {
+      "name": "songbird-process-env",
+      "version": "0.2.1",
+      "description": "Safe process environment overlay (zero unsafe) for Songbird mesh / Nest Atomic networking",
+      "url": "https://crates.io/crates/songbird-process-env",
+      "created_at": "2026-12-06T14:24:53.746552Z"
+    },
+    {
+      "name": "vf_device",
       "version": "0.1.0",
-      "description": "SVG icons for Laravel Rust views: icon sets, default classes and attributes, and an svg() template function",
-      "url": "https://crates.io/crates/laravel-icons",
-      "created_at": "2026-12-05T14:42:17.884470Z"
+      "description": "Device ids shared by vf_input, vf_audio and other device crates: per-connection and stable ids, per-device event filtering",
+      "url": "https://crates.io/crates/vf_device",
+      "created_at": "2026-12-06T14:24:52.218140Z"
     },
     {
-      "name": "hazard3-cli",
-      "version": "0.1.0",
-      "description": "Project generator for the Hazard3 embedded Rust ecosystem.",
-      "url": "https://crates.io/crates/hazard3-cli",
-      "created_at": "2026-12-05T14:41:50.440724Z"
+      "name": "omnifob-core",
+      "version": "0.21.1",
+      "description": "Providers, configuration and keychain storage behind the omnifob command line",
+      "url": "https://crates.io/crates/omnifob-core",
+      "created_at": "2026-12-06T14:24:52.146906Z"
     },
     {
-      "name": "bald-wasm-names",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-wasm-names",
-      "created_at": "2026-12-05T14:39:58.743327Z"
+      "name": "openjoc-render-scene",
+      "version": "0.21.1",
+      "description": "Portable explicit render-scene loading and transactional binaural rendering",
+      "url": "https://crates.io/crates/openjoc-render-scene",
+      "created_at": "2026-12-06T14:24:43.069168Z"
     },
     {
-      "name": "sagax-jit",
-      "version": "0.1.0",
-      "description": "SAGAX: Cranelift native compilation tier, helper table, relocation/trap checker, code tags, and executable memory loader",
-      "url": "https://crates.io/crates/sagax-jit",
-      "created_at": "2026-12-05T14:39:50.515547Z"
-    },
-    {
-      "name": "cortexa-aws-chime-sdk-meetings",
-      "version": "0.1.0",
-      "description": "AWS CHIME-SDK-MEETINGS service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-chime-sdk-meetings",
-      "created_at": "2026-12-05T14:35:49.591390Z"
-    },
-    {
-      "name": "bald-wasm-binary",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-wasm-binary",
-      "created_at": "2026-12-05T14:29:59.018181Z"
-    },
-    {
-      "name": "devdoctor-cli",
-      "version": "0.1.2",
-      "description": "Local-first developer environment diagnostics CLI.",
-      "url": "https://crates.io/crates/devdoctor-cli",
-      "created_at": "2026-12-05T14:29:50.121179Z"
-    },
-    {
-      "name": "sagax-vm",
-      "version": "0.1.0",
-      "description": "SAGAX: Platform-independent register bytecode, verifier, lowerer, vectorized interpreter, blocking spill operators, and resumable effect driver",
-      "url": "https://crates.io/crates/sagax-vm",
-      "created_at": "2026-12-05T14:29:03.604560Z"
-    },
-    {
-      "name": "sagax-simd",
-      "version": "0.1.0",
-      "description": "SAGAX: Per-CPU-tier hand-written SIMD primitives shared by the interpreter and native tier",
-      "url": "https://crates.io/crates/sagax-simd",
-      "created_at": "2026-12-05T14:29:01.056974Z"
-    },
-    {
-      "name": "sagax-plan",
-      "version": "0.1.0",
-      "description": "SAGAX: Typed query plans, canonical zero-copy plan builder, plan keys, type checker, and reference evaluator",
-      "url": "https://crates.io/crates/sagax-plan",
-      "created_at": "2026-12-05T14:29:00.254502Z"
-    },
-    {
-      "name": "sagax-data",
-      "version": "0.1.0",
-      "description": "SAGAX: String views, validity bitmaps, selection vectors, row layouts, column batches, and normalized sort keys",
-      "url": "https://crates.io/crates/sagax-data",
-      "created_at": "2026-12-05T14:28:59.553965Z"
-    },
-    {
-      "name": "sagax-core",
-      "version": "0.1.0",
-      "description": "SAGAX: Core types, error enum, and host plug traits for the sagax query engine",
-      "url": "https://crates.io/crates/sagax-core",
-      "created_at": "2026-12-05T14:28:57.346131Z"
-    },
-    {
-      "name": "archbook",
-      "version": "0.1.0",
-      "description": "Mirrors a crate's module folders as mdBook chapters that include each folder's README, and flags READMEs whose code changed",
-      "url": "https://crates.io/crates/archbook",
-      "created_at": "2026-12-05T14:28:14.672727Z"
-    },
-    {
-      "name": "laravel-uuid",
-      "version": "0.1.0",
-      "description": "OzSuite: UUIDs for Laravel Rust, a port of webpatser/laravel-uuid: versions 1, 3, 4, 5, 6, 7 and 8, binary and SQL Server GUID storage, a validation rule and model key helpers",
-      "url": "https://crates.io/crates/laravel-uuid",
-      "created_at": "2026-12-05T14:27:15.116671Z"
-    },
-    {
-      "name": "cortexa-aws-chime-sdk-media-pipelines",
-      "version": "0.1.0",
-      "description": "AWS CHIME-SDK-MEDIA-PIPELINES service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-chime-sdk-media-pipelines",
-      "created_at": "2026-12-05T14:25:50.145592Z"
-    },
-    {
-      "name": "laravel-fastexcel",
-      "version": "0.1.0",
-      "description": "OzSuite: fast Excel import and export for Laravel Rust: xlsx, csv and ods, streaming rows, multiple sheets, styles and download responses",
-      "url": "https://crates.io/crates/laravel-fastexcel",
-      "created_at": "2026-12-05T14:25:29.445149Z"
-    },
-    {
-      "name": "nclex",
-      "version": "0.1.0",
-      "description": "Lossless, dialect-aware lexer for CNC (G-code) programs with exact decimal values",
-      "url": "https://crates.io/crates/nclex",
-      "created_at": "2026-12-05T14:25:00.616922Z"
-    },
-    {
-      "name": "laravel-localized-routes",
-      "version": "0.1.0",
-      "description": "OzSuite: Locale URL prefixes, translated routes, language selector helpers and session/cookie redirects for Laravel Rust, a port of mcamara/laravel-localization",
-      "url": "https://crates.io/crates/laravel-localized-routes",
-      "created_at": "2026-12-05T14:21:12.902442Z"
-    },
-    {
-      "name": "laravel-fcm",
-      "version": "0.1.0",
-      "description": "OzSuite: Firebase Cloud Messaging (FCM HTTP v1) push notification channel for Laravel Rust, with a framework-independent client",
-      "url": "https://crates.io/crates/laravel-fcm",
-      "created_at": "2026-12-05T14:20:14.178645Z"
-    },
-    {
-      "name": "bald-symbol-pattern",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-symbol-pattern",
-      "created_at": "2026-12-05T14:19:59.547479Z"
-    },
-    {
-      "name": "pspdec",
-      "version": "0.1.0",
-      "description": "Pure-Rust decryption crate for PSOne Classics / PSP PGD/AMCTRL containers, legacy DES DOCUMENT.DAT, and DATA.PSAR encrypted sections",
-      "url": "https://crates.io/crates/pspdec",
-      "created_at": "2026-12-05T14:19:35.278084Z"
+      "name": "nimuo-skia-wgpu",
+      "version": "0.158.0",
+      "description": "Runs Skia's Graphite Dawn backend on the wgpu crate",
+      "url": "https://crates.io/crates/nimuo-skia-wgpu",
+      "created_at": "2026-12-06T14:22:16.507081Z"
     }
   ]
 }
