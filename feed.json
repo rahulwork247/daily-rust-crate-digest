@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-07T17:43:00.788119+00:00",
+  "updated": "2026-12-08T17:19:15.340718+00:00",
   "items": [
     {
-      "name": "oxi-ssl-ocsp",
-      "version": "0.1.0-alpha.2",
-      "description": "OCSP (RFC 6960) for oxi-ssl: requests, responses signed with every key type, post-quantum included, responder checks, and status",
-      "url": "https://crates.io/crates/oxi-ssl-ocsp",
-      "created_at": "2026-12-07T17:38:49.739450Z"
-    },
-    {
-      "name": "cogzilla-tiff",
-      "version": "0.15.0",
-      "description": "Zero-unsafe Cloud Optimized GeoTIFF (COG), BigTIFF, GeoKeys, GCP, RPC metadata parser, and GeoTIFF/COG writer",
-      "url": "https://crates.io/crates/cogzilla-tiff",
-      "created_at": "2026-12-07T17:38:15.523686Z"
-    },
-    {
-      "name": "cortexa-aws-marketplace-discovery",
+      "name": "vexrs-store-redis",
       "version": "0.1.0",
-      "description": "AWS MARKETPLACE-DISCOVERY service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-marketplace-discovery",
-      "created_at": "2026-12-07T17:35:42.479819Z"
+      "description": "Optional shared Redis backend for Vexrs: IdempotencyStore, RateLimiter, RoleCache, and ReplayGuard",
+      "url": "https://crates.io/crates/vexrs-store-redis",
+      "created_at": "2026-12-08T17:17:58.237748Z"
     },
     {
-      "name": "cogzilla-pmtiles",
-      "version": "0.15.0",
-      "description": "Pure-Rust, IO-free PMTiles v3 parser, Hilbert curve mapper, directory decoder, and writer",
-      "url": "https://crates.io/crates/cogzilla-pmtiles",
-      "created_at": "2026-12-07T17:28:18.754175Z"
+      "name": "weitzman",
+      "version": "0.4.0",
+      "description": "Order model and tool calls and stop early using Weitzman's Pandora's Box reservation prices",
+      "url": "https://crates.io/crates/weitzman",
+      "created_at": "2026-12-08T17:17:02.989385Z"
     },
     {
-      "name": "cortexa-aws-marketplace-deployment",
+      "name": "cortexa-aws-rds-data",
       "version": "0.1.0",
-      "description": "AWS MARKETPLACE-DEPLOYMENT service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-marketplace-deployment",
-      "created_at": "2026-12-07T17:25:43.797452Z"
+      "description": "AWS RDS-DATA service client and resource abstractions for cortexa-rust-aws.",
+      "url": "https://crates.io/crates/cortexa-aws-rds-data",
+      "created_at": "2026-12-08T17:15:44.891272Z"
     },
     {
-      "name": "cogzilla-parquet",
-      "version": "0.15.0",
-      "description": "Minimal pure-Rust ranged Apache Parquet reader for Kerchunk reference stores and STAC-GeoParquet catalogs",
-      "url": "https://crates.io/crates/cogzilla-parquet",
-      "created_at": "2026-12-07T17:18:18.798323Z"
+      "name": "pigou",
+      "version": "0.4.0",
+      "description": "Prevent 429 retry storms across AI agent fleets using priority admission and dynamic congestion pricing",
+      "url": "https://crates.io/crates/pigou",
+      "created_at": "2026-12-08T17:14:58.955912Z"
     },
     {
-      "name": "cortexa-aws-marketplace-commerce-analytics",
+      "name": "tisket-cli",
       "version": "0.1.0",
-      "description": "AWS MARKETPLACE-COMMERCE-ANALYTICS service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-marketplace-commerce-analytics",
-      "created_at": "2026-12-07T17:15:41.581657Z"
+      "description": "Command-line client for Tisket (tisket.com): sign in, list your projects, read tickets and files.",
+      "url": "https://crates.io/crates/tisket-cli",
+      "created_at": "2026-12-08T17:14:50.636480Z"
     },
     {
-      "name": "termquarium",
+      "name": "jeffersongoncalves-laravel-rust-dub",
       "version": "0.1.0",
-      "description": "A small, living ASCII aquarium for your terminal: fish that grow, breed, hunt and die, with water chemistry, day/night cycles and optional sound",
-      "url": "https://crates.io/crates/termquarium",
-      "created_at": "2026-12-07T17:14:16.548545Z"
+      "description": "Dub.co API client for Laravel for Rust: short links (create, list, info, update, delete, bulk) and click analytics by country and device",
+      "url": "https://crates.io/crates/jeffersongoncalves-laravel-rust-dub",
+      "created_at": "2026-12-08T17:14:23.432088Z"
     },
     {
-      "name": "aprumo",
-      "version": "0.0.1",
-      "description": "Primitives-first framework for business systems: Objects, Links, Events, Runs, Blobs and Cedar policies, built so code stays in shape as it grows.",
-      "url": "https://crates.io/crates/aprumo",
-      "created_at": "2026-12-07T17:10:56.425689Z"
-    },
-    {
-      "name": "bald-script-parse-expr",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-script-parse-expr",
-      "created_at": "2026-12-07T17:10:05.182444Z"
-    },
-    {
-      "name": "cogzilla-kernel",
-      "version": "0.15.0",
-      "description": "SIMD raster resampling, band math expression VM, colormaps, terrain algorithms, and fast tile encoders",
-      "url": "https://crates.io/crates/cogzilla-kernel",
-      "created_at": "2026-12-07T17:08:29.843348Z"
-    },
-    {
-      "name": "sublease",
+      "name": "libsocks",
       "version": "0.1.0",
-      "description": "Keyed, reference-counted subscription pool with RAII leases and cancellable, debounced teardown",
-      "url": "https://crates.io/crates/sublease",
-      "created_at": "2026-12-07T17:08:28.311885Z"
+      "description": "A collection of SOCKS extensions for libev that make use with proxies easier",
+      "url": "https://crates.io/crates/libsocks",
+      "created_at": "2026-12-08T17:14:08.613264Z"
     },
     {
-      "name": "cogzilla-proj",
-      "version": "0.15.0",
-      "description": "Zero-unsafe coordinate reference system (CRS), EPSG, ellipsoid, geodesic, Web Mercator, and RPC projection engine",
-      "url": "https://crates.io/crates/cogzilla-proj",
-      "created_at": "2026-12-07T17:07:43.865204Z"
+      "name": "sqlang-lang-java",
+      "version": "0.2.0",
+      "description": "Java backend for SQL-lang",
+      "url": "https://crates.io/crates/sqlang-lang-java",
+      "created_at": "2026-12-08T17:13:43.546464Z"
     },
     {
-      "name": "cogzilla-codec",
-      "version": "0.15.0",
-      "description": "Raster tile decompression and image encoding codecs (Deflate, LZW, Zstd, JPEG, WebP, JXL, LERC, PNG, predictors)",
-      "url": "https://crates.io/crates/cogzilla-codec",
-      "created_at": "2026-12-07T17:07:40.186386Z"
+      "name": "bitcoindtop",
+      "version": "0.7.0",
+      "description": "A TUI dashboard for a Bitcoin Core node",
+      "url": "https://crates.io/crates/bitcoindtop",
+      "created_at": "2026-12-08T17:13:10.709062Z"
     },
     {
-      "name": "cogzilla-rt",
-      "version": "0.15.0",
-      "description": "Zero-dependency runtime primitives (errors, working-memory budgets, telemetry, text, fs identity) shared across cogzilla crates",
-      "url": "https://crates.io/crates/cogzilla-rt",
-      "created_at": "2026-12-07T17:07:31.475117Z"
-    },
-    {
-      "name": "cogzilla-raster",
-      "version": "0.15.0",
-      "description": "Format-agnostic raster vocabulary (SampleType, Affine2D, and DemAlgorithm) shared across cogzilla crates",
-      "url": "https://crates.io/crates/cogzilla-raster",
-      "created_at": "2026-12-07T17:07:29.039480Z"
-    },
-    {
-      "name": "cogzilla-lz4",
-      "version": "0.15.0",
-      "description": "Safe, no_std LZ4 block decoder matching lz4 1.10.0 acceptance rules",
-      "url": "https://crates.io/crates/cogzilla-lz4",
-      "created_at": "2026-12-07T17:07:26.091987Z"
-    },
-    {
-      "name": "bald-pe-option-files",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-pe-option-files",
-      "created_at": "2026-12-07T17:05:51.131258Z"
-    },
-    {
-      "name": "cortexa-aws-marketplace-catalog",
+      "name": "laravel-flutterwave",
       "version": "0.1.0",
-      "description": "AWS MARKETPLACE-CATALOG service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-marketplace-catalog",
-      "created_at": "2026-12-07T17:05:45.882705Z"
+      "description": "Flutterwave payments, refunds and signed webhooks for Laravel Rust.",
+      "url": "https://crates.io/crates/laravel-flutterwave",
+      "created_at": "2026-12-08T17:11:10.939797Z"
     },
     {
-      "name": "neotales-notification-sinks",
-      "version": "0.0.0-alpha.1",
-      "description": "Multi-sink notification and alerting router for Rust (Webhook, Slack, Discord, Teams, Gotify, ntfy, SMS, Email)",
-      "url": "https://crates.io/crates/neotales-notification-sinks",
-      "created_at": "2026-12-07T17:04:48.223416Z"
-    },
-    {
-      "name": "hazard3-bl61x-pac",
+      "name": "zizz",
       "version": "0.1.0",
-      "description": "Peripheral Access Crate (PAC) for the Bouffalo Lab BL616/BL618 (RISC-V E907), part of the Hazard3 ecosystem",
-      "url": "https://crates.io/crates/hazard3-bl61x-pac",
-      "created_at": "2026-12-07T16:56:15.102622Z"
+      "description": "A sleep command you can watch",
+      "url": "https://crates.io/crates/zizz",
+      "created_at": "2026-12-08T17:10:12.989287Z"
     },
     {
-      "name": "yottabomb",
-      "version": "1.0.0",
-      "description": "A fully customizable zip bomb creator written in Rust that can fill any hard drive up easily.",
-      "url": "https://crates.io/crates/yottabomb",
-      "created_at": "2026-12-07T16:55:50.850487Z"
+      "name": "noruma-permission",
+      "version": "0.2.0",
+      "description": "Tool permission evaluation pipeline for noruma",
+      "url": "https://crates.io/crates/noruma-permission",
+      "created_at": "2026-12-08T17:09:57.888165Z"
     },
     {
-      "name": "cortexa-aws-marketplace-agreement",
+      "name": "androidforge-automation",
+      "version": "1.1.1",
+      "description": "Fixtures, hooks, conformance, Maestro and external command orchestration for AndroidForge",
+      "url": "https://crates.io/crates/androidforge-automation",
+      "created_at": "2026-12-08T17:08:29.561549Z"
+    },
+    {
+      "name": "vexrs-store-postgres",
       "version": "0.1.0",
-      "description": "AWS MARKETPLACE-AGREEMENT service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-marketplace-agreement",
-      "created_at": "2026-12-07T16:55:50.648900Z"
+      "description": "Postgres Row-Level Security (RLS) transaction adapter using sqlx and TenantScope for Vexrs",
+      "url": "https://crates.io/crates/vexrs-store-postgres",
+      "created_at": "2026-12-08T17:08:22.115866Z"
     },
     {
-      "name": "unixd-mcp",
-      "version": "0.1.0-rc.1",
-      "description": "Zero-Tokio local Streamable HTTP MCP over Unix sockets, shared loopback router with strict Host/Origin/bearer defenses, and stateless stdio-to-UDS bridge",
-      "url": "https://crates.io/crates/unixd-mcp",
-      "created_at": "2026-12-07T16:54:53.885940Z"
+      "name": "androidforge-diagnostics",
+      "version": "1.1.1",
+      "description": "Logcat, dumpsys, capture and evidence collection for AndroidForge",
+      "url": "https://crates.io/crates/androidforge-diagnostics",
+      "created_at": "2026-12-08T17:08:16.866406Z"
     },
     {
-      "name": "blanket-core",
-      "version": "0.0.1",
-      "description": "Pure, I/O-free domain types, event identity, security posture, and deterministic fold contracts for Predictive Blanket",
-      "url": "https://crates.io/crates/blanket-core",
-      "created_at": "2026-12-07T16:53:51.714080Z"
+      "name": "androidforge-app",
+      "version": "1.1.1",
+      "description": "Application, APK and package management for AndroidForge",
+      "url": "https://crates.io/crates/androidforge-app",
+      "created_at": "2026-12-08T17:08:05.522209Z"
     },
     {
-      "name": "blanket-wireguard",
-      "version": "0.0.1",
-      "description": "In-tree, zero-dependency, no_std, sans-I/O WireGuard Noise_IKpsk2 engine with radix-2^44 Poly1305, unrolled BLAKE2s, 32-bit radix-2^25.5 X25519, TimingProfile, and pluggable fused AEAD",
-      "url": "https://crates.io/crates/blanket-wireguard",
-      "created_at": "2026-12-07T16:53:20.700944Z"
+      "name": "cortexa-aws-rds",
+      "version": "0.1.0",
+      "description": "AWS RDS service client and resource abstractions for cortexa-rust-aws.",
+      "url": "https://crates.io/crates/cortexa-aws-rds",
+      "created_at": "2026-12-08T17:05:54.846784Z"
     },
     {
-      "name": "blanket-spi",
-      "version": "0.0.1",
-      "description": "Allocation-free decoding and checksum validation for BLS1 and BLS2 SPI slots",
-      "url": "https://crates.io/crates/blanket-spi",
-      "created_at": "2026-12-07T16:52:53.188323Z"
+      "name": "deror",
+      "version": "0.4.0",
+      "description": "Schedule shared locks across AI agents using karma credits, stable matching, and deadlock cycle netting",
+      "url": "https://crates.io/crates/deror",
+      "created_at": "2026-12-08T17:05:42.548655Z"
     },
     {
-      "name": "blanket-pio",
-      "version": "0.0.1",
-      "description": "Plan PIO instruction memory and prepare E0 input and waveform programs",
-      "url": "https://crates.io/crates/blanket-pio",
-      "created_at": "2026-12-07T16:52:26.068898Z"
+      "name": "kantor",
+      "version": "0.4.0",
+      "description": "Pack high-value chunks into an LLM context budget using shadow pricing, dependency closure, and deduplication",
+      "url": "https://crates.io/crates/kantor",
+      "created_at": "2026-12-08T17:05:40.632267Z"
     },
     {
-      "name": "blanket-fmt",
-      "version": "0.0.1",
-      "description": "Deterministic human-readable formatting helpers for Blanket logs, cutoffs, and diagnostics",
-      "url": "https://crates.io/crates/blanket-fmt",
-      "created_at": "2026-12-07T16:51:56.357378Z"
+      "name": "brierbook",
+      "version": "0.4.0",
+      "description": "Aggregate AI judge scores using Brier scoring, correlation discounting, and Bayesian Truth Serum",
+      "url": "https://crates.io/crates/brierbook",
+      "created_at": "2026-12-08T17:05:38.700771Z"
     },
     {
-      "name": "bald-lto-index",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-lto-index",
-      "created_at": "2026-12-07T16:50:00.307030Z"
+      "name": "wald",
+      "version": "0.4.0",
+      "description": "Early stopping for AI evals and drift monitors using anytime-valid sequential e-processes",
+      "url": "https://crates.io/crates/wald",
+      "created_at": "2026-12-08T17:05:36.438880Z"
+    },
+    {
+      "name": "chow",
+      "version": "0.5.0",
+      "description": "Decide when to trust, verify, or block agent actions using tiered verification thresholds and spot audits",
+      "url": "https://crates.io/crates/chow",
+      "created_at": "2026-12-08T17:05:34.600064Z"
+    },
+    {
+      "name": "noruma-noa",
+      "version": "0.2.0",
+      "description": "Model-driven context-compression engine (NOA) for noruma",
+      "url": "https://crates.io/crates/noruma-noa",
+      "created_at": "2026-12-08T17:05:06.012214Z"
+    },
+    {
+      "name": "noruma-compaction",
+      "version": "0.2.0",
+      "description": "Conversation compaction and summarization for noruma",
+      "url": "https://crates.io/crates/noruma-compaction",
+      "created_at": "2026-12-08T17:04:57.574938Z"
+    },
+    {
+      "name": "noruma-auth-gateway",
+      "version": "0.2.0",
+      "description": "Multi-account OAuth HTTP gateway and CLI for Claude Code Max and OpenAI Codex",
+      "url": "https://crates.io/crates/noruma-auth-gateway",
+      "created_at": "2026-12-08T17:04:51.690913Z"
+    },
+    {
+      "name": "noruma-auth",
+      "version": "0.2.0",
+      "description": "Multi-account OAuth pool, quota tracking, ranking, and rotation for Claude Code Max and OpenAI Codex",
+      "url": "https://crates.io/crates/noruma-auth",
+      "created_at": "2026-12-08T17:04:24.296450Z"
+    },
+    {
+      "name": "jeffersongoncalves-laravel-rust-discord-logger",
+      "version": "0.2.0",
+      "description": "Send Laravel for Rust logs to Discord: deduplication, grouping, rate limiting, redaction, background delivery.",
+      "url": "https://crates.io/crates/jeffersongoncalves-laravel-rust-discord-logger",
+      "created_at": "2026-12-08T17:04:23.155680Z"
+    },
+    {
+      "name": "noruma-llm",
+      "version": "0.2.0",
+      "description": "Vendor-neutral LLM message model and Anthropic/OpenAI/Codex providers for noruma",
+      "url": "https://crates.io/crates/noruma-llm",
+      "created_at": "2026-12-08T17:03:57.189680Z"
+    },
+    {
+      "name": "sqlang-lang-csharp",
+      "version": "0.2.0",
+      "description": "C# backend for SQL-lang",
+      "url": "https://crates.io/crates/sqlang-lang-csharp",
+      "created_at": "2026-12-08T17:02:45.708666Z"
+    },
+    {
+      "name": "sqlang-lang-go",
+      "version": "0.2.0",
+      "description": "Go backend for SQL-lang",
+      "url": "https://crates.io/crates/sqlang-lang-go",
+      "created_at": "2026-12-08T16:58:28.278Z"
     }
   ]
 }
