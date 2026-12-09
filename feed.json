@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-08T17:19:15.340718+00:00",
+  "updated": "2026-12-09T19:31:49.822642+00:00",
   "items": [
     {
-      "name": "vexrs-store-redis",
+      "name": "prism-components",
+      "version": "0.3.0",
+      "description": "PRISM UI components for GPUI: styled presentation over GPUI Kit behaviors (gpui-base) and widgets (gpui-component), driven by PRISM tokens, materials and motion.",
+      "url": "https://crates.io/crates/prism-components",
+      "created_at": "2026-12-09T19:31:45.898095Z"
+    },
+    {
+      "name": "prism-motion",
+      "version": "0.3.0",
+      "description": "PRISM UI motion engine: analytic springs, cubic-bezier curves, per-language motion schemes and reduced-motion policy. No GPUI dependency.",
+      "url": "https://crates.io/crates/prism-motion",
+      "created_at": "2026-12-09T19:31:43.909500Z"
+    },
+    {
+      "name": "prism-materials",
+      "version": "0.3.0",
+      "description": "PRISM UI adaptive material engine: resolves semantic surface materials (Liquid Glass, vibrancy, translucent, solid) to the best honest implementation for the host.",
+      "url": "https://crates.io/crates/prism-materials",
+      "created_at": "2026-12-09T19:31:43.480718Z"
+    },
+    {
+      "name": "prism-tokens",
+      "version": "0.3.0",
+      "description": "PRISM UI design tokens: color science (OKLCH, WCAG contrast), dynamic palettes, typography, spacing, shape, elevation and the four visual languages. No GPUI dependency.",
+      "url": "https://crates.io/crates/prism-tokens",
+      "created_at": "2026-12-09T19:31:41.717456Z"
+    },
+    {
+      "name": "prism-platform",
+      "version": "0.3.0",
+      "description": "PRISM UI platform layer: capability detection and native material hosting (AppKit Liquid Glass, vibrancy, Windows Mica/Acrylic, Linux compositor blur).",
+      "url": "https://crates.io/crates/prism-platform",
+      "created_at": "2026-12-09T19:31:40.882584Z"
+    },
+    {
+      "name": "bald-layout-orphan-diagnostics",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-layout-orphan-diagnostics",
+      "created_at": "2026-12-09T19:30:08.106653Z"
+    },
+    {
+      "name": "mdplus",
       "version": "0.1.0",
-      "description": "Optional shared Redis backend for Vexrs: IdempotencyStore, RateLimiter, RoleCache, and ReplayGuard",
-      "url": "https://crates.io/crates/vexrs-store-redis",
-      "created_at": "2026-12-08T17:17:58.237748Z"
+      "description": "Markdown+ documents: GitHub-flavored Markdown with Obsidian's additions, read for any renderer, with links, code highlighting and Mermaid diagrams",
+      "url": "https://crates.io/crates/mdplus",
+      "created_at": "2026-12-09T19:29:38.320131Z"
     },
     {
-      "name": "weitzman",
-      "version": "0.4.0",
-      "description": "Order model and tool calls and stop early using Weitzman's Pandora's Box reservation prices",
-      "url": "https://crates.io/crates/weitzman",
-      "created_at": "2026-12-08T17:17:02.989385Z"
+      "name": "hasard-cyw43-pio",
+      "version": "0.9.1",
+      "description": "RP2350 RISC-V PIO/SPI transport for the CYW43439 async Wi-Fi driver.",
+      "url": "https://crates.io/crates/hasard-cyw43-pio",
+      "created_at": "2026-12-09T19:28:55.689398Z"
     },
     {
-      "name": "cortexa-aws-rds-data",
+      "name": "strata-raftlog-server",
       "version": "0.1.0",
-      "description": "AWS RDS-DATA service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-rds-data",
-      "created_at": "2026-12-08T17:15:44.891272Z"
+      "description": "Strata server and command-line client for a Raft-replicated log and KV store",
+      "url": "https://crates.io/crates/strata-raftlog-server",
+      "created_at": "2026-12-09T19:26:11.861532Z"
     },
     {
-      "name": "pigou",
-      "version": "0.4.0",
-      "description": "Prevent 429 retry storms across AI agent fleets using priority admission and dynamic congestion pricing",
-      "url": "https://crates.io/crates/pigou",
-      "created_at": "2026-12-08T17:14:58.955912Z"
-    },
-    {
-      "name": "tisket-cli",
-      "version": "0.1.0",
-      "description": "Command-line client for Tisket (tisket.com): sign in, list your projects, read tickets and files.",
-      "url": "https://crates.io/crates/tisket-cli",
-      "created_at": "2026-12-08T17:14:50.636480Z"
-    },
-    {
-      "name": "jeffersongoncalves-laravel-rust-dub",
-      "version": "0.1.0",
-      "description": "Dub.co API client for Laravel for Rust: short links (create, list, info, update, delete, bulk) and click analytics by country and device",
-      "url": "https://crates.io/crates/jeffersongoncalves-laravel-rust-dub",
-      "created_at": "2026-12-08T17:14:23.432088Z"
-    },
-    {
-      "name": "libsocks",
-      "version": "0.1.0",
-      "description": "A collection of SOCKS extensions for libev that make use with proxies easier",
-      "url": "https://crates.io/crates/libsocks",
-      "created_at": "2026-12-08T17:14:08.613264Z"
-    },
-    {
-      "name": "sqlang-lang-java",
-      "version": "0.2.0",
-      "description": "Java backend for SQL-lang",
-      "url": "https://crates.io/crates/sqlang-lang-java",
-      "created_at": "2026-12-08T17:13:43.546464Z"
-    },
-    {
-      "name": "bitcoindtop",
+      "name": "flight-host-audio-mixer",
       "version": "0.7.0",
-      "description": "A TUI dashboard for a Bitcoin Core node",
-      "url": "https://crates.io/crates/bitcoindtop",
-      "created_at": "2026-12-08T17:13:10.709062Z"
+      "description": "Software audio mixer shared by Flight's native audio device hosts",
+      "url": "https://crates.io/crates/flight-host-audio-mixer",
+      "created_at": "2026-12-09T19:25:27.539066Z"
     },
     {
-      "name": "laravel-flutterwave",
+      "name": "laravel-mobile-pass",
       "version": "0.1.0",
-      "description": "Flutterwave payments, refunds and signed webhooks for Laravel Rust.",
-      "url": "https://crates.io/crates/laravel-flutterwave",
-      "created_at": "2026-12-08T17:11:10.939797Z"
+      "description": "Apple Wallet and Google Wallet event tickets for Laravel Rust: build, deliver, store and update them. Rust port of spatie/laravel-mobile-pass. Community package, not affiliated with Laravel.",
+      "url": "https://crates.io/crates/laravel-mobile-pass",
+      "created_at": "2026-12-09T19:24:34.815570Z"
     },
     {
-      "name": "zizz",
+      "name": "laravel-translatable-tables",
       "version": "0.1.0",
-      "description": "A sleep command you can watch",
-      "url": "https://crates.io/crates/zizz",
-      "created_at": "2026-12-08T17:10:12.989287Z"
+      "description": "Model translations for Laravel Rust, stored in a translations table per model with one row per locale: translate with fallback, filter and order by translated columns, and eager-load the translations of a list. Rust port of astrotomic/laravel-translatable. Community package, not affiliated with Laravel.",
+      "url": "https://crates.io/crates/laravel-translatable-tables",
+      "created_at": "2026-12-09T19:24:16.284774Z"
     },
     {
-      "name": "noruma-permission",
-      "version": "0.2.0",
-      "description": "Tool permission evaluation pipeline for noruma",
-      "url": "https://crates.io/crates/noruma-permission",
-      "created_at": "2026-12-08T17:09:57.888165Z"
-    },
-    {
-      "name": "androidforge-automation",
-      "version": "1.1.1",
-      "description": "Fixtures, hooks, conformance, Maestro and external command orchestration for AndroidForge",
-      "url": "https://crates.io/crates/androidforge-automation",
-      "created_at": "2026-12-08T17:08:29.561549Z"
-    },
-    {
-      "name": "vexrs-store-postgres",
+      "name": "laravel-authentication-log",
       "version": "0.1.0",
-      "description": "Postgres Row-Level Security (RLS) transaction adapter using sqlx and TenantScope for Vexrs",
-      "url": "https://crates.io/crates/vexrs-store-postgres",
-      "created_at": "2026-12-08T17:08:22.115866Z"
+      "description": "Log logins, failed logins and logouts for Laravel Rust, notify users of sign-ins from new devices, and purge old entries. Rust port of rappasoft/laravel-authentication-log. Community package, not affiliated with Laravel.",
+      "url": "https://crates.io/crates/laravel-authentication-log",
+      "created_at": "2026-12-09T19:24:13.247361Z"
     },
     {
-      "name": "androidforge-diagnostics",
-      "version": "1.1.1",
-      "description": "Logcat, dumpsys, capture and evidence collection for AndroidForge",
-      "url": "https://crates.io/crates/androidforge-diagnostics",
-      "created_at": "2026-12-08T17:08:16.866406Z"
-    },
-    {
-      "name": "androidforge-app",
-      "version": "1.1.1",
-      "description": "Application, APK and package management for AndroidForge",
-      "url": "https://crates.io/crates/androidforge-app",
-      "created_at": "2026-12-08T17:08:05.522209Z"
-    },
-    {
-      "name": "cortexa-aws-rds",
+      "name": "laravel-share",
       "version": "0.1.0",
-      "description": "AWS RDS service client and resource abstractions for cortexa-rust-aws.",
-      "url": "https://crates.io/crates/cortexa-aws-rds",
-      "created_at": "2026-12-08T17:05:54.846784Z"
+      "description": "Share links for Laravel Rust: WhatsApp, Telegram, Facebook, X, LinkedIn, Reddit and email links for a page, as data for Inertia or HTML for views. Rust port of jorenvanhocht/laravel-share. Community package, not affiliated with Laravel.",
+      "url": "https://crates.io/crates/laravel-share",
+      "created_at": "2026-12-09T19:24:04.756690Z"
     },
     {
-      "name": "deror",
+      "name": "laravel-page-speed",
+      "version": "0.1.0",
+      "description": "Middleware that shrinks the HTML a Laravel Rust application sends: collapse whitespace, remove comments, elide attributes and quotes, trim URLs, prefetch DNS and defer JavaScript. Rust port of renatomarinho/laravel-page-speed. Community package, not affiliated with Laravel.",
+      "url": "https://crates.io/crates/laravel-page-speed",
+      "created_at": "2026-12-09T19:24:03.894970Z"
+    },
+    {
+      "name": "laravel-clockwork",
+      "version": "0.1.0",
+      "description": "Clockwork for Laravel Rust: records each request's timing, database queries and logs, and shows them in the Clockwork browser extension. Rust port of itsgoingd/clockwork. Community package, not affiliated with Laravel.",
+      "url": "https://crates.io/crates/laravel-clockwork",
+      "created_at": "2026-12-09T19:24:02.811133Z"
+    },
+    {
+      "name": "lplay",
+      "version": "0.1.1",
+      "description": "Minimal hotkey-driven terminal audio player: cd into an album and press play",
+      "url": "https://crates.io/crates/lplay",
+      "created_at": "2026-12-09T19:22:37.587445Z"
+    },
+    {
+      "name": "bald-layout-input-placement",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-layout-input-placement",
+      "created_at": "2026-12-09T19:20:08.920061Z"
+    },
+    {
+      "name": "bald-layout-ifunc-aliases",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-layout-ifunc-aliases",
+      "created_at": "2026-12-09T19:18:58.898789Z"
+    },
+    {
+      "name": "bald-layout-gnu-got-exports",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-layout-gnu-got-exports",
+      "created_at": "2026-12-09T19:18:48.435467Z"
+    },
+    {
+      "name": "hasard-usb-logger",
+      "version": "0.3.2",
+      "description": "Async log facade implementation over USB serial for RISC-V embedded Rust.",
+      "url": "https://crates.io/crates/hasard-usb-logger",
+      "created_at": "2026-12-09T19:18:46.096327Z"
+    },
+    {
+      "name": "strata-raftlog-raft",
+      "version": "0.1.0",
+      "description": "Deterministic Raft consensus with snapshots and membership changes",
+      "url": "https://crates.io/crates/strata-raftlog-raft",
+      "created_at": "2026-12-09T19:15:32.929725Z"
+    },
+    {
+      "name": "flight-host-video-native",
+      "version": "0.7.0",
+      "description": "Renderer-neutral native HTTP Y4M video playback owner",
+      "url": "https://crates.io/crates/flight-host-video-native",
+      "created_at": "2026-12-09T19:15:27.107783Z"
+    },
+    {
+      "name": "zensally-micro",
+      "version": "0.2.0",
+      "description": "Pure-Rust SIMD micro-neural-network inference for zensally (MicroSalNet, YuNet, SelfieSeg)",
+      "url": "https://crates.io/crates/zensally-micro",
+      "created_at": "2026-12-09T19:10:24.751911Z"
+    },
+    {
+      "name": "zensally",
+      "version": "0.2.0",
+      "description": "Fast pure-Rust face detection and saliency for smart image cropping",
+      "url": "https://crates.io/crates/zensally",
+      "created_at": "2026-12-09T19:10:22.450126Z"
+    },
+    {
+      "name": "hasard-rp",
+      "version": "0.9.1",
+      "description": "Async and blocking HAL for RP235x RISC-V cores in embedded Rust systems.",
+      "url": "https://crates.io/crates/hasard-rp",
+      "created_at": "2026-12-09T19:08:47.690954Z"
+    },
+    {
+      "name": "valdep",
+      "version": "0.2.0",
+      "description": "Only allowed dependencies.",
+      "url": "https://crates.io/crates/valdep",
+      "created_at": "2026-12-09T19:06:42.537038Z"
+    },
+    {
+      "name": "flight-host-canvas",
+      "version": "0.7.0",
+      "description": "Native Canvas 2D host: lends HostCanvasCapability surfaces backed by a CPU rasterizer",
+      "url": "https://crates.io/crates/flight-host-canvas",
+      "created_at": "2026-12-09T19:05:27.445572Z"
+    },
+    {
+      "name": "strata-raftlog-broker",
+      "version": "0.1.0",
+      "description": "Partitioned log and consumer group state machine for Strata",
+      "url": "https://crates.io/crates/strata-raftlog-broker",
+      "created_at": "2026-12-09T19:04:59.174208Z"
+    },
+    {
+      "name": "libudp-dns",
       "version": "0.4.0",
-      "description": "Schedule shared locks across AI agents using karma credits, stable matching, and deadlock cycle netting",
-      "url": "https://crates.io/crates/deror",
-      "created_at": "2026-12-08T17:05:42.548655Z"
-    },
-    {
-      "name": "kantor",
-      "version": "0.4.0",
-      "description": "Pack high-value chunks into an LLM context budget using shadow pricing, dependency closure, and deduplication",
-      "url": "https://crates.io/crates/kantor",
-      "created_at": "2026-12-08T17:05:40.632267Z"
-    },
-    {
-      "name": "brierbook",
-      "version": "0.4.0",
-      "description": "Aggregate AI judge scores using Brier scoring, correlation discounting, and Bayesian Truth Serum",
-      "url": "https://crates.io/crates/brierbook",
-      "created_at": "2026-12-08T17:05:38.700771Z"
-    },
-    {
-      "name": "wald",
-      "version": "0.4.0",
-      "description": "Early stopping for AI evals and drift monitors using anytime-valid sequential e-processes",
-      "url": "https://crates.io/crates/wald",
-      "created_at": "2026-12-08T17:05:36.438880Z"
-    },
-    {
-      "name": "chow",
-      "version": "0.5.0",
-      "description": "Decide when to trust, verify, or block agent actions using tiered verification thresholds and spot audits",
-      "url": "https://crates.io/crates/chow",
-      "created_at": "2026-12-08T17:05:34.600064Z"
-    },
-    {
-      "name": "noruma-noa",
-      "version": "0.2.0",
-      "description": "Model-driven context-compression engine (NOA) for noruma",
-      "url": "https://crates.io/crates/noruma-noa",
-      "created_at": "2026-12-08T17:05:06.012214Z"
-    },
-    {
-      "name": "noruma-compaction",
-      "version": "0.2.0",
-      "description": "Conversation compaction and summarization for noruma",
-      "url": "https://crates.io/crates/noruma-compaction",
-      "created_at": "2026-12-08T17:04:57.574938Z"
-    },
-    {
-      "name": "noruma-auth-gateway",
-      "version": "0.2.0",
-      "description": "Multi-account OAuth HTTP gateway and CLI for Claude Code Max and OpenAI Codex",
-      "url": "https://crates.io/crates/noruma-auth-gateway",
-      "created_at": "2026-12-08T17:04:51.690913Z"
-    },
-    {
-      "name": "noruma-auth",
-      "version": "0.2.0",
-      "description": "Multi-account OAuth pool, quota tracking, ranking, and rotation for Claude Code Max and OpenAI Codex",
-      "url": "https://crates.io/crates/noruma-auth",
-      "created_at": "2026-12-08T17:04:24.296450Z"
-    },
-    {
-      "name": "jeffersongoncalves-laravel-rust-discord-logger",
-      "version": "0.2.0",
-      "description": "Send Laravel for Rust logs to Discord: deduplication, grouping, rate limiting, redaction, background delivery.",
-      "url": "https://crates.io/crates/jeffersongoncalves-laravel-rust-discord-logger",
-      "created_at": "2026-12-08T17:04:23.155680Z"
-    },
-    {
-      "name": "noruma-llm",
-      "version": "0.2.0",
-      "description": "Vendor-neutral LLM message model and Anthropic/OpenAI/Codex providers for noruma",
-      "url": "https://crates.io/crates/noruma-llm",
-      "created_at": "2026-12-08T17:03:57.189680Z"
-    },
-    {
-      "name": "sqlang-lang-csharp",
-      "version": "0.2.0",
-      "description": "C# backend for SQL-lang",
-      "url": "https://crates.io/crates/sqlang-lang-csharp",
-      "created_at": "2026-12-08T17:02:45.708666Z"
-    },
-    {
-      "name": "sqlang-lang-go",
-      "version": "0.2.0",
-      "description": "Go backend for SQL-lang",
-      "url": "https://crates.io/crates/sqlang-lang-go",
-      "created_at": "2026-12-08T16:58:28.278Z"
+      "description": "A series of utilities for libudp to assist with DNS",
+      "url": "https://crates.io/crates/libudp-dns",
+      "created_at": "2026-12-09T19:02:16.982445Z"
     }
   ]
 }
