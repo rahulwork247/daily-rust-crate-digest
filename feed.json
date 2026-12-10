@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-09T19:31:49.822642+00:00",
+  "updated": "2026-12-10T21:31:04.259619+00:00",
   "items": [
     {
-      "name": "prism-components",
-      "version": "0.3.0",
-      "description": "PRISM UI components for GPUI: styled presentation over GPUI Kit behaviors (gpui-base) and widgets (gpui-component), driven by PRISM tokens, materials and motion.",
-      "url": "https://crates.io/crates/prism-components",
-      "created_at": "2026-12-09T19:31:45.898095Z"
+      "name": "glowberry-mod-api",
+      "version": "0.0.0",
+      "description": "API for compiled Glowberry mods. This release only reserves the name.",
+      "url": "https://crates.io/crates/glowberry-mod-api",
+      "created_at": "2026-12-10T21:31:03.266800Z"
     },
     {
-      "name": "prism-motion",
-      "version": "0.3.0",
-      "description": "PRISM UI motion engine: analytic springs, cubic-bezier curves, per-language motion schemes and reduced-motion policy. No GPUI dependency.",
-      "url": "https://crates.io/crates/prism-motion",
-      "created_at": "2026-12-09T19:31:43.909500Z"
-    },
-    {
-      "name": "prism-materials",
-      "version": "0.3.0",
-      "description": "PRISM UI adaptive material engine: resolves semantic surface materials (Liquid Glass, vibrancy, translucent, solid) to the best honest implementation for the host.",
-      "url": "https://crates.io/crates/prism-materials",
-      "created_at": "2026-12-09T19:31:43.480718Z"
-    },
-    {
-      "name": "prism-tokens",
-      "version": "0.3.0",
-      "description": "PRISM UI design tokens: color science (OKLCH, WCAG contrast), dynamic palettes, typography, spacing, shape, elevation and the four visual languages. No GPUI dependency.",
-      "url": "https://crates.io/crates/prism-tokens",
-      "created_at": "2026-12-09T19:31:41.717456Z"
-    },
-    {
-      "name": "prism-platform",
-      "version": "0.3.0",
-      "description": "PRISM UI platform layer: capability detection and native material hosting (AppKit Liquid Glass, vibrancy, Windows Mica/Acrylic, Linux compositor blur).",
-      "url": "https://crates.io/crates/prism-platform",
-      "created_at": "2026-12-09T19:31:40.882584Z"
-    },
-    {
-      "name": "bald-layout-orphan-diagnostics",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-layout-orphan-diagnostics",
-      "created_at": "2026-12-09T19:30:08.106653Z"
-    },
-    {
-      "name": "mdplus",
-      "version": "0.1.0",
-      "description": "Markdown+ documents: GitHub-flavored Markdown with Obsidian's additions, read for any renderer, with links, code highlighting and Mermaid diagrams",
-      "url": "https://crates.io/crates/mdplus",
-      "created_at": "2026-12-09T19:29:38.320131Z"
-    },
-    {
-      "name": "hasard-cyw43-pio",
-      "version": "0.9.1",
-      "description": "RP2350 RISC-V PIO/SPI transport for the CYW43439 async Wi-Fi driver.",
-      "url": "https://crates.io/crates/hasard-cyw43-pio",
-      "created_at": "2026-12-09T19:28:55.689398Z"
-    },
-    {
-      "name": "strata-raftlog-server",
-      "version": "0.1.0",
-      "description": "Strata server and command-line client for a Raft-replicated log and KV store",
-      "url": "https://crates.io/crates/strata-raftlog-server",
-      "created_at": "2026-12-09T19:26:11.861532Z"
-    },
-    {
-      "name": "flight-host-audio-mixer",
-      "version": "0.7.0",
-      "description": "Software audio mixer shared by Flight's native audio device hosts",
-      "url": "https://crates.io/crates/flight-host-audio-mixer",
-      "created_at": "2026-12-09T19:25:27.539066Z"
-    },
-    {
-      "name": "laravel-mobile-pass",
-      "version": "0.1.0",
-      "description": "Apple Wallet and Google Wallet event tickets for Laravel Rust: build, deliver, store and update them. Rust port of spatie/laravel-mobile-pass. Community package, not affiliated with Laravel.",
-      "url": "https://crates.io/crates/laravel-mobile-pass",
-      "created_at": "2026-12-09T19:24:34.815570Z"
-    },
-    {
-      "name": "laravel-translatable-tables",
-      "version": "0.1.0",
-      "description": "Model translations for Laravel Rust, stored in a translations table per model with one row per locale: translate with fallback, filter and order by translated columns, and eager-load the translations of a list. Rust port of astrotomic/laravel-translatable. Community package, not affiliated with Laravel.",
-      "url": "https://crates.io/crates/laravel-translatable-tables",
-      "created_at": "2026-12-09T19:24:16.284774Z"
-    },
-    {
-      "name": "laravel-authentication-log",
-      "version": "0.1.0",
-      "description": "Log logins, failed logins and logouts for Laravel Rust, notify users of sign-ins from new devices, and purge old entries. Rust port of rappasoft/laravel-authentication-log. Community package, not affiliated with Laravel.",
-      "url": "https://crates.io/crates/laravel-authentication-log",
-      "created_at": "2026-12-09T19:24:13.247361Z"
-    },
-    {
-      "name": "laravel-share",
-      "version": "0.1.0",
-      "description": "Share links for Laravel Rust: WhatsApp, Telegram, Facebook, X, LinkedIn, Reddit and email links for a page, as data for Inertia or HTML for views. Rust port of jorenvanhocht/laravel-share. Community package, not affiliated with Laravel.",
-      "url": "https://crates.io/crates/laravel-share",
-      "created_at": "2026-12-09T19:24:04.756690Z"
-    },
-    {
-      "name": "laravel-page-speed",
-      "version": "0.1.0",
-      "description": "Middleware that shrinks the HTML a Laravel Rust application sends: collapse whitespace, remove comments, elide attributes and quotes, trim URLs, prefetch DNS and defer JavaScript. Rust port of renatomarinho/laravel-page-speed. Community package, not affiliated with Laravel.",
-      "url": "https://crates.io/crates/laravel-page-speed",
-      "created_at": "2026-12-09T19:24:03.894970Z"
-    },
-    {
-      "name": "laravel-clockwork",
-      "version": "0.1.0",
-      "description": "Clockwork for Laravel Rust: records each request's timing, database queries and logs, and shows them in the Clockwork browser extension. Rust port of itsgoingd/clockwork. Community package, not affiliated with Laravel.",
-      "url": "https://crates.io/crates/laravel-clockwork",
-      "created_at": "2026-12-09T19:24:02.811133Z"
-    },
-    {
-      "name": "lplay",
+      "name": "duckdb-mtree",
       "version": "0.1.1",
-      "description": "Minimal hotkey-driven terminal audio player: cd into an album and press play",
-      "url": "https://crates.io/crates/lplay",
-      "created_at": "2026-12-09T19:22:37.587445Z"
+      "description": "Load an mtree(8) report losslessly into a DuckDB database",
+      "url": "https://crates.io/crates/duckdb-mtree",
+      "created_at": "2026-12-10T21:29:17.772725Z"
     },
     {
-      "name": "bald-layout-input-placement",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-layout-input-placement",
-      "created_at": "2026-12-09T19:20:08.920061Z"
-    },
-    {
-      "name": "bald-layout-ifunc-aliases",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-layout-ifunc-aliases",
-      "created_at": "2026-12-09T19:18:58.898789Z"
-    },
-    {
-      "name": "bald-layout-gnu-got-exports",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-layout-gnu-got-exports",
-      "created_at": "2026-12-09T19:18:48.435467Z"
-    },
-    {
-      "name": "hasard-usb-logger",
-      "version": "0.3.2",
-      "description": "Async log facade implementation over USB serial for RISC-V embedded Rust.",
-      "url": "https://crates.io/crates/hasard-usb-logger",
-      "created_at": "2026-12-09T19:18:46.096327Z"
-    },
-    {
-      "name": "strata-raftlog-raft",
+      "name": "meridian-video",
       "version": "0.1.0",
-      "description": "Deterministic Raft consensus with snapshots and membership changes",
-      "url": "https://crates.io/crates/strata-raftlog-raft",
-      "created_at": "2026-12-09T19:15:32.929725Z"
+      "description": "Frames of the Meridian compositor converted and encoded on the GPU through Vulkan Video",
+      "url": "https://crates.io/crates/meridian-video",
+      "created_at": "2026-12-10T21:28:24.911709Z"
     },
     {
-      "name": "flight-host-video-native",
-      "version": "0.7.0",
-      "description": "Renderer-neutral native HTTP Y4M video playback owner",
-      "url": "https://crates.io/crates/flight-host-video-native",
-      "created_at": "2026-12-09T19:15:27.107783Z"
-    },
-    {
-      "name": "zensally-micro",
-      "version": "0.2.0",
-      "description": "Pure-Rust SIMD micro-neural-network inference for zensally (MicroSalNet, YuNet, SelfieSeg)",
-      "url": "https://crates.io/crates/zensally-micro",
-      "created_at": "2026-12-09T19:10:24.751911Z"
-    },
-    {
-      "name": "zensally",
-      "version": "0.2.0",
-      "description": "Fast pure-Rust face detection and saliency for smart image cropping",
-      "url": "https://crates.io/crates/zensally",
-      "created_at": "2026-12-09T19:10:22.450126Z"
-    },
-    {
-      "name": "hasard-rp",
-      "version": "0.9.1",
-      "description": "Async and blocking HAL for RP235x RISC-V cores in embedded Rust systems.",
-      "url": "https://crates.io/crates/hasard-rp",
-      "created_at": "2026-12-09T19:08:47.690954Z"
-    },
-    {
-      "name": "valdep",
-      "version": "0.2.0",
-      "description": "Only allowed dependencies.",
-      "url": "https://crates.io/crates/valdep",
-      "created_at": "2026-12-09T19:06:42.537038Z"
-    },
-    {
-      "name": "flight-host-canvas",
-      "version": "0.7.0",
-      "description": "Native Canvas 2D host: lends HostCanvasCapability surfaces backed by a CPU rasterizer",
-      "url": "https://crates.io/crates/flight-host-canvas",
-      "created_at": "2026-12-09T19:05:27.445572Z"
-    },
-    {
-      "name": "strata-raftlog-broker",
+      "name": "meridian-time",
       "version": "0.1.0",
-      "description": "Partitioned log and consumer group state machine for Strata",
-      "url": "https://crates.io/crates/strata-raftlog-broker",
-      "created_at": "2026-12-09T19:04:59.174208Z"
+      "description": "Dates and times as the session's locale writes them",
+      "url": "https://crates.io/crates/meridian-time",
+      "created_at": "2026-12-10T21:28:24.193161Z"
     },
     {
-      "name": "libudp-dns",
-      "version": "0.4.0",
-      "description": "A series of utilities for libudp to assist with DNS",
-      "url": "https://crates.io/crates/libudp-dns",
-      "created_at": "2026-12-09T19:02:16.982445Z"
+      "name": "meridian-icons",
+      "version": "0.1.0",
+      "description": "Icons found in the session's icon theme, and the widgets' own drawn for Meridian",
+      "url": "https://crates.io/crates/meridian-icons",
+      "created_at": "2026-12-10T21:28:23.683569Z"
+    },
+    {
+      "name": "cpcat",
+      "version": "1.1.0",
+      "description": "CopyCat: copy file contents to the clipboard from the terminal or the file manager",
+      "url": "https://crates.io/crates/cpcat",
+      "created_at": "2026-12-10T21:28:22.828623Z"
+    },
+    {
+      "name": "meridian-i18n",
+      "version": "0.1.0",
+      "description": "Fluent message catalogs with POSIX locale lookup and English fallback",
+      "url": "https://crates.io/crates/meridian-i18n",
+      "created_at": "2026-12-10T21:28:22.820271Z"
+    },
+    {
+      "name": "meridian-config",
+      "version": "0.1.0",
+      "description": "Meridian's settings as TOML files: typed groups, locked writes, watching",
+      "url": "https://crates.io/crates/meridian-config",
+      "created_at": "2026-12-10T21:28:22.220355Z"
+    },
+    {
+      "name": "bise",
+      "version": "0.1.0",
+      "description": "Local, offline semantic search for images and video. Pure-Rust single binary on the Burn Flex backend.",
+      "url": "https://crates.io/crates/bise",
+      "created_at": "2026-12-10T21:23:47.061644Z"
+    },
+    {
+      "name": "emu198x-machine-commodore-pet-2001-320008",
+      "version": "0.53.3",
+      "description": "Original Commodore PET 2001 8 KiB assembly-320008 owner",
+      "url": "https://crates.io/crates/emu198x-machine-commodore-pet-2001-320008",
+      "created_at": "2026-12-10T21:23:16.949522Z"
+    },
+    {
+      "name": "nestrs-store-kit",
+      "version": "0.1.0",
+      "description": "PostgreSQL and MySQL transactions, migrations and CLI for Nest Rust stores",
+      "url": "https://crates.io/crates/nestrs-store-kit",
+      "created_at": "2026-12-10T21:22:49.651045Z"
+    },
+    {
+      "name": "x12-edifact-parser",
+      "version": "0.3.0",
+      "description": "X12 and EDIFACT parser: a borrowing tokenizer (returns slices of your input) for ANSI X12 and UN/EDIFACT interchanges, with delimiter detection, envelope checks and a streaming reader.",
+      "url": "https://crates.io/crates/x12-edifact-parser",
+      "created_at": "2026-12-10T21:17:59.220015Z"
+    },
+    {
+      "name": "keetanetwork-mobile",
+      "version": "0.1.0",
+      "description": "Wallet key operations for the KeetaNet mobile native module",
+      "url": "https://crates.io/crates/keetanetwork-mobile",
+      "created_at": "2026-12-10T21:17:22.441119Z"
+    },
+    {
+      "name": "yc-sdk-airflow",
+      "version": "0.1.0-rc.0",
+      "description": "Yandex Cloud SDK for Rust: airflow",
+      "url": "https://crates.io/crates/yc-sdk-airflow",
+      "created_at": "2026-12-10T21:15:55.173445Z"
+    },
+    {
+      "name": "applyverbalautopsy",
+      "version": "0.0.1",
+      "description": "AVA (apply verbal autopsy): accuracy measures for verbal autopsy cause-of-death methods (CSMF accuracy, chance-corrected concordance). The full program follows at verbalautopsy.org.",
+      "url": "https://crates.io/crates/applyverbalautopsy",
+      "created_at": "2026-12-10T21:15:37.279742Z"
+    },
+    {
+      "name": "emu198x-common-commodore-pet",
+      "version": "0.53.3",
+      "description": "Commodore PET (1977/79) \u2014 6502 + 6845 CRTC + 6520 PIA + 6522 VIA",
+      "url": "https://crates.io/crates/emu198x-common-commodore-pet",
+      "created_at": "2026-12-10T21:13:08.472425Z"
+    },
+    {
+      "name": "nestrs-platform-hyper",
+      "version": "0.1.0",
+      "description": "Native Hyper HTTP platform for the Rust port of NestJS v12.6.3",
+      "url": "https://crates.io/crates/nestrs-platform-hyper",
+      "created_at": "2026-12-10T21:12:06.906803Z"
+    },
+    {
+      "name": "glowberry-plugin",
+      "version": "0.0.0",
+      "description": "Guest API for Glowberry WebAssembly plugins. This release only reserves the name.",
+      "url": "https://crates.io/crates/glowberry-plugin",
+      "created_at": "2026-12-10T21:11:46.539924Z"
+    },
+    {
+      "name": "nestrs-i18n",
+      "version": "0.1.0",
+      "description": "Fluent translations and request locale resolution for Nest Rust",
+      "url": "https://crates.io/crates/nestrs-i18n",
+      "created_at": "2026-12-10T21:05:58.397063Z"
+    },
+    {
+      "name": "yc-sdk-iot",
+      "version": "0.1.0-rc.0",
+      "description": "Yandex Cloud SDK for Rust: iot",
+      "url": "https://crates.io/crates/yc-sdk-iot",
+      "created_at": "2026-12-10T21:05:47.740310Z"
+    },
+    {
+      "name": "emu198x-runtime-commodore-vic-20",
+      "version": "0.53.3",
+      "description": "Commodore VIC-20 family metadata and headless runtime wrapper",
+      "url": "https://crates.io/crates/emu198x-runtime-commodore-vic-20",
+      "created_at": "2026-12-10T21:02:59.464469Z"
+    },
+    {
+      "name": "polaroid_plot",
+      "version": "0.1.0",
+      "description": "Plots: the block `plot`, whose args are a plot spec and which adds a column of pictures.",
+      "url": "https://crates.io/crates/polaroid_plot",
+      "created_at": "2026-12-10T21:02:04.811214Z"
+    },
+    {
+      "name": "nestrs-schedule-macros",
+      "version": "0.1.0",
+      "description": "Proc macros for nestrs-schedule decorators.",
+      "url": "https://crates.io/crates/nestrs-schedule-macros",
+      "created_at": "2026-12-10T20:59:15.414035Z"
+    },
+    {
+      "name": "nestrs-event-emitter-macros",
+      "version": "0.1.0",
+      "description": "Proc macros for nestrs-event-emitter decorators.",
+      "url": "https://crates.io/crates/nestrs-event-emitter-macros",
+      "created_at": "2026-12-10T20:59:12.408025Z"
+    },
+    {
+      "name": "nestrs-cqrs-macros",
+      "version": "0.1.0",
+      "description": "Proc macros for nestrs-cqrs decorators.",
+      "url": "https://crates.io/crates/nestrs-cqrs-macros",
+      "created_at": "2026-12-10T20:59:11.471042Z"
+    },
+    {
+      "name": "nestrs-cache-manager-macros",
+      "version": "0.1.0",
+      "description": "Proc macros for nestrs-cache-manager decorators.",
+      "url": "https://crates.io/crates/nestrs-cache-manager-macros",
+      "created_at": "2026-12-10T20:59:10.212672Z"
+    },
+    {
+      "name": "nestrs-bull-macros",
+      "version": "0.1.0",
+      "description": "Proc macros for nestrs-bull decorators.",
+      "url": "https://crates.io/crates/nestrs-bull-macros",
+      "created_at": "2026-12-10T20:59:09.675342Z"
+    },
+    {
+      "name": "yc-sdk-metastore",
+      "version": "0.1.0-rc.0",
+      "description": "Yandex Cloud SDK for Rust: metastore",
+      "url": "https://crates.io/crates/yc-sdk-metastore",
+      "created_at": "2026-12-10T20:56:40.459585Z"
+    },
+    {
+      "name": "rust-poe-trade",
+      "version": "0.1.0",
+      "description": "Check the price of a Path of Exile item in one keystroke, on Linux with Hyprland",
+      "url": "https://crates.io/crates/rust-poe-trade",
+      "created_at": "2026-12-10T20:55:23.030096Z"
+    },
+    {
+      "name": "poe-trade",
+      "version": "0.1.0",
+      "description": "Trade filters, queries, rate limiting and price sources",
+      "url": "https://crates.io/crates/poe-trade",
+      "created_at": "2026-12-10T20:55:21.352300Z"
     }
   ]
 }
