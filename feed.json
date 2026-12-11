@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-10T21:31:04.259619+00:00",
+  "updated": "2026-12-11T22:32:55.641092+00:00",
   "items": [
     {
-      "name": "glowberry-mod-api",
-      "version": "0.0.0",
-      "description": "API for compiled Glowberry mods. This release only reserves the name.",
-      "url": "https://crates.io/crates/glowberry-mod-api",
-      "created_at": "2026-12-10T21:31:03.266800Z"
+      "name": "heap_master",
+      "version": "0.1.0",
+      "description": "Framework for executing recursive functions on the heap to provide stack-safety",
+      "url": "https://crates.io/crates/heap_master",
+      "created_at": "2026-12-11T22:32:50.677742Z"
     },
     {
-      "name": "duckdb-mtree",
+      "name": "lexicon-engine",
+      "version": "0.6.0",
+      "description": "The Lexicon search engine: full-text and semantic indexes kept in memory and stored on object storage.",
+      "url": "https://crates.io/crates/lexicon-engine",
+      "created_at": "2026-12-11T22:31:10.83509Z"
+    },
+    {
+      "name": "bald-pe-incr-weak-frontier",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-pe-incr-weak-frontier",
+      "created_at": "2026-12-11T22:30:04.423145Z"
+    },
+    {
+      "name": "ork",
+      "version": "0.1.0",
+      "description": "Oracle-mint on CDK: a Cashu mint that issues fully backed claims on Bitcoin difficulty changes over epoch spans and publishes signed resolutions",
+      "url": "https://crates.io/crates/ork",
+      "created_at": "2026-12-11T22:26:18.343317Z"
+    },
+    {
+      "name": "xtop-cli",
+      "version": "0.1.2",
+      "description": "A modern, cross-platform TUI system monitor written in Rust",
+      "url": "https://crates.io/crates/xtop-cli",
+      "created_at": "2026-12-11T22:22:42.308963Z"
+    },
+    {
+      "name": "gridplan-core",
+      "version": "0.1.0",
+      "description": "The calculation behind gridplan: futures of a street with heat pumps, cars and solar, judged by full power flows. Pure: no files, no clock, builds for WebAssembly",
+      "url": "https://crates.io/crates/gridplan-core",
+      "created_at": "2026-12-11T22:22:13.388551Z"
+    },
+    {
+      "name": "bald-pe-incr-symbol-policy",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-pe-incr-symbol-policy",
+      "created_at": "2026-12-11T22:19:59.973279Z"
+    },
+    {
+      "name": "ldlt-ttt",
+      "version": "0.1.0",
+      "description": "Deterministic no_std best-of-N tic-tac-toe state machine with a self-describing contract",
+      "url": "https://crates.io/crates/ldlt-ttt",
+      "created_at": "2026-12-11T22:19:01.248748Z"
+    },
+    {
+      "name": "aluminum-lib",
+      "version": "0.1.0",
+      "description": "a very small lib to simplify your life",
+      "url": "https://crates.io/crates/aluminum-lib",
+      "created_at": "2026-12-11T22:17:08.989849Z"
+    },
+    {
+      "name": "argvio-tower",
       "version": "0.1.1",
-      "description": "Load an mtree(8) report losslessly into a DuckDB database",
-      "url": "https://crates.io/crates/duckdb-mtree",
-      "created_at": "2026-12-10T21:29:17.772725Z"
+      "description": "tower layer for the argvio telemetry SDK: records the operations a long-running server handles (axum routes, tonic methods)",
+      "url": "https://crates.io/crates/argvio-tower",
+      "created_at": "2026-12-11T22:14:40.889488Z"
     },
     {
-      "name": "meridian-video",
+      "name": "oxium-sdk",
       "version": "0.1.0",
-      "description": "Frames of the Meridian compositor converted and encoded on the GPU through Vulkan Video",
-      "url": "https://crates.io/crates/meridian-video",
-      "created_at": "2026-12-10T21:28:24.911709Z"
+      "description": "Official Rust SDK umbrella crate for Oxium deterministic mobile UI & MITM WireMock automation (Android, iOS, React Native)",
+      "url": "https://crates.io/crates/oxium-sdk",
+      "created_at": "2026-12-11T22:12:27.311543Z"
     },
     {
-      "name": "meridian-time",
+      "name": "bald-pe-incr-state-codec",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-pe-incr-state-codec",
+      "created_at": "2026-12-11T22:10:08.020494Z"
+    },
+    {
+      "name": "polarstrike-agentic",
+      "version": "1.0.0",
+      "description": "A security-first agentic AI framework for Rust: sans-IO reasoning sessions, provenance-typed prompts, schema-validated actions, allow-listed typed tools, hard budgets, and durable step records.",
+      "url": "https://crates.io/crates/polarstrike-agentic",
+      "created_at": "2026-12-11T22:03:45.859284Z"
+    },
+    {
+      "name": "oxium-cli",
       "version": "0.1.0",
-      "description": "Dates and times as the session's locale writes them",
-      "url": "https://crates.io/crates/meridian-time",
-      "created_at": "2026-12-10T21:28:24.193161Z"
+      "description": "Single static CLI binary for Oxium mobile automation, CI execution, WireMock verification, and causal recording",
+      "url": "https://crates.io/crates/oxium-cli",
+      "created_at": "2026-12-11T22:01:54.043597Z"
     },
     {
-      "name": "meridian-icons",
+      "name": "bald-pe-icf-refine",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-pe-icf-refine",
+      "created_at": "2026-12-11T22:00:11.250607Z"
+    },
+    {
+      "name": "vetro-core",
       "version": "0.1.0",
-      "description": "Icons found in the session's icon theme, and the widgets' own drawn for Meridian",
-      "url": "https://crates.io/crates/meridian-icons",
-      "created_at": "2026-12-10T21:28:23.683569Z"
+      "description": "The pure part of vetro: springs, shapes, lens optics and the numbers of the look. No GPUI.",
+      "url": "https://crates.io/crates/vetro-core",
+      "created_at": "2026-12-11T21:56:48.149444Z"
     },
     {
-      "name": "cpcat",
-      "version": "1.1.0",
-      "description": "CopyCat: copy file contents to the clipboard from the terminal or the file manager",
-      "url": "https://crates.io/crates/cpcat",
-      "created_at": "2026-12-10T21:28:22.828623Z"
-    },
-    {
-      "name": "meridian-i18n",
+      "name": "clex-sync",
       "version": "0.1.0",
-      "description": "Fluent message catalogs with POSIX locale lookup and English fallback",
-      "url": "https://crates.io/crates/meridian-i18n",
-      "created_at": "2026-12-10T21:28:22.820271Z"
+      "description": "Encrypted peer-to-peer clipboard and file synchronization over the local network",
+      "url": "https://crates.io/crates/clex-sync",
+      "created_at": "2026-12-11T21:54:57.151584Z"
     },
     {
-      "name": "meridian-config",
+      "name": "clex-core",
       "version": "0.1.0",
-      "description": "Meridian's settings as TOML files: typed groups, locked writes, watching",
-      "url": "https://crates.io/crates/meridian-config",
-      "created_at": "2026-12-10T21:28:22.220355Z"
+      "description": "Clipboard synchronization state machine for Clex",
+      "url": "https://crates.io/crates/clex-core",
+      "created_at": "2026-12-11T21:54:54.153756Z"
     },
     {
-      "name": "bise",
+      "name": "sorka",
+      "version": "1.0.0",
+      "description": "Sorka by Shipmate: single-binary Rust cryptographic capability membrane for AI agents, MCP tool chains, and ambient-credential runtimes",
+      "url": "https://crates.io/crates/sorka",
+      "created_at": "2026-12-11T21:54:44.313876Z"
+    },
+    {
+      "name": "warpspec-value",
+      "version": "0.4.0",
+      "description": "Canonical TLC TLA+ value representation, ordering, equality, membership, lazy sets, and budgeted value construction",
+      "url": "https://crates.io/crates/warpspec-value",
+      "created_at": "2026-12-11T21:54:31.881537Z"
+    },
+    {
+      "name": "warpspec-gpu",
+      "version": "0.4.0",
+      "description": "Shared platform-independent GPU host orchestration for warpspec's CUDA and Metal backends",
+      "url": "https://crates.io/crates/warpspec-gpu",
+      "created_at": "2026-12-11T21:54:23.929983Z"
+    },
+    {
+      "name": "warpspec-sema",
+      "version": "0.4.0",
+      "description": "Shared TLA+ semantic resolution, TLC config override precedence, UniqueString interning, and module shadowing checks",
+      "url": "https://crates.io/crates/warpspec-sema",
+      "created_at": "2026-12-11T21:54:14.434554Z"
+    },
+    {
+      "name": "warpspec-abi",
+      "version": "0.4.0",
+      "description": "Shared no_std ABI constants, packed encodings, fault/stop types, and codegen constant emitters for warpspec",
+      "url": "https://crates.io/crates/warpspec-abi",
+      "created_at": "2026-12-11T21:53:35.849125Z"
+    },
+    {
+      "name": "ldlt-npu",
       "version": "0.1.0",
-      "description": "Local, offline semantic search for images and video. Pure-Rust single binary on the Burn Flex backend.",
-      "url": "https://crates.io/crates/bise",
-      "created_at": "2026-12-10T21:23:47.061644Z"
+      "description": "Deterministic no_std simulation of a weight-stationary systolic NPU",
+      "url": "https://crates.io/crates/ldlt-npu",
+      "created_at": "2026-12-11T21:53:09.458234Z"
     },
     {
-      "name": "emu198x-machine-commodore-pet-2001-320008",
-      "version": "0.53.3",
-      "description": "Original Commodore PET 2001 8 KiB assembly-320008 owner",
-      "url": "https://crates.io/crates/emu198x-machine-commodore-pet-2001-320008",
-      "created_at": "2026-12-10T21:23:16.949522Z"
+      "name": "errwise",
+      "version": "0.6.0",
+      "description": "LLM review of error handling and reliability, gated by a rule file you accept",
+      "url": "https://crates.io/crates/errwise",
+      "created_at": "2026-12-11T21:53:03.227741Z"
     },
     {
-      "name": "nestrs-store-kit",
+      "name": "bald-pe-icf-candidates",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-pe-icf-candidates",
+      "created_at": "2026-12-11T21:52:12.893112Z"
+    },
+    {
+      "name": "bald-pe-guid-policy",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-pe-guid-policy",
+      "created_at": "2026-12-11T21:51:59.76418Z"
+    },
+    {
+      "name": "oxium-mcp",
       "version": "0.1.0",
-      "description": "PostgreSQL and MySQL transactions, migrations and CLI for Nest Rust stores",
-      "url": "https://crates.io/crates/nestrs-store-kit",
-      "created_at": "2026-12-10T21:22:49.651045Z"
+      "description": "Model Context Protocol (MCP) server enabling AI agents to inspect mobile UI arenas, intercept/stub MITM APIs, and author verified Oxium specs",
+      "url": "https://crates.io/crates/oxium-mcp",
+      "created_at": "2026-12-11T21:50:50.422679Z"
     },
     {
-      "name": "x12-edifact-parser",
-      "version": "0.3.0",
-      "description": "X12 and EDIFACT parser: a borrowing tokenizer (returns slices of your input) for ANSI X12 and UN/EDIFACT interchanges, with delimiter detection, envelope checks and a streaming reader.",
-      "url": "https://crates.io/crates/x12-edifact-parser",
-      "created_at": "2026-12-10T21:17:59.220015Z"
+      "name": "thegan",
+      "version": "0.9.0",
+      "description": "A minimal local CLI and Telegram agent in Rust. Own agent loop, few dependencies, systemd for background work.",
+      "url": "https://crates.io/crates/thegan",
+      "created_at": "2026-12-11T21:47:22.942627Z"
     },
     {
-      "name": "keetanetwork-mobile",
-      "version": "0.1.0",
-      "description": "Wallet key operations for the KeetaNet mobile native module",
-      "url": "https://crates.io/crates/keetanetwork-mobile",
-      "created_at": "2026-12-10T21:17:22.441119Z"
-    },
-    {
-      "name": "yc-sdk-airflow",
-      "version": "0.1.0-rc.0",
-      "description": "Yandex Cloud SDK for Rust: airflow",
-      "url": "https://crates.io/crates/yc-sdk-airflow",
-      "created_at": "2026-12-10T21:15:55.173445Z"
-    },
-    {
-      "name": "applyverbalautopsy",
-      "version": "0.0.1",
-      "description": "AVA (apply verbal autopsy): accuracy measures for verbal autopsy cause-of-death methods (CSMF accuracy, chance-corrected concordance). The full program follows at verbalautopsy.org.",
-      "url": "https://crates.io/crates/applyverbalautopsy",
-      "created_at": "2026-12-10T21:15:37.279742Z"
-    },
-    {
-      "name": "emu198x-common-commodore-pet",
-      "version": "0.53.3",
-      "description": "Commodore PET (1977/79) \u2014 6502 + 6845 CRTC + 6520 PIA + 6522 VIA",
-      "url": "https://crates.io/crates/emu198x-common-commodore-pet",
-      "created_at": "2026-12-10T21:13:08.472425Z"
-    },
-    {
-      "name": "nestrs-platform-hyper",
-      "version": "0.1.0",
-      "description": "Native Hyper HTTP platform for the Rust port of NestJS v12.6.3",
-      "url": "https://crates.io/crates/nestrs-platform-hyper",
-      "created_at": "2026-12-10T21:12:06.906803Z"
-    },
-    {
-      "name": "glowberry-plugin",
-      "version": "0.0.0",
-      "description": "Guest API for Glowberry WebAssembly plugins. This release only reserves the name.",
-      "url": "https://crates.io/crates/glowberry-plugin",
-      "created_at": "2026-12-10T21:11:46.539924Z"
-    },
-    {
-      "name": "nestrs-i18n",
-      "version": "0.1.0",
-      "description": "Fluent translations and request locale resolution for Nest Rust",
-      "url": "https://crates.io/crates/nestrs-i18n",
-      "created_at": "2026-12-10T21:05:58.397063Z"
-    },
-    {
-      "name": "yc-sdk-iot",
-      "version": "0.1.0-rc.0",
-      "description": "Yandex Cloud SDK for Rust: iot",
-      "url": "https://crates.io/crates/yc-sdk-iot",
-      "created_at": "2026-12-10T21:05:47.740310Z"
-    },
-    {
-      "name": "emu198x-runtime-commodore-vic-20",
-      "version": "0.53.3",
-      "description": "Commodore VIC-20 family metadata and headless runtime wrapper",
-      "url": "https://crates.io/crates/emu198x-runtime-commodore-vic-20",
-      "created_at": "2026-12-10T21:02:59.464469Z"
-    },
-    {
-      "name": "polaroid_plot",
-      "version": "0.1.0",
-      "description": "Plots: the block `plot`, whose args are a plot spec and which adds a column of pictures.",
-      "url": "https://crates.io/crates/polaroid_plot",
-      "created_at": "2026-12-10T21:02:04.811214Z"
-    },
-    {
-      "name": "nestrs-schedule-macros",
-      "version": "0.1.0",
-      "description": "Proc macros for nestrs-schedule decorators.",
-      "url": "https://crates.io/crates/nestrs-schedule-macros",
-      "created_at": "2026-12-10T20:59:15.414035Z"
-    },
-    {
-      "name": "nestrs-event-emitter-macros",
-      "version": "0.1.0",
-      "description": "Proc macros for nestrs-event-emitter decorators.",
-      "url": "https://crates.io/crates/nestrs-event-emitter-macros",
-      "created_at": "2026-12-10T20:59:12.408025Z"
-    },
-    {
-      "name": "nestrs-cqrs-macros",
-      "version": "0.1.0",
-      "description": "Proc macros for nestrs-cqrs decorators.",
-      "url": "https://crates.io/crates/nestrs-cqrs-macros",
-      "created_at": "2026-12-10T20:59:11.471042Z"
-    },
-    {
-      "name": "nestrs-cache-manager-macros",
-      "version": "0.1.0",
-      "description": "Proc macros for nestrs-cache-manager decorators.",
-      "url": "https://crates.io/crates/nestrs-cache-manager-macros",
-      "created_at": "2026-12-10T20:59:10.212672Z"
-    },
-    {
-      "name": "nestrs-bull-macros",
-      "version": "0.1.0",
-      "description": "Proc macros for nestrs-bull decorators.",
-      "url": "https://crates.io/crates/nestrs-bull-macros",
-      "created_at": "2026-12-10T20:59:09.675342Z"
-    },
-    {
-      "name": "yc-sdk-metastore",
-      "version": "0.1.0-rc.0",
-      "description": "Yandex Cloud SDK for Rust: metastore",
-      "url": "https://crates.io/crates/yc-sdk-metastore",
-      "created_at": "2026-12-10T20:56:40.459585Z"
-    },
-    {
-      "name": "rust-poe-trade",
-      "version": "0.1.0",
-      "description": "Check the price of a Path of Exile item in one keystroke, on Linux with Hyprland",
-      "url": "https://crates.io/crates/rust-poe-trade",
-      "created_at": "2026-12-10T20:55:23.030096Z"
-    },
-    {
-      "name": "poe-trade",
-      "version": "0.1.0",
-      "description": "Trade filters, queries, rate limiting and price sources",
-      "url": "https://crates.io/crates/poe-trade",
-      "created_at": "2026-12-10T20:55:21.352300Z"
+      "name": "pqc-certs",
+      "version": "0.2.0",
+      "description": "100% Post-Quantum Native Certificates, Dual-Signed Validator Rosters, Fail-Closed Revocation, and RFC 9881 / RFC 9909 X.509 & PKCS#8 Bridge (ML-DSA / SLH-DSA / FN-DSA / ML-KEM)",
+      "url": "https://crates.io/crates/pqc-certs",
+      "created_at": "2026-12-11T21:41:55.185853Z"
     }
   ]
 }
