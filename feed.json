@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-12T21:10:07.856466+00:00",
+  "updated": "2026-12-13T20:30:46.518749+00:00",
   "items": [
     {
-      "name": "forvalte",
-      "version": "1.0.0",
-      "description": "Forvalte billing: offline license verification, purchase flow and webhook verification",
-      "url": "https://crates.io/crates/forvalte",
-      "created_at": "2026-12-12T21:09:44.230718Z"
+      "name": "kesto-mcp",
+      "version": "0.26.0",
+      "description": "Servidor MCP de Kesto: deja a un agente leer el estado de las copias y lanzar una, hablando con la API por HTTP.",
+      "url": "https://crates.io/crates/kesto-mcp",
+      "created_at": "2026-12-13T20:27:10.283801Z"
     },
     {
-      "name": "ruststack",
-      "version": "0.2.0",
-      "description": "Knowledge pipeline CLI for Rust-Super-Skills",
-      "url": "https://crates.io/crates/ruststack",
-      "created_at": "2026-12-12T21:07:38.733686Z"
+      "name": "openpbr-bsdf-src",
+      "version": "0.1.0+c91aad1d1ce1693e803f039d7c92c2965c4eb013",
+      "description": "Adobe's OpenPBR BSDF reference (openpbr-bsdf): its headers and lookup tables, for build scripts that compile them.",
+      "url": "https://crates.io/crates/openpbr-bsdf-src",
+      "created_at": "2026-12-13T20:27:07.023873Z"
     },
     {
-      "name": "usid",
+      "name": "libdeflate-gdeflate-sys",
+      "version": "0.1.0+8ba9502fb30d2bf728592d121f0d402e40c8cb05",
+      "description": "Raw Rust bindings to the GDeflate codec in NVIDIA's libdeflate fork, built from source.",
+      "url": "https://crates.io/crates/libdeflate-gdeflate-sys",
+      "created_at": "2026-12-13T20:26:59.047044Z"
+    },
+    {
+      "name": "dad-venue-raydium-cpmm",
       "version": "0.1.0",
-      "description": "USID (Unique Sorted ID): short, time-sortable, URL-safe unique IDs in base62 (20/24/26 chars). Library and CLI.",
-      "url": "https://crates.io/crates/usid",
-      "created_at": "2026-12-12T21:07:10.057319Z"
+      "description": "Raydium CPMM as a protocol module: its pool and fee-config accounts, what a swap pays on the pool's two vaults less the fees it owes, with the creator fee on the side the pool takes it and Token-2022 transfer fees priced as the program prices them, its two swap instructions, and the row it needs in the swap program's config.",
+      "url": "https://crates.io/crates/dad-venue-raydium-cpmm",
+      "created_at": "2026-12-13T20:26:52.003533Z"
     },
     {
-      "name": "ruststack-frontmatter",
-      "version": "0.2.0",
-      "description": "Minimal no_std frontmatter parser for Rust-Super-Skills documents",
-      "url": "https://crates.io/crates/ruststack-frontmatter",
-      "created_at": "2026-12-12T21:07:08.981677Z"
+      "name": "boreah",
+      "version": "0.5.0",
+      "description": "Byte-oriented register block emulation helper",
+      "url": "https://crates.io/crates/boreah",
+      "created_at": "2026-12-13T20:26:50.691468Z"
     },
     {
-      "name": "dicto",
-      "version": "0.8.0",
-      "description": "Write web apps the way you'd describe them \u2013 a tiny, friendly language that compiles to a single HTML file.",
-      "url": "https://crates.io/crates/dicto",
-      "created_at": "2026-12-12T21:05:55.977488Z"
+      "name": "boreah-macros",
+      "version": "0.5.0",
+      "description": "Register layout generation for Boreah",
+      "url": "https://crates.io/crates/boreah-macros",
+      "created_at": "2026-12-13T20:26:48.956157Z"
     },
     {
-      "name": "mpath-doh",
+      "name": "ldlt-kiln",
       "version": "0.1.0",
-      "description": "hio-based multi-source RFC 8484 DoH resolver with bootstrap IP pinning, hedged racing, and DNS poisoning filtering.",
-      "url": "https://crates.io/crates/mpath-doh",
-      "created_at": "2026-12-12T21:05:55.181333Z"
+      "description": "Reproducible build, packaging, simulation and verification toolchain for Lodolite Brix appliances.",
+      "url": "https://crates.io/crates/ldlt-kiln",
+      "created_at": "2026-12-13T20:25:11.905737Z"
     },
     {
-      "name": "reyra-link",
+      "name": "ldlt-brix-core",
       "version": "0.1.0",
-      "description": "The reyra link in two passes: the linker a reyra program names, which gives origin's start-up seals their image-relative constants.",
-      "url": "https://crates.io/crates/reyra-link",
-      "created_at": "2026-12-12T21:04:02.923095Z"
+      "description": "Minimum no_std contract for deterministic Lodolite Brix computational appliances",
+      "url": "https://crates.io/crates/ldlt-brix-core",
+      "created_at": "2026-12-13T20:24:54.383279Z"
     },
     {
-      "name": "bald-args-pe-lld",
+      "name": "tonka",
+      "version": "0.1.0-rc.1",
+      "description": "Track work with TODOs and Git.",
+      "url": "https://crates.io/crates/tonka",
+      "created_at": "2026-12-13T20:21:52.729293Z"
+    },
+    {
+      "name": "tonka-core",
+      "version": "0.1.0-rc.1",
+      "description": "Library behind the tonka CLI: items directory, anchor scanner, IDs, lint rules and git access.",
+      "url": "https://crates.io/crates/tonka-core",
+      "created_at": "2026-12-13T20:21:05.396758Z"
+    },
+    {
+      "name": "dad-venue-raydium-clmm",
+      "version": "0.1.0",
+      "description": "Raydium CLMM as a protocol module: its accounts, the walk of a swap across its ticks, its instruction, and the row it needs in the swap program's config.",
+      "url": "https://crates.io/crates/dad-venue-raydium-clmm",
+      "created_at": "2026-12-13T20:16:51.37797Z"
+    },
+    {
+      "name": "leo-scripting",
+      "version": "0.10.0",
+      "description": "Rhai scripts for leo-rs: `:script NAME` runs a bundled or user script against the outline, as one undo step.",
+      "url": "https://crates.io/crates/leo-scripting",
+      "created_at": "2026-12-13T20:16:23.652921Z"
+    },
+    {
+      "name": "leo-agent",
+      "version": "0.10.0",
+      "description": "Agents for leo-rs: `:ask PROMPT` sends a prompt, with outline text, to an agent such as `claude -p`, and inserts the reply below the cursor.",
+      "url": "https://crates.io/crates/leo-agent",
+      "created_at": "2026-12-13T20:16:22.637386Z"
+    },
+    {
+      "name": "mokki",
+      "version": "0.0.1-prerelease",
+      "description": "A TUI tool for analyzing tracing output",
+      "url": "https://crates.io/crates/mokki",
+      "created_at": "2026-12-13T20:15:42.354815Z"
+    },
+    {
+      "name": "arca-rs",
+      "version": "0.1.0",
+      "description": "Typed async Rust SDK for Argentina's ARCA (formerly AFIP) web services",
+      "url": "https://crates.io/crates/arca-rs",
+      "created_at": "2026-12-13T20:13:32.971263Z"
+    },
+    {
+      "name": "modtk-guest",
+      "version": "0.1.0",
+      "description": "Guest SDK for writing modtk mods in Rust",
+      "url": "https://crates.io/crates/modtk-guest",
+      "created_at": "2026-12-13T20:12:12.891752Z"
+    },
+    {
+      "name": "modtk",
+      "version": "0.1.0",
+      "description": "Engine-agnostic runtime for sandboxed WebAssembly mods on wasmtime",
+      "url": "https://crates.io/crates/modtk",
+      "created_at": "2026-12-13T20:11:28.246266Z"
+    },
+    {
+      "name": "bald-macho-arm",
       "version": "1.0.0",
       "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-args-pe-lld",
-      "created_at": "2026-12-12T21:03:11.535951Z"
+      "url": "https://crates.io/crates/bald-macho-arm",
+      "created_at": "2026-12-13T20:10:03.994661Z"
     },
     {
-      "name": "graft-lang",
-      "version": "0.1.0",
-      "description": "A canonical program form for agents, with a thin view for people",
-      "url": "https://crates.io/crates/graft-lang",
-      "created_at": "2026-12-12T21:00:45.626658Z"
-    },
-    {
-      "name": "bald-output-retain-sparse",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-output-retain-sparse",
-      "created_at": "2026-12-12T21:00:36.296681Z"
-    },
-    {
-      "name": "littlefriend",
-      "version": "0.1.0",
-      "description": "Privacy-first Little Friend analytics for desktop apps, CLIs and Rust services",
-      "url": "https://crates.io/crates/littlefriend",
-      "created_at": "2026-12-12T21:00:03.09693Z"
-    },
-    {
-      "name": "wg-smoltcp",
-      "version": "0.1.0",
-      "description": "no_std smoltcp Device adapter for wg-proto",
-      "url": "https://crates.io/crates/wg-smoltcp",
-      "created_at": "2026-12-12T20:59:16.427389Z"
-    },
-    {
-      "name": "wg-proto",
-      "version": "0.1.0",
-      "description": "no_std WireGuard wire protocol implementation for embedded devices",
-      "url": "https://crates.io/crates/wg-proto",
-      "created_at": "2026-12-12T20:58:57.739333Z"
-    },
-    {
-      "name": "kleene-cubecl",
-      "version": "0.6.0",
-      "description": "The kleene-sparse backend on GPUs through CubeCL (wgpu: Vulkan, Metal, DX12).",
-      "url": "https://crates.io/crates/kleene-cubecl",
-      "created_at": "2026-12-12T20:58:30.071388Z"
-    },
-    {
-      "name": "ksef-for-geeks",
-      "version": "1.0.1",
-      "description": "KSeF For Geeks - a terminal client for KSeF 2.0, the Polish National e-Invoice System",
-      "url": "https://crates.io/crates/ksef-for-geeks",
-      "created_at": "2026-12-12T20:58:00.46149Z"
-    },
-    {
-      "name": "mpath-nat",
-      "version": "0.1.0",
-      "description": "Sans-I/O 9-state NAT classifier and RFC 5389 STUN binding codec.",
-      "url": "https://crates.io/crates/mpath-nat",
-      "created_at": "2026-12-12T20:55:52.068656Z"
-    },
-    {
-      "name": "exact_distance",
-      "version": "0.1.0",
-      "description": "Exact comparison of planar distances for f64 points",
-      "url": "https://crates.io/crates/exact_distance",
-      "created_at": "2026-12-12T20:54:52.694901Z"
-    },
-    {
-      "name": "mpath-core",
-      "version": "0.1.0",
-      "description": "Standalone sans-I/O multipath multi-carrier ARQ protocol state machine.",
-      "url": "https://crates.io/crates/mpath-core",
-      "created_at": "2026-12-12T20:45:52.366087Z"
-    },
-    {
-      "name": "rknit-core",
-      "version": "0.0.1",
-      "description": "The library that stores the IR, and runs reads and renders",
-      "url": "https://crates.io/crates/rknit-core",
-      "created_at": "2026-12-12T20:35:57.817826Z"
-    },
-    {
-      "name": "mpath-link",
-      "version": "0.1.0",
-      "description": "Runtime-free datagram/stream link traits, async zero-copy OwnedBuf, and address types for mpath.",
-      "url": "https://crates.io/crates/mpath-link",
-      "created_at": "2026-12-12T20:35:52.477542Z"
-    },
-    {
-      "name": "loris",
-      "version": "0.1.0",
-      "description": "Single-pass, zero-BAM genomic profiling directly from bulk RNA-seq FASTQs: variants, fusions, ASE, CNV/cnLOH, cis-ASTS, cell-line fingerprinting, and microbial/viral QC",
-      "url": "https://crates.io/crates/loris",
-      "created_at": "2026-12-12T20:35:46.733427Z"
-    },
-    {
-      "name": "buchfink",
-      "version": "0.1.0",
-      "description": "A Rust library for reading and writing DATEV, ISO 20022 CAMT and hledger files.",
-      "url": "https://crates.io/crates/buchfink",
-      "created_at": "2026-12-12T20:35:40.506747Z"
-    },
-    {
-      "name": "loris-core",
-      "version": "0.1.0",
-      "description": "Core zero-BAM single-pass RNA-seq genomic profiling, variant calling, fusion detection, cell-line fingerprinting, ASE, CNV/cnLOH, and microbial screening engine for Loris",
-      "url": "https://crates.io/crates/loris-core",
-      "created_at": "2026-12-12T20:33:56.87895Z"
-    },
-    {
-      "name": "hasard-rp-hc05",
-      "version": "0.3.0",
-      "description": "Async no_std HC-05 Bluetooth UART driver for RP235x Hasard RISC-V cores.",
-      "url": "https://crates.io/crates/hasard-rp-hc05",
-      "created_at": "2026-12-12T20:28:50.847044Z"
-    },
-    {
-      "name": "forga",
-      "version": "0.0.1",
-      "description": "Ultrafast, graph-based organellar genome assembler written in Rust",
-      "url": "https://crates.io/crates/forga",
-      "created_at": "2026-12-12T20:25:52.318061Z"
-    },
-    {
-      "name": "mpath-ctl",
-      "version": "0.1.0",
-      "description": "Decoupled control-plane bootstrap and signaling channel traits for mpath.",
-      "url": "https://crates.io/crates/mpath-ctl",
-      "created_at": "2026-12-12T20:25:51.814944Z"
-    },
-    {
-      "name": "rknit",
-      "version": "0.0.2",
-      "description": "ReadKnit on the command line, and for assistants and a browser's extension: the `rknit` program, whose `rknit mcp` is a Model Context Protocol server and `rknit browser-host` a native messaging host",
-      "url": "https://crates.io/crates/rknit",
-      "created_at": "2026-12-12T20:25:51.357194Z"
-    },
-    {
-      "name": "readknit",
+      "name": "nyayapatra-converter-core",
       "version": "0.0.0",
-      "description": "The library that stores the IR, and runs reads and renders",
-      "url": "https://crates.io/crates/readknit",
-      "created_at": "2026-12-12T20:25:47.896246Z"
+      "description": "Preeti <-> Unicode Nepali text converter, plus a simple preview .docx converter",
+      "url": "https://crates.io/crates/nyayapatra-converter-core",
+      "created_at": "2026-12-13T20:08:52.640309Z"
     },
     {
-      "name": "rknit-sources",
-      "version": "0.0.1",
-      "description": "What ReadKnit reads into its IR, each a source: the web, its pages and their images",
-      "url": "https://crates.io/crates/rknit-sources",
-      "created_at": "2026-12-12T20:25:44.495598Z"
+      "name": "dotenv-stripout",
+      "version": "0.9.0",
+      "description": "A git filter that strips the values from committed .env files",
+      "url": "https://crates.io/crates/dotenv-stripout",
+      "created_at": "2026-12-13T20:08:36.936303Z"
     },
     {
-      "name": "rknit-plugins",
-      "version": "0.0.1",
-      "description": "ReadKnit's own export formats, each a plugin: EPUB, Markdown, JSONL, embedding chunks, Obsidian, TextPack, Logseq, Roam, Notion and a single HTML file",
-      "url": "https://crates.io/crates/rknit-plugins",
-      "created_at": "2026-12-12T20:25:42.968975Z"
+      "name": "nigiri",
+      "version": "0.1.0",
+      "description": "Implements WASI for wasmtime components without an async runtime",
+      "url": "https://crates.io/crates/nigiri",
+      "created_at": "2026-12-13T20:07:31.332843Z"
+    },
+    {
+      "name": "modtk-wit",
+      "version": "0.1.0",
+      "description": "WIT packages of modtk: the core package and the domain capabilities",
+      "url": "https://crates.io/crates/modtk-wit",
+      "created_at": "2026-12-13T20:06:51.2622Z"
+    },
+    {
+      "name": "dad-venue-pumpswap",
+      "version": "0.1.0",
+      "description": "PumpSwap as a protocol module: its accounts, what a swap pays, its instructions, the pool a coin's curve migrates into, and the row it needs in the swap program's config.",
+      "url": "https://crates.io/crates/dad-venue-pumpswap",
+      "created_at": "2026-12-13T20:06:49.098834Z"
+    },
+    {
+      "name": "modkit-tools",
+      "version": "0.3.0",
+      "description": "Generate Rust plugins and exchange local OCI layouts for Modkit hosts",
+      "url": "https://crates.io/crates/modkit-tools",
+      "created_at": "2026-12-13T20:06:18.207066Z"
+    },
+    {
+      "name": "pgpui-platform",
+      "version": "0.3.0-pled.1",
+      "description": "Selects the GPUI platform backend for the current target",
+      "url": "https://crates.io/crates/pgpui-platform",
+      "created_at": "2026-12-13T20:05:14.131103Z"
+    },
+    {
+      "name": "ommascore-sarif",
+      "version": "0.2.0",
+      "description": "Turn a SARIF 2.1.0 log into OmmaScore check-result/1 records",
+      "url": "https://crates.io/crates/ommascore-sarif",
+      "created_at": "2026-12-13T19:59:46.227991Z"
+    },
+    {
+      "name": "ommascore",
+      "version": "0.2.0",
+      "description": "ommascore: the command line (verdict, schema)",
+      "url": "https://crates.io/crates/ommascore",
+      "created_at": "2026-12-13T19:59:45.767103Z"
+    },
+    {
+      "name": "ommascore-core",
+      "version": "0.2.0",
+      "description": "OmmaScore: the check-result/1 record, health, verdict policy and bands (pure, no IO)",
+      "url": "https://crates.io/crates/ommascore-core",
+      "created_at": "2026-12-13T19:59:43.483783Z"
+    },
+    {
+      "name": "dad-venue-orca-whirlpool",
+      "version": "0.1.0",
+      "description": "Orca Whirlpool as a protocol module: its accounts, its scale from a tick to a price, the walk of a swap across its tick arrays under a fixed or an adaptive fee, its two swap instructions, and the row it needs in the swap program's config.",
+      "url": "https://crates.io/crates/dad-venue-orca-whirlpool",
+      "created_at": "2026-12-13T19:56:50.359498Z"
+    },
+    {
+      "name": "pgpui-platform-linux",
+      "version": "0.3.0-pled.1",
+      "description": "The Linux platform backend for GPUI, supporting Wayland and X11",
+      "url": "https://crates.io/crates/pgpui-platform-linux",
+      "created_at": "2026-12-13T19:55:10.58755Z"
     }
   ]
 }
