@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-14T23:42:05.813273+00:00",
+  "updated": "2026-12-16T01:40:27.803902+00:00",
   "items": [
     {
-      "name": "bald-macho-init-offsets",
+      "name": "iced_nostd_futures",
+      "version": "0.2.0",
+      "description": "Subscriptions and stream helpers for iced without an executor (no_std fork for embedded targets)",
+      "url": "https://crates.io/crates/iced_nostd_futures",
+      "created_at": "2026-12-16T01:37:56.527808Z"
+    },
+    {
+      "name": "oxssh-ssh3",
+      "version": "0.1.0",
+      "description": "HTTP/3-based SSH3 protocol client and server implementation for OxSSH",
+      "url": "https://crates.io/crates/oxssh-ssh3",
+      "created_at": "2026-12-16T01:37:45.021731Z"
+    },
+    {
+      "name": "werkright-core",
+      "version": "0.1.0",
+      "description": "Job listing and source registry types shared by the werkright crawler and API, the ingest contract",
+      "url": "https://crates.io/crates/werkright-core",
+      "created_at": "2026-12-16T01:35:28.246267Z"
+    },
+    {
+      "name": "reforge-colrm",
+      "version": "0.1.0",
+      "description": "Remove a range of display columns from fixed-width text using FreeBSD colrm rules for tabs, backspaces and wide characters.",
+      "url": "https://crates.io/crates/reforge-colrm",
+      "created_at": "2026-12-16T01:34:09.559595Z"
+    },
+    {
+      "name": "oxssh-ssh2",
+      "version": "0.1.0",
+      "description": "Post-quantum SSHv2 transport, SFTP, and helperless UDP-over-TCP proxy jump support for OxSSH",
+      "url": "https://crates.io/crates/oxssh-ssh2",
+      "created_at": "2026-12-16T01:27:15.809304Z"
+    },
+    {
+      "name": "bald-pe-incr-export-state",
       "version": "1.0.0",
       "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-macho-init-offsets",
-      "created_at": "2026-12-14T23:40:03.873898Z"
+      "url": "https://crates.io/crates/bald-pe-incr-export-state",
+      "created_at": "2026-12-16T01:24:36.419541Z"
     },
     {
-      "name": "topcoat-upload",
+      "name": "reforge-col",
       "version": "0.1.0",
-      "description": "Drag and drop uploads with previews and progress",
-      "url": "https://crates.io/crates/topcoat-upload",
-      "created_at": "2026-12-14T23:40:03.766468Z"
+      "description": "Reorder reverse and half-line feeds in ASCII manual pages and optionally flatten backspace overstrikes using FreeBSD col rules.",
+      "url": "https://crates.io/crates/reforge-col",
+      "created_at": "2026-12-16T01:20:54.146893Z"
     },
     {
-      "name": "connectstack-cli",
+      "name": "oxssh-session",
       "version": "0.1.0",
-      "description": "An agent-friendly command line for the Garmin Connect API, built on connectstack",
-      "url": "https://crates.io/crates/connectstack-cli",
-      "created_at": "2026-12-14T23:38:56.151894Z"
+      "description": "Persistent detached PTY session holder and reconnect buffer for OxSSH",
+      "url": "https://crates.io/crates/oxssh-session",
+      "created_at": "2026-12-16T01:16:29.652216Z"
     },
     {
-      "name": "connectstack",
+      "name": "gefe",
+      "version": "0.0.0",
+      "description": "Algorithm and programming on genotype and fenotype (phenotype).",
+      "url": "https://crates.io/crates/gefe",
+      "created_at": "2026-12-16T01:14:43.816587Z"
+    },
+    {
+      "name": "guiraffe-mermaid-renderer",
       "version": "0.1.0",
-      "description": "Unofficial client for the Garmin Connect API: wellness, activities, FIT files and workouts",
-      "url": "https://crates.io/crates/connectstack",
-      "created_at": "2026-12-14T23:38:43.173714Z"
+      "description": "Fast Mermaid diagram renderer in pure Rust - 23 diagram types, 100-1400x faster than mermaid-cli. GUIraffe fork of mermaid-rs-renderer 0.3.1.",
+      "url": "https://crates.io/crates/guiraffe-mermaid-renderer",
+      "created_at": "2026-12-16T01:14:11.090856Z"
     },
     {
-      "name": "iced-efl",
+      "name": "mac48",
       "version": "0.1.0",
-      "description": "An iced renderer for the Enlightenment Foundation Libraries (EFL), using native EFL widgets",
-      "url": "https://crates.io/crates/iced-efl",
-      "created_at": "2026-12-14T23:35:48.824505Z"
+      "description": "Parse and format 48-bit MAC addresses (EUI-48).",
+      "url": "https://crates.io/crates/mac48",
+      "created_at": "2026-12-16T01:11:46.474289Z"
     },
     {
-      "name": "tyre-parser",
+      "name": "inlean-numeric",
+      "version": "0.2.1",
+      "description": "Big-integer types of other crates as Lean's Nat, Int and BitVec in inlean",
+      "url": "https://crates.io/crates/inlean-numeric",
+      "created_at": "2026-12-16T01:08:13.169524Z"
+    },
+    {
+      "name": "iced_embedded_graphics",
       "version": "0.1.0",
-      "description": "Shared C-syntax lexer, tokens, token cursor and operator tables for the T and Ty parsers",
-      "url": "https://crates.io/crates/tyre-parser",
-      "created_at": "2026-12-14T23:35:21.021213Z"
+      "description": "An embedded-graphics renderer for iced-nostd (no_std iced for microcontrollers)",
+      "url": "https://crates.io/crates/iced_embedded_graphics",
+      "created_at": "2026-12-16T01:07:16.892981Z"
     },
     {
-      "name": "pavia-codegen",
+      "name": "oxssh-shell",
       "version": "0.1.0",
-      "description": "TypeScript client code generation from a Pavia manifest",
-      "url": "https://crates.io/crates/pavia-codegen",
-      "created_at": "2026-12-14T23:34:01.137835Z"
+      "description": "Opt-in Bash/Zsh local readline emulation, server-side PTY prober, trusted shell-hook integration, and nested OxSSH/tmux ANSI extension protocol (zero locks)",
+      "url": "https://crates.io/crates/oxssh-shell",
+      "created_at": "2026-12-16T01:05:56.056438Z"
     },
     {
-      "name": "pavia-codec",
+      "name": "batonlabs-turn",
       "version": "0.1.0",
-      "description": "Pavia typed codecs: contract values in the cbor and json data-section codecs",
-      "url": "https://crates.io/crates/pavia-codec",
-      "created_at": "2026-12-14T23:34:00.866653Z"
+      "description": "TURN protocol types and logic (RFC 8656), built on batonlabs-stun",
+      "url": "https://crates.io/crates/batonlabs-turn",
+      "created_at": "2026-12-16T01:05:47.817979Z"
     },
     {
-      "name": "pavia-contract",
+      "name": "batonlabs-stun",
       "version": "0.1.0",
-      "description": "Pavia contract type system, manifest reading and validation, fingerprint",
-      "url": "https://crates.io/crates/pavia-contract",
-      "created_at": "2026-12-14T23:33:59.202596Z"
+      "description": "Zero-copy STUN message parsing and encoding (RFC 8489)",
+      "url": "https://crates.io/crates/batonlabs-stun",
+      "created_at": "2026-12-16T01:05:45.375129Z"
     },
     {
-      "name": "pavia-proto",
+      "name": "reforge-asa",
       "version": "0.1.0",
-      "description": "Sans-IO core of the Pavia protocol: frames, stream and session state machines, data-section codecs",
-      "url": "https://crates.io/crates/pavia-proto",
-      "created_at": "2026-12-14T23:33:58.22822Z"
+      "description": "Translate Fortran ASA carriage controls into line breaks, page breaks and overprints. This product includes software developed by Winning Strategies, Inc.",
+      "url": "https://crates.io/crates/reforge-asa",
+      "created_at": "2026-12-16T01:03:54.201604Z"
     },
     {
-      "name": "pavia-contract-derive",
+      "name": "guiraffe-gpui-platform",
       "version": "0.1.0",
-      "description": "The derive macro for Pavia contract types",
-      "url": "https://crates.io/crates/pavia-contract-derive",
-      "created_at": "2026-12-14T23:33:57.813756Z"
+      "description": "gpui_platform: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-platform 0.1.15.",
+      "url": "https://crates.io/crates/guiraffe-gpui-platform",
+      "created_at": "2026-12-16T01:03:25.481437Z"
     },
     {
-      "name": "nonpoison",
-      "version": "1.0.0",
-      "description": "Non-poisoning synchronization primitives",
-      "url": "https://crates.io/crates/nonpoison",
-      "created_at": "2026-12-14T23:32:05.860085Z"
-    },
-    {
-      "name": "taracea-host-web",
+      "name": "lorebook",
       "version": "0.1.0",
-      "description": "DOM snapshot host for the Taracea cross-platform UI framework.",
-      "url": "https://crates.io/crates/taracea-host-web",
-      "created_at": "2026-12-14T23:31:53.207626Z"
+      "description": "lb: project memory for coding agents",
+      "url": "https://crates.io/crates/lorebook",
+      "created_at": "2026-12-16T01:03:19.504366Z"
     },
     {
-      "name": "bald-macho-incr-chain-pages",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-macho-incr-chain-pages",
-      "created_at": "2026-12-14T23:30:10.405323Z"
-    },
-    {
-      "name": "topcoat-layout",
+      "name": "lorebook-core",
       "version": "0.1.0",
-      "description": "Resizable, collapsible and reorderable panels",
-      "url": "https://crates.io/crates/topcoat-layout",
-      "created_at": "2026-12-14T23:30:04.033482Z"
+      "description": "Project memory for coding agents: a SQLite store of records cut into small pieces, with a deterministic text export",
+      "url": "https://crates.io/crates/lorebook-core",
+      "created_at": "2026-12-16T01:03:07.47539Z"
     },
     {
-      "name": "jsonapi-kit",
-      "version": "1.0.0",
-      "description": "JSON:API v1.1 document building, parsing, validation, and relationship resolution",
-      "url": "https://crates.io/crates/jsonapi-kit",
-      "created_at": "2026-12-14T23:29:36.224267Z"
-    },
-    {
-      "name": "tyre-il",
+      "name": "tamperlog-server",
       "version": "0.1.0",
-      "description": "Intermediate Language: shared error types, helpers, and re-exports for the Tyre compiler ecosystem",
-      "url": "https://crates.io/crates/tyre-il",
-      "created_at": "2026-12-14T23:26:14.093258Z"
+      "description": "HTTP server for tamperlog: append, read, anchor, verify and export tamper-evident audit chains in Postgres.",
+      "url": "https://crates.io/crates/tamperlog-server",
+      "created_at": "2026-12-16T01:00:29.208347Z"
     },
     {
-      "name": "taracea-host-tui",
+      "name": "rusttomo",
+      "version": "0.0.1",
+      "description": "RustTomo: pure-Rust cryo-electron tomography and subtomogram averaging toolkit",
+      "url": "https://crates.io/crates/rusttomo",
+      "created_at": "2026-12-16T00:55:56.287862Z"
+    },
+    {
+      "name": "oxssh-platform",
       "version": "0.1.0",
-      "description": "Terminal cell renderer, focus and input for the Taracea cross-platform UI framework.",
-      "url": "https://crates.io/crates/taracea-host-tui",
-      "created_at": "2026-12-14T23:21:36.739605Z"
+      "description": "Cross-platform PTY, TUN/TAP, privilege separation, and OS wrappers for OxSSH",
+      "url": "https://crates.io/crates/oxssh-platform",
+      "created_at": "2026-12-16T00:55:32.20499Z"
     },
     {
-      "name": "clickup-rust",
+      "name": "guiraffe-gpui-windows",
       "version": "0.1.0",
-      "description": "ClickUp from the terminal: read and update tasks, comment, and write Docs.",
-      "url": "https://crates.io/crates/clickup-rust",
-      "created_at": "2026-12-14T23:20:14.471091Z"
+      "description": "gpui_windows: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-windows 0.1.15.",
+      "url": "https://crates.io/crates/guiraffe-gpui-windows",
+      "created_at": "2026-12-16T00:52:32.269311Z"
     },
     {
-      "name": "bald-macho-icf-refine",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-macho-icf-refine",
-      "created_at": "2026-12-14T23:20:10.997238Z"
-    },
-    {
-      "name": "topcoat-command",
+      "name": "guiraffe-gpui-macos",
       "version": "0.1.0",
-      "description": "Searchable command palettes with keyboard shortcuts",
-      "url": "https://crates.io/crates/topcoat-command",
-      "created_at": "2026-12-14T23:20:04.191508Z"
+      "description": "gpui_macos: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-macos 0.1.15.",
+      "url": "https://crates.io/crates/guiraffe-gpui-macos",
+      "created_at": "2026-12-16T00:52:06.759859Z"
     },
     {
-      "name": "prism-visual",
-      "version": "0.4.0",
-      "description": "Visual quality checks for PRISM UI applications: headless captures, layout and contrast audits, and golden images.",
-      "url": "https://crates.io/crates/prism-visual",
-      "created_at": "2026-12-14T23:19:32.789355Z"
-    },
-    {
-      "name": "zenav1-aom",
+      "name": "native",
       "version": "0.1.0",
-      "description": "Pure-Rust AV1 codec tested against libaom v3.15.3. Re-exports the DSP kernels and the feature-gated decoder and encoder.",
-      "url": "https://crates.io/crates/zenav1-aom",
-      "created_at": "2026-12-14T23:18:58.178538Z"
+      "description": "Call native library functions with signatures chosen at runtime, like Python's ctypes",
+      "url": "https://crates.io/crates/native",
+      "created_at": "2026-12-16T00:51:43.620132Z"
     },
     {
-      "name": "zenav1-aom-encode",
+      "name": "reforge-sourceid",
       "version": "0.1.0",
-      "description": "Pure-Rust AV1 encoder tested against libaom v3.15.3: all-intra key-frame and GOOD video encoding with RD partition/mode/transform search, quantization, entropy coding, and bitstream packing.",
-      "url": "https://crates.io/crates/zenav1-aom-encode",
-      "created_at": "2026-12-14T23:18:35.75114Z"
+      "description": "Find embedded SCCS, RCS and Subversion version strings in source or binary data with FreeBSD what and ident matching rules",
+      "url": "https://crates.io/crates/reforge-sourceid",
+      "created_at": "2026-12-16T00:51:33.685762Z"
     },
     {
-      "name": "zenav1-aom-decode",
+      "name": "stubbing",
       "version": "0.1.0",
-      "description": "Pure-Rust AV1 decoder tested against libaom v3.15.3: tile reconstruction, intra/inter prediction, inverse transform, deblock, CDEF, loop restoration, superres, and film grain.",
-      "url": "https://crates.io/crates/zenav1-aom-decode",
-      "created_at": "2026-12-14T23:18:28.431734Z"
+      "description": "Place generated machine code into memory: executable arenas, live code patching, module lookup and a multi-part stub assembler",
+      "url": "https://crates.io/crates/stubbing",
+      "created_at": "2026-12-16T00:51:29.786079Z"
     },
     {
-      "name": "wolfgang",
+      "name": "ferrotwin",
+      "version": "0.0.0",
+      "description": "Native Android and iOS apps from Rust: one screen definition, generated Jetpack Compose and SwiftUI. Name reserved; the framework is published from its repository.",
+      "url": "https://crates.io/crates/ferrotwin",
+      "created_at": "2026-12-16T00:50:59.763804Z"
+    },
+    {
+      "name": "lipan-syntax",
       "version": "0.1.0",
-      "description": "Deterministic agent orchestration framework and swarm coordination crate for Marcellus: write-ownership leasing, mailbox framing, and UI projection.",
-      "url": "https://crates.io/crates/wolfgang",
-      "created_at": "2026-12-14T23:18:09.207634Z"
-    },
-    {
-      "name": "zenav1-aom-dsp",
-      "version": "0.1.0",
-      "description": "Consolidated DSP kernels for the pure-Rust libaom v3.15.3 port: transform, quant, txb, cdef, restore, intra, loopfilter, dist, inter, convolve, recon, dispatch, and the MSAC entropy coder.",
-      "url": "https://crates.io/crates/zenav1-aom-dsp",
-      "created_at": "2026-12-14T23:17:30.640888Z"
-    },
-    {
-      "name": "ci-setup",
-      "version": "0.3.3",
-      "description": "Gets a CI job ready in one step: the code, the pinned Rust toolchain and the dependency cache, at the same time.",
-      "url": "https://crates.io/crates/ci-setup",
-      "created_at": "2026-12-14T23:15:06.869212Z"
-    },
-    {
-      "name": "taracea-conformance",
-      "version": "0.1.0",
-      "description": "Scripted apps, golden JSON and validation harness for Taracea.",
-      "url": "https://crates.io/crates/taracea-conformance",
-      "created_at": "2026-12-14T23:10:50.183596Z"
-    },
-    {
-      "name": "bald-macho-dylib-search",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-macho-dylib-search",
-      "created_at": "2026-12-14T23:10:14.525259Z"
+      "description": "Streaming, incremental syntax highlighting for editors, terminals, and Markdown",
+      "url": "https://crates.io/crates/lipan-syntax",
+      "created_at": "2026-12-16T00:50:00.597983Z"
     }
   ]
 }
