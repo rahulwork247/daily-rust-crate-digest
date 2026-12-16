@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-16T01:40:27.803902+00:00",
+  "updated": "2026-12-16T16:24:06.977057+00:00",
   "items": [
     {
-      "name": "iced_nostd_futures",
-      "version": "0.2.0",
-      "description": "Subscriptions and stream helpers for iced without an executor (no_std fork for embedded targets)",
-      "url": "https://crates.io/crates/iced_nostd_futures",
-      "created_at": "2026-12-16T01:37:56.527808Z"
-    },
-    {
-      "name": "oxssh-ssh3",
+      "name": "crawlora-cbssports",
       "version": "0.1.0",
-      "description": "HTTP/3-based SSH3 protocol client and server implementation for OxSSH",
-      "url": "https://crates.io/crates/oxssh-ssh3",
-      "created_at": "2026-12-16T01:37:45.021731Z"
+      "description": "Async Rust client for Crawlora's hosted CBS Sports API. Access sports news, headlines, sections, articles, and authors. Requires a Crawlora API key.",
+      "url": "https://crates.io/crates/crawlora-cbssports",
+      "created_at": "2026-12-16T16:22:28.626887Z"
     },
     {
-      "name": "werkright-core",
-      "version": "0.1.0",
-      "description": "Job listing and source registry types shared by the werkright crawler and API, the ingest contract",
-      "url": "https://crates.io/crates/werkright-core",
-      "created_at": "2026-12-16T01:35:28.246267Z"
-    },
-    {
-      "name": "reforge-colrm",
-      "version": "0.1.0",
-      "description": "Remove a range of display columns from fixed-width text using FreeBSD colrm rules for tabs, backspaces and wide characters.",
-      "url": "https://crates.io/crates/reforge-colrm",
-      "created_at": "2026-12-16T01:34:09.559595Z"
-    },
-    {
-      "name": "oxssh-ssh2",
-      "version": "0.1.0",
-      "description": "Post-quantum SSHv2 transport, SFTP, and helperless UDP-over-TCP proxy jump support for OxSSH",
-      "url": "https://crates.io/crates/oxssh-ssh2",
-      "created_at": "2026-12-16T01:27:15.809304Z"
-    },
-    {
-      "name": "bald-pe-incr-export-state",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-pe-incr-export-state",
-      "created_at": "2026-12-16T01:24:36.419541Z"
-    },
-    {
-      "name": "reforge-col",
-      "version": "0.1.0",
-      "description": "Reorder reverse and half-line feeds in ASCII manual pages and optionally flatten backspace overstrikes using FreeBSD col rules.",
-      "url": "https://crates.io/crates/reforge-col",
-      "created_at": "2026-12-16T01:20:54.146893Z"
-    },
-    {
-      "name": "oxssh-session",
-      "version": "0.1.0",
-      "description": "Persistent detached PTY session holder and reconnect buffer for OxSSH",
-      "url": "https://crates.io/crates/oxssh-session",
-      "created_at": "2026-12-16T01:16:29.652216Z"
-    },
-    {
-      "name": "gefe",
-      "version": "0.0.0",
-      "description": "Algorithm and programming on genotype and fenotype (phenotype).",
-      "url": "https://crates.io/crates/gefe",
-      "created_at": "2026-12-16T01:14:43.816587Z"
-    },
-    {
-      "name": "guiraffe-mermaid-renderer",
-      "version": "0.1.0",
-      "description": "Fast Mermaid diagram renderer in pure Rust - 23 diagram types, 100-1400x faster than mermaid-cli. GUIraffe fork of mermaid-rs-renderer 0.3.1.",
-      "url": "https://crates.io/crates/guiraffe-mermaid-renderer",
-      "created_at": "2026-12-16T01:14:11.090856Z"
-    },
-    {
-      "name": "mac48",
-      "version": "0.1.0",
-      "description": "Parse and format 48-bit MAC addresses (EUI-48).",
-      "url": "https://crates.io/crates/mac48",
-      "created_at": "2026-12-16T01:11:46.474289Z"
-    },
-    {
-      "name": "inlean-numeric",
-      "version": "0.2.1",
-      "description": "Big-integer types of other crates as Lean's Nat, Int and BitVec in inlean",
-      "url": "https://crates.io/crates/inlean-numeric",
-      "created_at": "2026-12-16T01:08:13.169524Z"
-    },
-    {
-      "name": "iced_embedded_graphics",
-      "version": "0.1.0",
-      "description": "An embedded-graphics renderer for iced-nostd (no_std iced for microcontrollers)",
-      "url": "https://crates.io/crates/iced_embedded_graphics",
-      "created_at": "2026-12-16T01:07:16.892981Z"
-    },
-    {
-      "name": "oxssh-shell",
-      "version": "0.1.0",
-      "description": "Opt-in Bash/Zsh local readline emulation, server-side PTY prober, trusted shell-hook integration, and nested OxSSH/tmux ANSI extension protocol (zero locks)",
-      "url": "https://crates.io/crates/oxssh-shell",
-      "created_at": "2026-12-16T01:05:56.056438Z"
-    },
-    {
-      "name": "batonlabs-turn",
-      "version": "0.1.0",
-      "description": "TURN protocol types and logic (RFC 8656), built on batonlabs-stun",
-      "url": "https://crates.io/crates/batonlabs-turn",
-      "created_at": "2026-12-16T01:05:47.817979Z"
-    },
-    {
-      "name": "batonlabs-stun",
-      "version": "0.1.0",
-      "description": "Zero-copy STUN message parsing and encoding (RFC 8489)",
-      "url": "https://crates.io/crates/batonlabs-stun",
-      "created_at": "2026-12-16T01:05:45.375129Z"
-    },
-    {
-      "name": "reforge-asa",
-      "version": "0.1.0",
-      "description": "Translate Fortran ASA carriage controls into line breaks, page breaks and overprints. This product includes software developed by Winning Strategies, Inc.",
-      "url": "https://crates.io/crates/reforge-asa",
-      "created_at": "2026-12-16T01:03:54.201604Z"
-    },
-    {
-      "name": "guiraffe-gpui-platform",
-      "version": "0.1.0",
-      "description": "gpui_platform: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-platform 0.1.15.",
-      "url": "https://crates.io/crates/guiraffe-gpui-platform",
-      "created_at": "2026-12-16T01:03:25.481437Z"
-    },
-    {
-      "name": "lorebook",
-      "version": "0.1.0",
-      "description": "lb: project memory for coding agents",
-      "url": "https://crates.io/crates/lorebook",
-      "created_at": "2026-12-16T01:03:19.504366Z"
-    },
-    {
-      "name": "lorebook-core",
-      "version": "0.1.0",
-      "description": "Project memory for coding agents: a SQLite store of records cut into small pieces, with a deterministic text export",
-      "url": "https://crates.io/crates/lorebook-core",
-      "created_at": "2026-12-16T01:03:07.47539Z"
-    },
-    {
-      "name": "tamperlog-server",
-      "version": "0.1.0",
-      "description": "HTTP server for tamperlog: append, read, anchor, verify and export tamper-evident audit chains in Postgres.",
-      "url": "https://crates.io/crates/tamperlog-server",
-      "created_at": "2026-12-16T01:00:29.208347Z"
-    },
-    {
-      "name": "rusttomo",
+      "name": "bald-macho-incr-body",
       "version": "0.0.1",
-      "description": "RustTomo: pure-Rust cryo-electron tomography and subtomogram averaging toolkit",
-      "url": "https://crates.io/crates/rusttomo",
-      "created_at": "2026-12-16T00:55:56.287862Z"
+      "description": "Placeholder for a crate of the Bald linker.",
+      "url": "https://crates.io/crates/bald-macho-incr-body",
+      "created_at": "2026-12-16T16:19:59.619666Z"
     },
     {
-      "name": "oxssh-platform",
+      "name": "imgen-cli",
+      "version": "0.6.0",
+      "description": "CLI tool to generate images via Replicate, Gemini or Higgsfield",
+      "url": "https://crates.io/crates/imgen-cli",
+      "created_at": "2026-12-16T16:18:06.10761Z"
+    },
+    {
+      "name": "mettr",
       "version": "0.1.0",
-      "description": "Cross-platform PTY, TUN/TAP, privilege separation, and OS wrappers for OxSSH",
-      "url": "https://crates.io/crates/oxssh-platform",
-      "created_at": "2026-12-16T00:55:32.20499Z"
+      "description": "Sends a Rust app's events, errors, payments and subscriptions to mettr, live analytics for websites and SaaS products.",
+      "url": "https://crates.io/crates/mettr",
+      "created_at": "2026-12-16T16:16:38.065114Z"
     },
     {
-      "name": "guiraffe-gpui-windows",
+      "name": "rtci-ingest",
+      "version": "1.1.0",
+      "description": "Pure-Rust sans-I/O RTSP, RTMP, and SRT/MPEG-TS ingest bridge producing WebRTC RTP packets without transcoding",
+      "url": "https://crates.io/crates/rtci-ingest",
+      "created_at": "2026-12-16T16:15:05.923336Z"
+    },
+    {
+      "name": "reforge-pg-snapshot",
       "version": "0.1.0",
-      "description": "gpui_windows: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-windows 0.1.15.",
-      "url": "https://crates.io/crates/guiraffe-gpui-windows",
-      "created_at": "2026-12-16T00:52:32.269311Z"
+      "description": "Read PostgreSQL 17 pg_snapshot text and binary values and check top-level transaction visibility offline.",
+      "url": "https://crates.io/crates/reforge-pg-snapshot",
+      "created_at": "2026-12-16T16:14:24.264825Z"
     },
     {
-      "name": "guiraffe-gpui-macos",
+      "name": "oxitrace-router",
       "version": "0.1.0",
-      "description": "gpui_macos: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-macos 0.1.15.",
-      "url": "https://crates.io/crates/guiraffe-gpui-macos",
-      "created_at": "2026-12-16T00:52:06.759859Z"
+      "description": "Autorouter, optimizer and fanout engine of oxitrace",
+      "url": "https://crates.io/crates/oxitrace-router",
+      "created_at": "2026-12-16T16:14:16.900892Z"
     },
     {
-      "name": "native",
+      "name": "exponentialcms-client",
+      "version": "0.0.1",
+      "description": "Client of the Exponential CMS content REST API, generated from the kernel's headless contract (OpenAPI 3.1)",
+      "url": "https://crates.io/crates/exponentialcms-client",
+      "created_at": "2026-12-16T16:13:36.185713Z"
+    },
+    {
+      "name": "rtci-turn-ebpf",
+      "version": "1.1.0",
+      "description": "Linux eBPF XDP and TC kernel fast-path offload for rtci-turn ChannelData relaying",
+      "url": "https://crates.io/crates/rtci-turn-ebpf",
+      "created_at": "2026-12-16T16:13:25.955425Z"
+    },
+    {
+      "name": "rtci-record",
+      "version": "1.1.0",
+      "description": "Server-side A/V synchronized WebM/Matroska and fMP4 muxed recorder with keyframe-aligned segmentation for WebRTC",
+      "url": "https://crates.io/crates/rtci-record",
+      "created_at": "2026-12-16T16:13:18.317279Z"
+    },
+    {
+      "name": "vied",
       "version": "0.1.0",
-      "description": "Call native library functions with signatures chosen at runtime, like Python's ctypes",
-      "url": "https://crates.io/crates/native",
-      "created_at": "2026-12-16T00:51:43.620132Z"
+      "description": "A text editor",
+      "url": "https://crates.io/crates/vied",
+      "created_at": "2026-12-16T16:12:43.320828Z"
     },
     {
-      "name": "reforge-sourceid",
+      "name": "evbunpack-cli",
+      "version": "0.0.4",
+      "description": "Command-line binary for evbunpack-rs (Enigma Virtual Box unpacker)",
+      "url": "https://crates.io/crates/evbunpack-cli",
+      "created_at": "2026-12-16T16:10:52.645723Z"
+    },
+    {
+      "name": "bald-link-lto-summaries",
+      "version": "0.0.1",
+      "description": "Placeholder for a crate of the Bald linker.",
+      "url": "https://crates.io/crates/bald-link-lto-summaries",
+      "created_at": "2026-12-16T16:10:00.65324Z"
+    },
+    {
+      "name": "formepress-ps2pdf",
       "version": "0.1.0",
-      "description": "Find embedded SCCS, RCS and Subversion version strings in source or binary data with FreeBSD what and ident matching rules",
-      "url": "https://crates.io/crates/reforge-sourceid",
-      "created_at": "2026-12-16T00:51:33.685762Z"
+      "description": "Memory-safe PostScript-to-PDF container inspection, page geometry resolution, and distillation",
+      "url": "https://crates.io/crates/formepress-ps2pdf",
+      "created_at": "2026-12-16T16:08:13.91141Z"
     },
     {
-      "name": "stubbing",
+      "name": "formepress-ps",
       "version": "0.1.0",
-      "description": "Place generated machine code into memory: executable arenas, live code patching, module lookup and a multi-part stub assembler",
-      "url": "https://crates.io/crates/stubbing",
-      "created_at": "2026-12-16T00:51:29.786079Z"
+      "description": "Memory-safe PostScript stream cursors, print-container unwrapping, DSC 3.0 parsing, and interpreter foundations",
+      "url": "https://crates.io/crates/formepress-ps",
+      "created_at": "2026-12-16T16:08:12.160233Z"
     },
     {
-      "name": "ferrotwin",
-      "version": "0.0.0",
-      "description": "Native Android and iOS apps from Rust: one screen definition, generated Jetpack Compose and SwiftUI. Name reserved; the framework is published from its repository.",
-      "url": "https://crates.io/crates/ferrotwin",
-      "created_at": "2026-12-16T00:50:59.763804Z"
-    },
-    {
-      "name": "lipan-syntax",
+      "name": "crawlora-courtyard",
       "version": "0.1.0",
-      "description": "Streaming, incremental syntax highlighting for editors, terminals, and Markdown",
-      "url": "https://crates.io/crates/lipan-syntax",
-      "created_at": "2026-12-16T00:50:00.597983Z"
+      "description": "Async Rust client for Crawlora's hosted Courtyard API. Access collectible marketplace listings, offers, recent sales, vault activity, and price guides. Requires a Crawlora API key.",
+      "url": "https://crates.io/crates/crawlora-courtyard",
+      "created_at": "2026-12-16T16:07:19.809059Z"
+    },
+    {
+      "name": "oxitrace-io",
+      "version": "0.1.0",
+      "description": "Specctra DSN, SES and KiCad readers and writers for oxitrace",
+      "url": "https://crates.io/crates/oxitrace-io",
+      "created_at": "2026-12-16T16:03:37.053187Z"
+    },
+    {
+      "name": "reforge-pg-size",
+      "version": "0.1.0",
+      "description": "Format signed byte counts and parse size strings with PostgreSQL 17's pg_size_pretty(bigint) and pg_size_bytes(text) rules.",
+      "url": "https://crates.io/crates/reforge-pg-size",
+      "created_at": "2026-12-16T16:01:39.795199Z"
+    },
+    {
+      "name": "bald-link-lto-select",
+      "version": "0.0.1",
+      "description": "Placeholder for a crate of the Bald linker.",
+      "url": "https://crates.io/crates/bald-link-lto-select",
+      "created_at": "2026-12-16T16:00:06.408414Z"
+    },
+    {
+      "name": "oxitrace-viewer",
+      "version": "0.1.0",
+      "description": "Live routing viewer of the oxitrace autorouter",
+      "url": "https://crates.io/crates/oxitrace-viewer",
+      "created_at": "2026-12-16T15:58:16.593303Z"
+    },
+    {
+      "name": "oxitrace-board",
+      "version": "0.1.0",
+      "description": "Board model, search trees and design rule checks of the oxitrace autorouter",
+      "url": "https://crates.io/crates/oxitrace-board",
+      "created_at": "2026-12-16T15:58:13.975087Z"
+    },
+    {
+      "name": "oxitrace-protocol",
+      "version": "0.1.0",
+      "description": "Daemon protocol and transport of the oxitrace autorouter",
+      "url": "https://crates.io/crates/oxitrace-protocol",
+      "created_at": "2026-12-16T15:58:10.64085Z"
+    },
+    {
+      "name": "oxitrace-geometry",
+      "version": "0.1.0",
+      "description": "Integer geometry primitives of the oxitrace autorouter",
+      "url": "https://crates.io/crates/oxitrace-geometry",
+      "created_at": "2026-12-16T15:58:09.499194Z"
+    },
+    {
+      "name": "oxitrace-analytics",
+      "version": "0.1.0",
+      "description": "Job analytics sinks for the oxitrace autorouter",
+      "url": "https://crates.io/crates/oxitrace-analytics",
+      "created_at": "2026-12-16T15:58:08.22572Z"
+    },
+    {
+      "name": "magic-mapper-webos",
+      "version": "0.1.0",
+      "description": "Read LG Magic Remote input and execute mapped actions on rooted webOS TVs",
+      "url": "https://crates.io/crates/magic-mapper-webos",
+      "created_at": "2026-12-16T15:57:49.277793Z"
+    },
+    {
+      "name": "magic-mapper-core",
+      "version": "0.1.0",
+      "description": "Parse LG Magic Remote mappings and route button events without device access",
+      "url": "https://crates.io/crates/magic-mapper-core",
+      "created_at": "2026-12-16T15:57:31.559767Z"
+    },
+    {
+      "name": "imcp2-session-api",
+      "version": "0.0.1",
+      "description": "Candid types, constants and shared rules for the imcp2 session canister, the store imcp2 backends use to share OAuth and Internet Identity sessions.",
+      "url": "https://crates.io/crates/imcp2-session-api",
+      "created_at": "2026-12-16T15:57:01.762728Z"
+    },
+    {
+      "name": "chromatic-hardware",
+      "version": "0.4.0",
+      "description": "CHL (Chromatic Hardware Library) \u2014 pure-Rust hardware monitoring library for Windows 10/11 and Linux",
+      "url": "https://crates.io/crates/chromatic-hardware",
+      "created_at": "2026-12-16T15:56:50.615717Z"
+    },
+    {
+      "name": "tower-session-dbsc",
+      "version": "0.1.0",
+      "description": "Server side of Device Bound Session Credentials as a tower middleware",
+      "url": "https://crates.io/crates/tower-session-dbsc",
+      "created_at": "2026-12-16T15:54:25.768836Z"
+    },
+    {
+      "name": "crawlora-yelp",
+      "version": "0.1.0",
+      "description": "Async Rust client for Crawlora's hosted Yelp API. Access local business search, business details, reviews, menus, photos, and geocoding. Requires a Crawlora API key.",
+      "url": "https://crates.io/crates/crawlora-yelp",
+      "created_at": "2026-12-16T15:52:21.349008Z"
     }
   ]
 }
