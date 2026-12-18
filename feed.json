@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-17T11:59:11.350162+00:00",
+  "updated": "2026-12-18T11:41:34.294933+00:00",
   "items": [
     {
-      "name": "reforge-pg-xml-name",
-      "version": "0.1.0",
-      "description": "Map PostgreSQL identifiers to SQL/XML element and attribute names, decode four-digit escapes and check round-trip compatibility.",
-      "url": "https://crates.io/crates/reforge-pg-xml-name",
-      "created_at": "2026-12-17T11:57:56.692488Z"
-    },
-    {
-      "name": "unicode-ranges",
-      "version": "0.0.1",
-      "description": "The package provides arithmetic on ranges of Unicode codepoints.",
-      "url": "https://crates.io/crates/unicode-ranges",
-      "created_at": "2026-12-17T11:57:52.050373Z"
-    },
-    {
-      "name": "geolocation-for-rust-laravel",
-      "version": "0.1.0",
-      "description": "Geolocation for Laravel Rust: IP, address and reverse lookups through a provider pipeline, a native MaxMind database reader, distances and distance matrices, and spherical geometry.",
-      "url": "https://crates.io/crates/geolocation-for-rust-laravel",
-      "created_at": "2026-12-17T11:56:11.761222Z"
-    },
-    {
-      "name": "veilrig-mcp",
-      "version": "0.2.0",
-      "description": "Model Context Protocol server exposing Veilrig's screen, input and agent",
-      "url": "https://crates.io/crates/veilrig-mcp",
-      "created_at": "2026-12-17T11:55:17.291633Z"
-    },
-    {
-      "name": "nasca",
-      "version": "0.1.0",
-      "description": "Generate citation-backed OpenAPI 3.1.0 specifications from source code",
-      "url": "https://crates.io/crates/nasca",
-      "created_at": "2026-12-17T11:54:01.774411Z"
-    },
-    {
-      "name": "bald-pe-incr",
-      "version": "0.0.1",
-      "description": "Placeholder for a crate of the Bald linker.",
-      "url": "https://crates.io/crates/bald-pe-incr",
-      "created_at": "2026-12-17T11:49:58.235596Z"
-    },
-    {
-      "name": "rustx-anyrender-vello-cpu",
-      "version": "0.20.0",
-      "description": "vello_cpu backend for anyrender (fork for rustx: see vendor/README.md in the rustx repository)",
-      "url": "https://crates.io/crates/rustx-anyrender-vello-cpu",
-      "created_at": "2026-12-17T11:48:56.118838Z"
-    },
-    {
-      "name": "rustx-vello-cpu",
+      "name": "ac-fit",
       "version": "0.5.0",
-      "description": "A CPU-based renderer for Vello, optimized for SIMD and multithreaded execution. (fork for rustx: see vendor/README.md in the rustx repository)",
-      "url": "https://crates.io/crates/rustx-vello-cpu",
-      "created_at": "2026-12-17T11:47:47.278606Z"
+      "description": "Resource-fit categories and Rust type candidates for local-first ledger semantics (I-17..I-19)",
+      "url": "https://crates.io/crates/ac-fit",
+      "created_at": "2026-12-18T11:41:33.718312Z"
     },
     {
-      "name": "rustx-blitz-html",
-      "version": "0.3.0-beta.7",
-      "description": "Blitz HTML parser (fork for rustx: see vendor/README.md in the rustx repository)",
-      "url": "https://crates.io/crates/rustx-blitz-html",
-      "created_at": "2026-12-17T11:46:37.198505Z"
-    },
-    {
-      "name": "http-client-rate-limits-for-rust-laravel",
+      "name": "reforge-apt-release-window",
       "version": "0.1.0",
-      "description": "Rate limits for outgoing requests made with Laravel Rust's HTTP client: sliding windows, compound limits, server backoff and shared stores.",
-      "url": "https://crates.io/crates/http-client-rate-limits-for-rust-laravel",
-      "created_at": "2026-12-17T11:45:14.210343Z"
+      "description": "Explain when APT considers repository metadata expired or too far in the future using Release timestamps and policy settings.",
+      "url": "https://crates.io/crates/reforge-apt-release-window",
+      "created_at": "2026-12-18T11:40:55.80759Z"
     },
     {
-      "name": "veilrig-overlay",
-      "version": "0.2.0",
-      "description": "Native click-through screen overlay (annotations, status, Stop button) for Veilrig",
-      "url": "https://crates.io/crates/veilrig-overlay",
-      "created_at": "2026-12-17T11:45:00.979127Z"
-    },
-    {
-      "name": "veilrig-agent",
-      "version": "0.2.0",
-      "description": "Real-time agent loop for Veilrig",
-      "url": "https://crates.io/crates/veilrig-agent",
-      "created_at": "2026-12-17T11:45:00.109353Z"
-    },
-    {
-      "name": "veilrig-platform",
-      "version": "0.2.0",
-      "description": "OS backends for Veilrig (X11 today; macOS/Windows planned)",
-      "url": "https://crates.io/crates/veilrig-platform",
-      "created_at": "2026-12-17T11:44:57.255676Z"
-    },
-    {
-      "name": "veilrig-models",
-      "version": "0.2.0",
-      "description": "Model providers for Veilrig: Anthropic, OpenAI-compatible, Gemini, and a scripted mock",
-      "url": "https://crates.io/crates/veilrig-models",
-      "created_at": "2026-12-17T11:44:56.103502Z"
-    },
-    {
-      "name": "veilrig-core",
-      "version": "0.2.0",
-      "description": "Core types, traits and safety policy for Veilrig",
-      "url": "https://crates.io/crates/veilrig-core",
-      "created_at": "2026-12-17T11:44:52.978967Z"
-    },
-    {
-      "name": "reforge-ffmpeg-dict",
+      "name": "naiad-treeview",
       "version": "0.1.0",
-      "description": "Parse and serialize FFmpeg option dictionaries with quoted values, escaped separators and configurable duplicate-key handling.",
-      "url": "https://crates.io/crates/reforge-ffmpeg-dict",
-      "created_at": "2026-12-17T11:43:05.147092Z"
+      "description": "Tree views for naiad, a Rust port of Mermaid v13.",
+      "url": "https://crates.io/crates/naiad-treeview",
+      "created_at": "2026-12-18T11:39:05.681635Z"
     },
     {
-      "name": "remember-code",
+      "name": "const-args-derive",
+      "version": "0.0.3",
+      "description": "Derive macros for const-args",
+      "url": "https://crates.io/crates/const-args-derive",
+      "created_at": "2026-12-18T11:39:03.531189Z"
+    },
+    {
+      "name": "filter-repo-core",
+      "version": "0.1.0",
+      "description": "In-memory history rewriting, repository analysis and detection for filter-repo-rs",
+      "url": "https://crates.io/crates/filter-repo-core",
+      "created_at": "2026-12-18T11:34:25.757363Z"
+    },
+    {
+      "name": "nsh-icons-emojione-v1",
+      "version": "0.1.0",
+      "description": "Emoji One (v1) for NSH: publisher SVG documents and static poses",
+      "url": "https://crates.io/crates/nsh-icons-emojione-v1",
+      "created_at": "2026-12-18T11:34:09.060835Z"
+    },
+    {
+      "name": "entelechy-jit",
       "version": "0.2.0",
-      "description": "Local-first procedural memory engine and MCP server for AI coding agents powered by sqlite-vec and fastembed",
-      "url": "https://crates.io/crates/remember-code",
-      "created_at": "2026-12-17T11:42:31.17797Z"
+      "description": "JIT backend: compiles Entelechy IR to native code through Cranelift, or to WebAssembly where Entelechy is WebAssembly, and runs it on the CPU",
+      "url": "https://crates.io/crates/entelechy-jit",
+      "created_at": "2026-12-18T11:32:45.741127Z"
     },
     {
-      "name": "rustx-blitz-dom",
-      "version": "0.3.0-beta.7",
-      "description": "Blitz DOM implementation (fork for rustx: see vendor/README.md in the rustx repository)",
-      "url": "https://crates.io/crates/rustx-blitz-dom",
-      "created_at": "2026-12-17T11:42:28.65112Z"
+      "name": "epahichan",
+      "version": "0.1.0",
+      "description": "Ask a person to sign a PDF with their own certificate, from your server.",
+      "url": "https://crates.io/crates/epahichan",
+      "created_at": "2026-12-18T11:30:21.249221Z"
     },
     {
-      "name": "ripseek",
-      "version": "1.0.0",
-      "description": "Blazing-fast file, symbol, and Tree-sitter AST search & structural editing CLI for developers and AI agents",
-      "url": "https://crates.io/crates/ripseek",
-      "created_at": "2026-12-17T11:41:54.953834Z"
+      "name": "functable",
+      "version": "0.1.0",
+      "description": "Hand-written vtables, type-list jump tables and keyed function tables (no_std, no dyn, no statics)",
+      "url": "https://crates.io/crates/functable",
+      "created_at": "2026-12-18T11:30:19.591552Z"
     },
     {
-      "name": "rustx-stylo-taffy",
-      "version": "0.3.0-beta.7",
-      "description": "Interop crate for the stylo and taffy crates (fork for rustx: see vendor/README.md in the rustx repository)",
-      "url": "https://crates.io/crates/rustx-stylo-taffy",
-      "created_at": "2026-12-17T11:40:06.815775Z"
+      "name": "functable-macros",
+      "version": "0.1.0",
+      "description": "Derive macros for functable (use them through the functable crate)",
+      "url": "https://crates.io/crates/functable-macros",
+      "created_at": "2026-12-18T11:30:14.19589Z"
     },
     {
-      "name": "bald-pe-incr-selection-order",
+      "name": "naiad-treemap",
+      "version": "0.1.0",
+      "description": "Treemaps for naiad, a port of Mermaid v13's treemap diagram.",
+      "url": "https://crates.io/crates/naiad-treemap",
+      "created_at": "2026-12-18T11:28:56.359345Z"
+    },
+    {
+      "name": "reforge-uki-entry",
+      "version": "0.1.0",
+      "description": "Derive systemd boot entry IDs, titles, versions and sort keys from unified kernel image metadata.",
+      "url": "https://crates.io/crates/reforge-uki-entry",
+      "created_at": "2026-12-18T11:28:35.457489Z"
+    },
+    {
+      "name": "firstorder-cli",
       "version": "0.0.1",
-      "description": "Placeholder for a crate of the Bald linker.",
-      "url": "https://crates.io/crates/bald-pe-incr-selection-order",
-      "created_at": "2026-12-17T11:39:58.183853Z"
+      "description": "Placeholder for firstorder, an agent factory. It holds no code; nothing is released yet.",
+      "url": "https://crates.io/crates/firstorder-cli",
+      "created_at": "2026-12-18T11:26:59.527533Z"
     },
     {
-      "name": "rustx-taffy",
-      "version": "0.16.1",
-      "description": "A flexible UI layout library  (fork for rustx: see vendor/README.md in the rustx repository)",
-      "url": "https://crates.io/crates/rustx-taffy",
-      "created_at": "2026-12-17T11:37:58.708905Z"
-    },
-    {
-      "name": "desktop-remote-kit",
-      "version": "0.2.0",
-      "description": "Tray, Windows autostart, optional Telegram remote and GitHub update check for self-contained desktop apps",
-      "url": "https://crates.io/crates/desktop-remote-kit",
-      "created_at": "2026-12-17T11:36:26.401477Z"
-    },
-    {
-      "name": "ota-sign",
-      "version": "0.2.0",
-      "description": "Incremental OTA updates: Ed25519-signed manifest with rollback protection and SHA-512 content-addressed blobs",
-      "url": "https://crates.io/crates/ota-sign",
-      "created_at": "2026-12-17T11:36:07.980204Z"
-    },
-    {
-      "name": "money-for-rust-laravel",
-      "version": "0.1.0",
-      "description": "Exact, currency-safe money for Laravel Rust: arbitrary-precision amounts, ISO 4217 and custom currencies, en/sk formatting, discounts, tax and ECB exchange rates.",
-      "url": "https://crates.io/crates/money-for-rust-laravel",
-      "created_at": "2026-12-17T11:34:21.509941Z"
-    },
-    {
-      "name": "bald-pe-incr-permissions",
+      "name": "firstorder",
       "version": "0.0.1",
-      "description": "Placeholder for a crate of the Bald linker.",
-      "url": "https://crates.io/crates/bald-pe-incr-permissions",
-      "created_at": "2026-12-17T11:29:58.160061Z"
+      "description": "Placeholder for firstorder, an agent factory. It holds no code; nothing is released yet.",
+      "url": "https://crates.io/crates/firstorder",
+      "created_at": "2026-12-18T11:26:57.608624Z"
     },
     {
-      "name": "munus-a2a",
-      "version": "0.0.0",
-      "description": "munus's connector to an agent that speaks A2A 1.0.",
-      "url": "https://crates.io/crates/munus-a2a",
-      "created_at": "2026-12-17T11:29:25.796155Z"
-    },
-    {
-      "name": "munus-api-a2a",
-      "version": "0.0.0",
-      "description": "munus's edge that speaks A2A 1.0: agent cards, sending, tasks, lists and streams.",
-      "url": "https://crates.io/crates/munus-api-a2a",
-      "created_at": "2026-12-17T11:29:23.355057Z"
-    },
-    {
-      "name": "munus-listen",
-      "version": "0.0.0",
-      "description": "The listener that munus's HTTP servers share: its connections, its drain and the calls it holds.",
-      "url": "https://crates.io/crates/munus-listen",
-      "created_at": "2026-12-17T11:29:20.918557Z"
-    },
-    {
-      "name": "reforge-display-matrix",
+      "name": "nsh-icons-emojione-monotone",
       "version": "0.1.0",
-      "description": "Read rotation from MP4 and FFmpeg display matrices, build fixed-point rotations and flip axes without decoding video.",
-      "url": "https://crates.io/crates/reforge-display-matrix",
-      "created_at": "2026-12-17T11:28:37.830808Z"
+      "description": "Emoji One (Monotone) for NSH: publisher SVG documents and static poses",
+      "url": "https://crates.io/crates/nsh-icons-emojione-monotone",
+      "created_at": "2026-12-18T11:24:08.124771Z"
+    },
+    {
+      "name": "entelechy-gpu",
+      "version": "0.2.0",
+      "description": "GPU backend: emits WGSL from Entelechy IR and runs it as compute dispatches through wgpu",
+      "url": "https://crates.io/crates/entelechy-gpu",
+      "created_at": "2026-12-18T11:21:51.585507Z"
+    },
+    {
+      "name": "flat-rpc",
+      "version": "0.1.0-beta.1",
+      "description": "Rust runtime for flat-rpc with optional WebSocket transport",
+      "url": "https://crates.io/crates/flat-rpc",
+      "created_at": "2026-12-18T11:20:36.340281Z"
+    },
+    {
+      "name": "bitcoin-p2mr-taproot-primitives",
+      "version": "0.1.0",
+      "description": "Taproot stuff destined for bitcoin-primitives",
+      "url": "https://crates.io/crates/bitcoin-p2mr-taproot-primitives",
+      "created_at": "2026-12-18T11:20:18.105664Z"
+    },
+    {
+      "name": "bitcoin-p2mr-key-expression",
+      "version": "0.1.0",
+      "description": "Bitcoin key expression and deterministic derivation",
+      "url": "https://crates.io/crates/bitcoin-p2mr-key-expression",
+      "created_at": "2026-12-18T11:20:15.701777Z"
+    },
+    {
+      "name": "curs3d",
+      "version": "0.1.0",
+      "description": "Run any command under hostile but realistic conditions and report what broke.",
+      "url": "https://crates.io/crates/curs3d",
+      "created_at": "2026-12-18T11:19:27.445997Z"
+    },
+    {
+      "name": "naiad-timeline",
+      "version": "0.1.0",
+      "description": "Timelines for naiad, a Rust port of Mermaid v13.",
+      "url": "https://crates.io/crates/naiad-timeline",
+      "created_at": "2026-12-18T11:18:48.696562Z"
+    },
+    {
+      "name": "reforge-systemd-specifier",
+      "version": "0.1.0",
+      "description": "Expand systemd percent specifiers from a supplied table, detect unknown keys and enforce a byte limit.",
+      "url": "https://crates.io/crates/reforge-systemd-specifier",
+      "created_at": "2026-12-18T11:15:50.49045Z"
+    },
+    {
+      "name": "nsh-icons-emojione",
+      "version": "0.1.0",
+      "description": "Emoji One (Colored) for NSH: publisher SVG documents and static poses",
+      "url": "https://crates.io/crates/nsh-icons-emojione",
+      "created_at": "2026-12-18T11:14:08.507585Z"
+    },
+    {
+      "name": "flat-rpc-websocket",
+      "version": "0.1.0-beta.1",
+      "description": "WebSocket transport for flat-rpc servers",
+      "url": "https://crates.io/crates/flat-rpc-websocket",
+      "created_at": "2026-12-18T11:11:50.130354Z"
+    },
+    {
+      "name": "entelechy-cpu",
+      "version": "0.2.0",
+      "description": "CPU backend: executes validated Entelechy IR through the Capability ABI",
+      "url": "https://crates.io/crates/entelechy-cpu",
+      "created_at": "2026-12-18T11:10:20.295737Z"
+    },
+    {
+      "name": "naiad-state",
+      "version": "0.1.0",
+      "description": "State diagrams for naiad, a Rust port of Mermaid v13.",
+      "url": "https://crates.io/crates/naiad-state",
+      "created_at": "2026-12-18T11:08:41.291164Z"
+    },
+    {
+      "name": "galv",
+      "version": "0.1.0",
+      "description": "Modular, Cargo-native build, run, and test accelerator for Rust (Galvanize)",
+      "url": "https://crates.io/crates/galv",
+      "created_at": "2026-12-18T11:06:23.32433Z"
+    },
+    {
+      "name": "galv-passes",
+      "version": "0.1.0",
+      "description": "Composable Rust build and test optimization passes for Galvanize (galv)",
+      "url": "https://crates.io/crates/galv-passes",
+      "created_at": "2026-12-18T11:05:47.614469Z"
+    },
+    {
+      "name": "bitcoin-p2mr-primitives",
+      "version": "0.33.0-beta-p2mr-pqc.1",
+      "description": "Primitive types used by the rust-bitcoin ecosystem",
+      "url": "https://crates.io/crates/bitcoin-p2mr-primitives",
+      "created_at": "2026-12-18T11:05:14.043309Z"
+    },
+    {
+      "name": "galv-ui",
+      "version": "0.1.0",
+      "description": "Terminal report and live progress views for Galvanize (galv)",
+      "url": "https://crates.io/crates/galv-ui",
+      "created_at": "2026-12-18T11:05:11.897167Z"
     }
   ]
 }
