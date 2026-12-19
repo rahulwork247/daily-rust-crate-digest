@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-18T11:41:34.294933+00:00",
+  "updated": "2026-12-19T11:08:35.903858+00:00",
   "items": [
     {
-      "name": "ac-fit",
-      "version": "0.5.0",
-      "description": "Resource-fit categories and Rust type candidates for local-first ledger semantics (I-17..I-19)",
-      "url": "https://crates.io/crates/ac-fit",
-      "created_at": "2026-12-18T11:41:33.718312Z"
+      "name": "guttersnipe",
+      "version": "0.1.2",
+      "description": "Layout-aware PDF to Markdown parser with table detection and reading-order analysis",
+      "url": "https://crates.io/crates/guttersnipe",
+      "created_at": "2026-12-19T11:08:07.103908Z"
     },
     {
-      "name": "reforge-apt-release-window",
+      "name": "nsh-icons-simple-line-icons",
       "version": "0.1.0",
-      "description": "Explain when APT considers repository metadata expired or too far in the future using Release timestamps and policy settings.",
-      "url": "https://crates.io/crates/reforge-apt-release-window",
-      "created_at": "2026-12-18T11:40:55.80759Z"
+      "description": "Simple line icons for NSH: publisher SVG documents and static poses",
+      "url": "https://crates.io/crates/nsh-icons-simple-line-icons",
+      "created_at": "2026-12-19T11:04:08.1226Z"
     },
     {
-      "name": "naiad-treeview",
-      "version": "0.1.0",
-      "description": "Tree views for naiad, a Rust port of Mermaid v13.",
-      "url": "https://crates.io/crates/naiad-treeview",
-      "created_at": "2026-12-18T11:39:05.681635Z"
-    },
-    {
-      "name": "const-args-derive",
-      "version": "0.0.3",
-      "description": "Derive macros for const-args",
-      "url": "https://crates.io/crates/const-args-derive",
-      "created_at": "2026-12-18T11:39:03.531189Z"
-    },
-    {
-      "name": "filter-repo-core",
-      "version": "0.1.0",
-      "description": "In-memory history rewriting, repository analysis and detection for filter-repo-rs",
-      "url": "https://crates.io/crates/filter-repo-core",
-      "created_at": "2026-12-18T11:34:25.757363Z"
-    },
-    {
-      "name": "nsh-icons-emojione-v1",
-      "version": "0.1.0",
-      "description": "Emoji One (v1) for NSH: publisher SVG documents and static poses",
-      "url": "https://crates.io/crates/nsh-icons-emojione-v1",
-      "created_at": "2026-12-18T11:34:09.060835Z"
-    },
-    {
-      "name": "entelechy-jit",
-      "version": "0.2.0",
-      "description": "JIT backend: compiles Entelechy IR to native code through Cranelift, or to WebAssembly where Entelechy is WebAssembly, and runs it on the CPU",
-      "url": "https://crates.io/crates/entelechy-jit",
-      "created_at": "2026-12-18T11:32:45.741127Z"
-    },
-    {
-      "name": "epahichan",
-      "version": "0.1.0",
-      "description": "Ask a person to sign a PDF with their own certificate, from your server.",
-      "url": "https://crates.io/crates/epahichan",
-      "created_at": "2026-12-18T11:30:21.249221Z"
-    },
-    {
-      "name": "functable",
-      "version": "0.1.0",
-      "description": "Hand-written vtables, type-list jump tables and keyed function tables (no_std, no dyn, no statics)",
-      "url": "https://crates.io/crates/functable",
-      "created_at": "2026-12-18T11:30:19.591552Z"
-    },
-    {
-      "name": "functable-macros",
-      "version": "0.1.0",
-      "description": "Derive macros for functable (use them through the functable crate)",
-      "url": "https://crates.io/crates/functable-macros",
-      "created_at": "2026-12-18T11:30:14.19589Z"
-    },
-    {
-      "name": "naiad-treemap",
-      "version": "0.1.0",
-      "description": "Treemaps for naiad, a port of Mermaid v13's treemap diagram.",
-      "url": "https://crates.io/crates/naiad-treemap",
-      "created_at": "2026-12-18T11:28:56.359345Z"
-    },
-    {
-      "name": "reforge-uki-entry",
-      "version": "0.1.0",
-      "description": "Derive systemd boot entry IDs, titles, versions and sort keys from unified kernel image metadata.",
-      "url": "https://crates.io/crates/reforge-uki-entry",
-      "created_at": "2026-12-18T11:28:35.457489Z"
-    },
-    {
-      "name": "firstorder-cli",
+      "name": "byte-by-byte",
       "version": "0.0.1",
-      "description": "Placeholder for firstorder, an agent factory. It holds no code; nothing is released yet.",
-      "url": "https://crates.io/crates/firstorder-cli",
-      "created_at": "2026-12-18T11:26:59.527533Z"
+      "description": "bxb (Byte by Byte): an office that builds software with AI agents through checked, reviewed flows. Early placeholder; the first real release is coming.",
+      "url": "https://crates.io/crates/byte-by-byte",
+      "created_at": "2026-12-19T11:00:33.237615Z"
     },
     {
-      "name": "firstorder",
+      "name": "bxb",
       "version": "0.0.1",
-      "description": "Placeholder for firstorder, an agent factory. It holds no code; nothing is released yet.",
-      "url": "https://crates.io/crates/firstorder",
-      "created_at": "2026-12-18T11:26:57.608624Z"
+      "description": "bxb (Byte by Byte): an office that builds software with AI agents through checked, reviewed flows. Early placeholder; the first real release is coming.",
+      "url": "https://crates.io/crates/bxb",
+      "created_at": "2026-12-19T11:00:30.807973Z"
     },
     {
-      "name": "nsh-icons-emojione-monotone",
+      "name": "dampen",
+      "version": "0.3.2",
+      "description": "Facade for Dampen: declarative XML UI for Iced (core + backend + macros + dev tooling)",
+      "url": "https://crates.io/crates/dampen",
+      "created_at": "2026-12-19T10:59:45.716893Z"
+    },
+    {
+      "name": "nineto5-host",
+      "version": "0.3.0",
+      "description": "Reusable host runtime services for 9to5",
+      "url": "https://crates.io/crates/nineto5-host",
+      "created_at": "2026-12-19T10:56:20.878391Z"
+    },
+    {
+      "name": "nsh-icons-sidekickicons",
       "version": "0.1.0",
-      "description": "Emoji One (Monotone) for NSH: publisher SVG documents and static poses",
-      "url": "https://crates.io/crates/nsh-icons-emojione-monotone",
-      "created_at": "2026-12-18T11:24:08.124771Z"
+      "description": "SidekickIcons for NSH: publisher SVG documents and static poses",
+      "url": "https://crates.io/crates/nsh-icons-sidekickicons",
+      "created_at": "2026-12-19T10:54:09.351155Z"
     },
     {
-      "name": "entelechy-gpu",
+      "name": "dir-eagle",
+      "version": "0.1.0",
+      "description": "Terminal dashboard showing which folders are in use: Claude Code sessions, Docker containers, listening ports and Git repositories",
+      "url": "https://crates.io/crates/dir-eagle",
+      "created_at": "2026-12-19T10:50:54.434352Z"
+    },
+    {
+      "name": "directory_eagle",
+      "version": "0.0.0",
+      "description": "Terminal dashboard showing which folders are in use: Claude Code sessions, Docker containers, listening ports and Git repositories",
+      "url": "https://crates.io/crates/directory_eagle",
+      "created_at": "2026-12-19T10:46:31.329577Z"
+    },
+    {
+      "name": "byomem4ai",
+      "version": "1.0.0",
+      "description": "Bring your own memory for AI",
+      "url": "https://crates.io/crates/byomem4ai",
+      "created_at": "2026-12-19T10:46:23.787925Z"
+    },
+    {
+      "name": "nsh-icons-si-glyph",
+      "version": "0.1.0",
+      "description": "SmartIcons Glyph for NSH: publisher SVG documents and static poses",
+      "url": "https://crates.io/crates/nsh-icons-si-glyph",
+      "created_at": "2026-12-19T10:44:08.989909Z"
+    },
+    {
+      "name": "rasp-cli",
+      "version": "0.1.2",
+      "description": "One fast binary that keeps any project clean: policy checks, formatters, linters and type checkers across every language",
+      "url": "https://crates.io/crates/rasp-cli",
+      "created_at": "2026-12-19T10:42:48.55586Z"
+    },
+    {
+      "name": "HAECHI",
+      "version": "0.1.0",
+      "description": "HAWCHI, \ud574\uce58 - DEFENSE, HACKING, AND CYBERSECURITY",
+      "url": "https://crates.io/crates/HAECHI",
+      "created_at": "2026-12-19T10:41:59.150531Z"
+    },
+    {
+      "name": "haplak-smtp",
+      "version": "0.1.0",
+      "description": "SMTP for servers and clients: the protocol as pure state machines, with thin tokio drivers, storage and policy left to the caller",
+      "url": "https://crates.io/crates/haplak-smtp",
+      "created_at": "2026-12-19T10:36:41.658483Z"
+    },
+    {
+      "name": "haplak-pop3",
+      "version": "0.1.0",
+      "description": "POP3 for servers: the protocol as a pure state machine, with a thin tokio driver, and storage left to the caller",
+      "url": "https://crates.io/crates/haplak-pop3",
+      "created_at": "2026-12-19T10:36:34.96999Z"
+    },
+    {
+      "name": "haplak-jmap",
+      "version": "0.1.0",
+      "description": "JMAP for mail servers (RFC 8620, 8621, 8887 and 9425): method calls, result references and Email properties as pure code, axum routes with push, and storage left to the caller",
+      "url": "https://crates.io/crates/haplak-jmap",
+      "created_at": "2026-12-19T10:36:28.349966Z"
+    },
+    {
+      "name": "warren-speller-pg",
+      "version": "0.0.1",
+      "description": "A PostgreSQL planner hook that respells a SELECT by three rules that return the same rows, before it is planned",
+      "url": "https://crates.io/crates/warren-speller-pg",
+      "created_at": "2026-12-19T10:36:25.479107Z"
+    },
+    {
+      "name": "haplak-imap",
+      "version": "0.1.0",
+      "description": "IMAP for servers: imap-codec's parser and encoder, with the session as a pure state machine, a thin tokio driver, and storage left to the caller",
+      "url": "https://crates.io/crates/haplak-imap",
+      "created_at": "2026-12-19T10:36:15.833586Z"
+    },
+    {
+      "name": "wurda-prosody",
+      "version": "0.1.0",
+      "description": "Alliteration and internal rhyme (prosody) engine for Wurda",
+      "url": "https://crates.io/crates/wurda-prosody",
+      "created_at": "2026-12-19T10:35:06.017709Z"
+    },
+    {
+      "name": "wurda-lexicon-builder",
+      "version": "0.1.0",
+      "description": "Lexicon pack builder, importer, and exporter for Wurda",
+      "url": "https://crates.io/crates/wurda-lexicon-builder",
+      "created_at": "2026-12-19T10:34:58.893582Z"
+    },
+    {
+      "name": "wurda-lexicon",
+      "version": "0.1.0",
+      "description": "Lexicon pack format and pure Rust reader for Wurda",
+      "url": "https://crates.io/crates/wurda-lexicon",
+      "created_at": "2026-12-19T10:34:26.691677Z"
+    },
+    {
+      "name": "wurda-morphology",
+      "version": "0.1.0",
+      "description": "Inflection generator and morphological analyser for Wurda",
+      "url": "https://crates.io/crates/wurda-morphology",
+      "created_at": "2026-12-19T10:34:13.691714Z"
+    },
+    {
+      "name": "nsh-icons-si",
+      "version": "0.1.0",
+      "description": "Sargam Icons for NSH: publisher SVG documents and static poses",
+      "url": "https://crates.io/crates/nsh-icons-si",
+      "created_at": "2026-12-19T10:34:07.947527Z"
+    },
+    {
+      "name": "rasp-oxc-formatter",
+      "version": "0.82.0",
+      "description": "The oxc JavaScript and TypeScript formatter behind rasp fmt, vendored from oxc for rasp",
+      "url": "https://crates.io/crates/rasp-oxc-formatter",
+      "created_at": "2026-12-19T10:32:29.552305Z"
+    },
+    {
+      "name": "wurda-alphabet",
+      "version": "0.1.0",
+      "description": "Historical script writing, transliteration, and reading engine for Wurda",
+      "url": "https://crates.io/crates/wurda-alphabet",
+      "created_at": "2026-12-19T10:30:46.624902Z"
+    },
+    {
+      "name": "canonz",
+      "version": "0.0.1",
+      "description": "Engine for comparing the Tanakh, the New Testament and the Qur'an by one scholarly standard",
+      "url": "https://crates.io/crates/canonz",
+      "created_at": "2026-12-19T10:30:43.984466Z"
+    },
+    {
+      "name": "runtimeconditions-model",
+      "version": "0.1.0",
+      "description": "Use this extension when your workload sends requests to an AI model, such as a large language model or an embedding model.",
+      "url": "https://crates.io/crates/runtimeconditions-model",
+      "created_at": "2026-12-19T10:28:19.736634Z"
+    },
+    {
+      "name": "runtimeconditions-kubernetes-api",
       "version": "0.2.0",
-      "description": "GPU backend: emits WGSL from Entelechy IR and runs it as compute dispatches through wgpu",
-      "url": "https://crates.io/crates/entelechy-gpu",
-      "created_at": "2026-12-18T11:21:51.585507Z"
+      "description": "Use this extension when your workload talks to the Kubernetes API, for example to read a ConfigMap, watch Pods or create Jobs.",
+      "url": "https://crates.io/crates/runtimeconditions-kubernetes-api",
+      "created_at": "2026-12-19T10:28:17.751865Z"
     },
     {
-      "name": "flat-rpc",
-      "version": "0.1.0-beta.1",
-      "description": "Rust runtime for flat-rpc with optional WebSocket transport",
-      "url": "https://crates.io/crates/flat-rpc",
-      "created_at": "2026-12-18T11:20:36.340281Z"
-    },
-    {
-      "name": "bitcoin-p2mr-taproot-primitives",
-      "version": "0.1.0",
-      "description": "Taproot stuff destined for bitcoin-primitives",
-      "url": "https://crates.io/crates/bitcoin-p2mr-taproot-primitives",
-      "created_at": "2026-12-18T11:20:18.105664Z"
-    },
-    {
-      "name": "bitcoin-p2mr-key-expression",
-      "version": "0.1.0",
-      "description": "Bitcoin key expression and deterministic derivation",
-      "url": "https://crates.io/crates/bitcoin-p2mr-key-expression",
-      "created_at": "2026-12-18T11:20:15.701777Z"
-    },
-    {
-      "name": "curs3d",
-      "version": "0.1.0",
-      "description": "Run any command under hostile but realistic conditions and report what broke.",
-      "url": "https://crates.io/crates/curs3d",
-      "created_at": "2026-12-18T11:19:27.445997Z"
-    },
-    {
-      "name": "naiad-timeline",
-      "version": "0.1.0",
-      "description": "Timelines for naiad, a Rust port of Mermaid v13.",
-      "url": "https://crates.io/crates/naiad-timeline",
-      "created_at": "2026-12-18T11:18:48.696562Z"
-    },
-    {
-      "name": "reforge-systemd-specifier",
-      "version": "0.1.0",
-      "description": "Expand systemd percent specifiers from a supplied table, detect unknown keys and enforce a byte limit.",
-      "url": "https://crates.io/crates/reforge-systemd-specifier",
-      "created_at": "2026-12-18T11:15:50.49045Z"
-    },
-    {
-      "name": "nsh-icons-emojione",
-      "version": "0.1.0",
-      "description": "Emoji One (Colored) for NSH: publisher SVG documents and static poses",
-      "url": "https://crates.io/crates/nsh-icons-emojione",
-      "created_at": "2026-12-18T11:14:08.507585Z"
-    },
-    {
-      "name": "flat-rpc-websocket",
-      "version": "0.1.0-beta.1",
-      "description": "WebSocket transport for flat-rpc servers",
-      "url": "https://crates.io/crates/flat-rpc-websocket",
-      "created_at": "2026-12-18T11:11:50.130354Z"
-    },
-    {
-      "name": "entelechy-cpu",
+      "name": "runtimeconditions-kafka-service",
       "version": "0.2.0",
-      "description": "CPU backend: executes validated Entelechy IR through the Capability ABI",
-      "url": "https://crates.io/crates/entelechy-cpu",
-      "created_at": "2026-12-18T11:10:20.295737Z"
+      "description": "Use this extension when your workload talks to Kafka.",
+      "url": "https://crates.io/crates/runtimeconditions-kafka-service",
+      "created_at": "2026-12-19T10:28:16.287543Z"
     },
     {
-      "name": "naiad-state",
-      "version": "0.1.0",
-      "description": "State diagrams for naiad, a Rust port of Mermaid v13.",
-      "url": "https://crates.io/crates/naiad-state",
-      "created_at": "2026-12-18T11:08:41.291164Z"
-    },
-    {
-      "name": "galv",
-      "version": "0.1.0",
-      "description": "Modular, Cargo-native build, run, and test accelerator for Rust (Galvanize)",
-      "url": "https://crates.io/crates/galv",
-      "created_at": "2026-12-18T11:06:23.32433Z"
-    },
-    {
-      "name": "galv-passes",
-      "version": "0.1.0",
-      "description": "Composable Rust build and test optimization passes for Galvanize (galv)",
-      "url": "https://crates.io/crates/galv-passes",
-      "created_at": "2026-12-18T11:05:47.614469Z"
-    },
-    {
-      "name": "bitcoin-p2mr-primitives",
-      "version": "0.33.0-beta-p2mr-pqc.1",
-      "description": "Primitive types used by the rust-bitcoin ecosystem",
-      "url": "https://crates.io/crates/bitcoin-p2mr-primitives",
-      "created_at": "2026-12-18T11:05:14.043309Z"
-    },
-    {
-      "name": "galv-ui",
-      "version": "0.1.0",
-      "description": "Terminal report and live progress views for Galvanize (galv)",
-      "url": "https://crates.io/crates/galv-ui",
-      "created_at": "2026-12-18T11:05:11.897167Z"
+      "name": "runtimeconditions-gpu",
+      "version": "0.2.0",
+      "description": "Use this extension when your workload needs one or more GPUs, for example to run a machine learning model.",
+      "url": "https://crates.io/crates/runtimeconditions-gpu",
+      "created_at": "2026-12-19T10:28:14.640154Z"
     }
   ]
 }
