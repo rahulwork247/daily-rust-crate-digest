@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-20T11:17:27.580869+00:00",
+  "updated": "2026-12-21T13:40:50.560333+00:00",
   "items": [
     {
-      "name": "web-launch-seo-lint",
+      "name": "clear-plato-hdf5",
       "version": "0.1.0",
-      "description": "Zero-dependency Rust CLI and library to audit HTML pages before launch for title pixel width, meta description, Open Graph tags, canonical URL, and robots directives",
-      "url": "https://crates.io/crates/web-launch-seo-lint",
-      "created_at": "2026-12-20T11:16:55.896385Z"
+      "description": "remove add processing data from plato hdf5, then repack the file",
+      "url": "https://crates.io/crates/clear-plato-hdf5",
+      "created_at": "2026-12-21T13:40:13.371602Z"
     },
     {
-      "name": "chiff-organ",
+      "name": "laravel-rust-modules",
+      "version": "0.1.0",
+      "description": "Unofficial modular controller for Laravel Rust applications",
+      "url": "https://crates.io/crates/laravel-rust-modules",
+      "created_at": "2026-12-21T13:39:29.63133Z"
+    },
+    {
+      "name": "claro",
+      "version": "0.14.0",
+      "description": "Constrained autoregressive decoder core for firm fundamentals.",
+      "url": "https://crates.io/crates/claro",
+      "created_at": "2026-12-21T13:39:29.022493Z"
+    },
+    {
+      "name": "laravel-rust-modules-core",
+      "version": "0.1.0",
+      "description": "Framework-independent module state and registry for laravel-rust-modules",
+      "url": "https://crates.io/crates/laravel-rust-modules-core",
+      "created_at": "2026-12-21T13:38:45.830878Z"
+    },
+    {
+      "name": "memongo",
+      "version": "0.1.0",
+      "description": "Spin up a real, ephemeral MongoDB server for tests: downloads, caches, starts and cleans up mongod automatically",
+      "url": "https://crates.io/crates/memongo",
+      "created_at": "2026-12-21T13:36:57.598058Z"
+    },
+    {
+      "name": "reforge-lintian-repack",
+      "version": "0.1.0",
+      "description": "Check Debian source versions for six Lintian DFSG repack naming diagnostics.",
+      "url": "https://crates.io/crates/reforge-lintian-repack",
+      "created_at": "2026-12-21T13:36:51.718853Z"
+    },
+    {
+      "name": "vetis-encode",
+      "version": "0.1.0-dev.1",
+      "description": "Very Tiny Server response encoding support",
+      "url": "https://crates.io/crates/vetis-encode",
+      "created_at": "2026-12-21T13:36:27.682791Z"
+    },
+    {
+      "name": "enshwick-inventory",
+      "version": "1.0.0",
+      "description": "Internal part of enshwick; depend on enshwick: inventories, items and what they carry",
+      "url": "https://crates.io/crates/enshwick-inventory",
+      "created_at": "2026-12-21T13:32:55.056823Z"
+    },
+    {
+      "name": "enshwick-world",
+      "version": "1.0.0",
+      "description": "Internal part of enshwick; depend on enshwick: the live world and its systems",
+      "url": "https://crates.io/crates/enshwick-world",
+      "created_at": "2026-12-21T13:32:53.051088Z"
+    },
+    {
+      "name": "nanonet-cli",
+      "version": "0.1.2",
+      "description": "Command-line interface for nanonet, a native Rust network emulator",
+      "url": "https://crates.io/crates/nanonet-cli",
+      "created_at": "2026-12-21T13:29:40.526953Z"
+    },
+    {
+      "name": "clero",
+      "version": "0.14.0",
+      "description": "Causal encoder core for long-horizon firm fundamentals.",
+      "url": "https://crates.io/crates/clero",
+      "created_at": "2026-12-21T13:28:39.651267Z"
+    },
+    {
+      "name": "dfuc-descriptor",
       "version": "0.0.1",
-      "description": "Organ stops for chiff, measured on the Pite\u00e5 School of Music organ",
-      "url": "https://crates.io/crates/chiff-organ",
-      "created_at": "2026-12-20T11:16:40.273473Z"
+      "description": "DFU descriptors for dfuc",
+      "url": "https://crates.io/crates/dfuc-descriptor",
+      "created_at": "2026-12-21T13:27:16.53776Z"
     },
     {
-      "name": "chiff",
-      "version": "0.0.1",
-      "description": "Instrument and voice synthesis",
-      "url": "https://crates.io/crates/chiff",
-      "created_at": "2026-12-20T11:16:26.953878Z"
+      "name": "vetis-cache",
+      "version": "0.1.0-dev.1",
+      "description": "Very Tiny Server Caching support",
+      "url": "https://crates.io/crates/vetis-cache",
+      "created_at": "2026-12-21T13:27:03.620714Z"
     },
     {
-      "name": "lyra-macros",
-      "version": "0.6.0",
-      "description": "Zero-overhead function attribute macros (#[lyra::vm], #[lyra::obfuscate], #[lyra::no_obfuscate]) for the Lyra LLVM obfuscator",
-      "url": "https://crates.io/crates/lyra-macros",
-      "created_at": "2026-12-20T11:13:22.682916Z"
+      "name": "vetis-auth",
+      "version": "0.1.0-dev.1",
+      "description": "Very Tiny Server Auth support",
+      "url": "https://crates.io/crates/vetis-auth",
+      "created_at": "2026-12-21T13:25:38.488692Z"
     },
     {
-      "name": "reforge-debdiff-control",
+      "name": "dcanvas",
       "version": "0.1.1",
-      "description": "Extract the normalized DEBIAN control file listing used by debdiff from Debian dpkg-deb -I output.",
-      "url": "https://crates.io/crates/reforge-debdiff-control",
-      "created_at": "2026-12-20T11:12:19.772112Z"
+      "description": "A unified canvas interface for multiple rendering backends, with HTML canvas as the base interface.",
+      "url": "https://crates.io/crates/dcanvas",
+      "created_at": "2026-12-21T13:25:38.281165Z"
     },
     {
-      "name": "pywhat",
-      "version": "6.0.0-alpha.1",
-      "description": "Identify anything: emails, IP addresses, API keys, cryptocurrency wallets, CTF flags and more",
-      "url": "https://crates.io/crates/pywhat",
-      "created_at": "2026-12-20T11:09:47.019101Z"
-    },
-    {
-      "name": "aoba-proto",
-      "version": "0.2.2",
-      "description": "Modbus RTU, serial transports, and S7 protocol core for aoba",
-      "url": "https://crates.io/crates/aoba-proto",
-      "created_at": "2026-12-20T11:00:18.242067Z"
-    },
-    {
-      "name": "turnforge",
-      "version": "0.1.5",
-      "description": "TurnForge: durable agent workflows, scoped conversations and tool approvals with pluggable runtimes",
-      "url": "https://crates.io/crates/turnforge",
-      "created_at": "2026-12-20T10:59:42.811231Z"
-    },
-    {
-      "name": "reforge-apt-file-pattern",
+      "name": "data-encoding-turbo",
       "version": "0.1.0",
-      "description": "Preview the Perl search pattern generated by Debian apt-file 3.3 for a filename regular expression.",
-      "url": "https://crates.io/crates/reforge-apt-file-pattern",
-      "created_at": "2026-12-20T10:59:37.421233Z"
+      "description": "A SIMD drop-in replacement for data-encoding, with no unsafe of its own",
+      "url": "https://crates.io/crates/data-encoding-turbo",
+      "created_at": "2026-12-21T13:25:23.832698Z"
     },
     {
-      "name": "gig-scope-lint",
+      "name": "willclimb",
+      "version": "0.0.0-reserved.0",
+      "description": "Placeholder for willclimb. No implementation yet.",
+      "url": "https://crates.io/crates/willclimb",
+      "created_at": "2026-12-21T13:23:47.15424Z"
+    },
+    {
+      "name": "jillclimb_extension_wasm",
+      "version": "0.0.0-reserved.0",
+      "description": "Placeholder for jillclimb_extension_wasm. No implementation yet.",
+      "url": "https://crates.io/crates/jillclimb_extension_wasm",
+      "created_at": "2026-12-21T13:23:46.713029Z"
+    },
+    {
+      "name": "jillclimb_extension",
+      "version": "0.0.0-reserved.0",
+      "description": "Placeholder for jillclimb_extension. No implementation yet.",
+      "url": "https://crates.io/crates/jillclimb_extension",
+      "created_at": "2026-12-21T13:23:46.141811Z"
+    },
+    {
+      "name": "jillclimb",
+      "version": "0.0.0-reserved.0",
+      "description": "Placeholder for jillclimb. No implementation yet.",
+      "url": "https://crates.io/crates/jillclimb",
+      "created_at": "2026-12-21T13:23:45.750241Z"
+    },
+    {
+      "name": "reforge-lintian-upload-fields",
       "version": "0.1.0",
-      "description": "Zero-dependency CLI to audit freelance and agency SOWs, briefs, and contracts for scope creep, unlimited revisions, missing payment milestones, and IP traps",
-      "url": "https://crates.io/crates/gig-scope-lint",
-      "created_at": "2026-12-20T10:59:32.60391Z"
+      "description": "Check Debian source descriptor formats and changes file Format and Urgency fields using Lintian rules.",
+      "url": "https://crates.io/crates/reforge-lintian-upload-fields",
+      "created_at": "2026-12-21T13:22:17.539582Z"
     },
     {
-      "name": "gpui-android-cli",
-      "version": "0.9.0",
-      "description": "`gpui-android new`, which makes a new gpui-android app, and `gpui-android dev`, which builds an app in WASM mode on each change and pushes the build to the device.",
-      "url": "https://crates.io/crates/gpui-android-cli",
-      "created_at": "2026-12-20T10:55:32.617831Z"
-    },
-    {
-      "name": "hypophocus-app",
-      "version": "0.1.0",
-      "description": "The HypoPhocus app: experiments, photos with every seedling's midline, correcting the cut points, running the analysis",
-      "url": "https://crates.io/crates/hypophocus-app",
-      "created_at": "2026-12-20T10:53:42.084755Z"
-    },
-    {
-      "name": "svgkit",
-      "version": "0.1.0",
-      "description": "SVG composer and parser for Rust",
-      "url": "https://crates.io/crates/svgkit",
-      "created_at": "2026-12-20T10:53:16.453945Z"
-    },
-    {
-      "name": "hypophocus",
-      "version": "0.1.0",
-      "description": "Hypocotyl phototropism assay: growth (velocity, REGR, fitted growth curves) and bending of every seedling on whole plates photographed over time",
-      "url": "https://crates.io/crates/hypophocus",
-      "created_at": "2026-12-20T10:53:15.942198Z"
-    },
-    {
-      "name": "wildtext",
-      "version": "0.1.0",
-      "description": "UTF-8 string matching with wildcard patterns",
-      "url": "https://crates.io/crates/wildtext",
-      "created_at": "2026-12-20T10:53:06.474009Z"
-    },
-    {
-      "name": "revenue-cycle-management",
-      "version": "0.1.0",
-      "description": "Healthcare revenue cycle management: charge capture, eligibility, claim scrubbing, claim status, payment posting, denials, receivables and payment plans, as a pure library",
-      "url": "https://crates.io/crates/revenue-cycle-management",
-      "created_at": "2026-12-20T10:52:55.653946Z"
-    },
-    {
-      "name": "crustmark",
-      "version": "0.1.0",
-      "description": "A Rust library for detecting text watermarks, starting with vLLM's Gumbel-max.",
-      "url": "https://crates.io/crates/crustmark",
-      "created_at": "2026-12-20T10:51:07.580303Z"
-    },
-    {
-      "name": "noy",
-      "version": "0.1.0",
-      "description": "Play real-time white, pink and brown noise from the terminal on Windows, Linux and macOS",
-      "url": "https://crates.io/crates/noy",
-      "created_at": "2026-12-20T10:50:03.210589Z"
-    },
-    {
-      "name": "reforge-debmirror-contents",
-      "version": "0.1.0",
-      "description": "Preview Debian debmirror Contents index targets for one distribution from known archive paths.",
-      "url": "https://crates.io/crates/reforge-debmirror-contents",
-      "created_at": "2026-12-20T10:47:20.600968Z"
-    },
-    {
-      "name": "shmlock",
+      "name": "golden-mcp",
       "version": "0.2.0",
-      "description": "Double-buffered POSIX shared memory with exclusive and writer-fair reader-writer locking",
-      "url": "https://crates.io/crates/shmlock",
-      "created_at": "2026-12-20T10:45:40.75263Z"
+      "description": "Model Context Protocol (MCP) support for Golden: expose registered tools to MCP hosts and consume remote MCP tools",
+      "url": "https://crates.io/crates/golden-mcp",
+      "created_at": "2026-12-21T13:20:30.778999Z"
     },
     {
-      "name": "themd",
+      "name": "scuro",
+      "version": "0.14.0",
+      "description": "Shared firm-fundamentals domain vocabulary for the chiaroscuro encoder/decoder core.",
+      "url": "https://crates.io/crates/scuro",
+      "created_at": "2026-12-21T13:17:50.00085Z"
+    },
+    {
+      "name": "enshwick-content",
+      "version": "1.0.0",
+      "description": "Internal part of enshwick; depend on enshwick: the game's content and its rates",
+      "url": "https://crates.io/crates/enshwick-content",
+      "created_at": "2026-12-21T13:17:26.204319Z"
+    },
+    {
+      "name": "enshwick-base",
+      "version": "1.0.0",
+      "description": "Internal part of enshwick; depend on enshwick: what every domain of the API shares",
+      "url": "https://crates.io/crates/enshwick-base",
+      "created_at": "2026-12-21T13:17:24.209491Z"
+    },
+    {
+      "name": "enshwick-typed",
+      "version": "1.0.0",
+      "description": "Internal part of enshwick; depend on enshwick: the game's reflected types as generated Rust items",
+      "url": "https://crates.io/crates/enshwick-typed",
+      "created_at": "2026-12-21T13:17:22.942766Z"
+    },
+    {
+      "name": "enshwick-abi",
+      "version": "1.0.0",
+      "description": "Internal part of enshwick; depend on enshwick: the binary interface between the loader and a mod",
+      "url": "https://crates.io/crates/enshwick-abi",
+      "created_at": "2026-12-21T13:17:22.144719Z"
+    },
+    {
+      "name": "enshwick-values",
+      "version": "1.0.0",
+      "description": "Internal part of enshwick; depend on enshwick: the value types its layers share",
+      "url": "https://crates.io/crates/enshwick-values",
+      "created_at": "2026-12-21T13:17:20.313191Z"
+    },
+    {
+      "name": "nsh-filter",
       "version": "0.1.0",
-      "description": "Markdown viewer for the terminal with big BBS-style headings and shareable themes",
-      "url": "https://crates.io/crates/themd",
-      "created_at": "2026-12-20T10:43:16.854949Z"
+      "description": "Reactive, unstyled Native Shell filter controls for Rust apps.",
+      "url": "https://crates.io/crates/nsh-filter",
+      "created_at": "2026-12-21T13:12:31.012107Z"
     },
     {
-      "name": "acp-client",
+      "name": "nsh-filter-core",
       "version": "0.1.0",
-      "description": "Rust client for agent connections and session control",
-      "url": "https://crates.io/crates/acp-client",
-      "created_at": "2026-12-20T10:40:46.008222Z"
-    },
-    {
-      "name": "aws-cost-lint",
-      "version": "0.1.0",
-      "description": "Zero-dependency CLI to audit AWS Terraform (.tf) and CloudFormation templates for cost leaks: oversized EC2/RDS, idle NAT gateways, gp2 EBS volumes, unattached storage, and missing S3 lifecycle policies.",
-      "url": "https://crates.io/crates/aws-cost-lint",
-      "created_at": "2026-12-20T10:40:24.447293Z"
-    },
-    {
-      "name": "plotato",
-      "version": "0.0.1",
-      "description": "Serious plots. Silly name. Runs on a potato.",
-      "url": "https://crates.io/crates/plotato",
-      "created_at": "2026-12-20T10:38:23.145936Z"
-    },
-    {
-      "name": "artx",
-      "version": "0.1.0",
-      "description": "Zero-JavaScript, security-first UI components for Rust that render HTML and track per-page CSS",
-      "url": "https://crates.io/crates/artx",
-      "created_at": "2026-12-20T10:38:01.421229Z"
-    },
-    {
-      "name": "nsh-m3",
-      "version": "0.1.0",
-      "description": "Material 3 Expressive (M3E) components and design system for Native Shell (NSH)",
-      "url": "https://crates.io/crates/nsh-m3",
-      "created_at": "2026-12-20T10:36:02.138781Z"
-    },
-    {
-      "name": "reforge-debtree-deps",
-      "version": "0.1.0",
-      "description": "Group Debian binary package dependencies as debtree does before drawing a dependency graph.",
-      "url": "https://crates.io/crates/reforge-debtree-deps",
-      "created_at": "2026-12-20T10:35:56.680929Z"
-    },
-    {
-      "name": "git-provenance",
-      "version": "0.0.0",
-      "description": "Placeholder to reserve the name; see the repository for the real crate",
-      "url": "https://crates.io/crates/git-provenance",
-      "created_at": "2026-12-20T10:33:42.823033Z"
-    },
-    {
-      "name": "active-rpc-key-acl",
-      "version": "0.1.0",
-      "description": "One OS primitive for Active RPC: the Windows DACL check and owner-only rewrite for a receipt-key or live-config journal file",
-      "url": "https://crates.io/crates/active-rpc-key-acl",
-      "created_at": "2026-12-20T10:30:25.16144Z"
-    },
-    {
-      "name": "phish-email-lint",
-      "version": "0.1.0",
-      "description": "Zero-dependency offline CLI to audit raw emails (.eml) and headers for phishing indicators (spoofed Reply-To, punycode URLs, IP links, urgency lures, failed SPF/DKIM/DMARC).",
-      "url": "https://crates.io/crates/phish-email-lint",
-      "created_at": "2026-12-20T10:30:09.996788Z"
+      "description": "Typed filter state, in-memory matching and validated query snapshots for Rust.",
+      "url": "https://crates.io/crates/nsh-filter-core",
+      "created_at": "2026-12-21T13:12:27.644112Z"
     }
   ]
 }
