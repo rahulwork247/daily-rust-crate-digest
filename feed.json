@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-21T13:40:50.560333+00:00",
+  "updated": "2026-12-22T13:03:43.295996+00:00",
   "items": [
     {
-      "name": "clear-plato-hdf5",
-      "version": "0.1.0",
-      "description": "remove add processing data from plato hdf5, then repack the file",
-      "url": "https://crates.io/crates/clear-plato-hdf5",
-      "created_at": "2026-12-21T13:40:13.371602Z"
-    },
-    {
-      "name": "laravel-rust-modules",
-      "version": "0.1.0",
-      "description": "Unofficial modular controller for Laravel Rust applications",
-      "url": "https://crates.io/crates/laravel-rust-modules",
-      "created_at": "2026-12-21T13:39:29.63133Z"
-    },
-    {
-      "name": "claro",
-      "version": "0.14.0",
-      "description": "Constrained autoregressive decoder core for firm fundamentals.",
-      "url": "https://crates.io/crates/claro",
-      "created_at": "2026-12-21T13:39:29.022493Z"
-    },
-    {
-      "name": "laravel-rust-modules-core",
-      "version": "0.1.0",
-      "description": "Framework-independent module state and registry for laravel-rust-modules",
-      "url": "https://crates.io/crates/laravel-rust-modules-core",
-      "created_at": "2026-12-21T13:38:45.830878Z"
-    },
-    {
-      "name": "memongo",
-      "version": "0.1.0",
-      "description": "Spin up a real, ephemeral MongoDB server for tests: downloads, caches, starts and cleans up mongod automatically",
-      "url": "https://crates.io/crates/memongo",
-      "created_at": "2026-12-21T13:36:57.598058Z"
-    },
-    {
-      "name": "reforge-lintian-repack",
-      "version": "0.1.0",
-      "description": "Check Debian source versions for six Lintian DFSG repack naming diagnostics.",
-      "url": "https://crates.io/crates/reforge-lintian-repack",
-      "created_at": "2026-12-21T13:36:51.718853Z"
-    },
-    {
-      "name": "vetis-encode",
-      "version": "0.1.0-dev.1",
-      "description": "Very Tiny Server response encoding support",
-      "url": "https://crates.io/crates/vetis-encode",
-      "created_at": "2026-12-21T13:36:27.682791Z"
-    },
-    {
-      "name": "enshwick-inventory",
-      "version": "1.0.0",
-      "description": "Internal part of enshwick; depend on enshwick: inventories, items and what they carry",
-      "url": "https://crates.io/crates/enshwick-inventory",
-      "created_at": "2026-12-21T13:32:55.056823Z"
-    },
-    {
-      "name": "enshwick-world",
-      "version": "1.0.0",
-      "description": "Internal part of enshwick; depend on enshwick: the live world and its systems",
-      "url": "https://crates.io/crates/enshwick-world",
-      "created_at": "2026-12-21T13:32:53.051088Z"
-    },
-    {
-      "name": "nanonet-cli",
-      "version": "0.1.2",
-      "description": "Command-line interface for nanonet, a native Rust network emulator",
-      "url": "https://crates.io/crates/nanonet-cli",
-      "created_at": "2026-12-21T13:29:40.526953Z"
-    },
-    {
-      "name": "clero",
-      "version": "0.14.0",
-      "description": "Causal encoder core for long-horizon firm fundamentals.",
-      "url": "https://crates.io/crates/clero",
-      "created_at": "2026-12-21T13:28:39.651267Z"
-    },
-    {
-      "name": "dfuc-descriptor",
+      "name": "aesthetic_plusplus_check",
       "version": "0.0.1",
-      "description": "DFU descriptors for dfuc",
-      "url": "https://crates.io/crates/dfuc-descriptor",
-      "created_at": "2026-12-21T13:27:16.53776Z"
+      "description": "The checkers of aesthetic++: physics, composition, motion and text findings an LLM can act on",
+      "url": "https://crates.io/crates/aesthetic_plusplus_check",
+      "created_at": "2026-12-22T13:03:40.693731Z"
     },
     {
-      "name": "vetis-cache",
-      "version": "0.1.0-dev.1",
-      "description": "Very Tiny Server Caching support",
-      "url": "https://crates.io/crates/vetis-cache",
-      "created_at": "2026-12-21T13:27:03.620714Z"
-    },
-    {
-      "name": "vetis-auth",
-      "version": "0.1.0-dev.1",
-      "description": "Very Tiny Server Auth support",
-      "url": "https://crates.io/crates/vetis-auth",
-      "created_at": "2026-12-21T13:25:38.488692Z"
-    },
-    {
-      "name": "dcanvas",
-      "version": "0.1.1",
-      "description": "A unified canvas interface for multiple rendering backends, with HTML canvas as the base interface.",
-      "url": "https://crates.io/crates/dcanvas",
-      "created_at": "2026-12-21T13:25:38.281165Z"
-    },
-    {
-      "name": "data-encoding-turbo",
+      "name": "rdd-db-storage",
       "version": "0.1.0",
-      "description": "A SIMD drop-in replacement for data-encoding, with no unsafe of its own",
-      "url": "https://crates.io/crates/data-encoding-turbo",
-      "created_at": "2026-12-21T13:25:23.832698Z"
+      "description": "Almacenamiento KV, WAL y MVCC del motor rdd-db (M3).",
+      "url": "https://crates.io/crates/rdd-db-storage",
+      "created_at": "2026-12-22T13:01:51.53303Z"
     },
     {
-      "name": "willclimb",
-      "version": "0.0.0-reserved.0",
-      "description": "Placeholder for willclimb. No implementation yet.",
-      "url": "https://crates.io/crates/willclimb",
-      "created_at": "2026-12-21T13:23:47.15424Z"
+      "name": "bald-layout-address-dependence",
+      "version": "1.0.0",
+      "description": "External use not supported. This will break.",
+      "url": "https://crates.io/crates/bald-layout-address-dependence",
+      "created_at": "2026-12-22T12:57:39.616808Z"
     },
     {
-      "name": "jillclimb_extension_wasm",
-      "version": "0.0.0-reserved.0",
-      "description": "Placeholder for jillclimb_extension_wasm. No implementation yet.",
-      "url": "https://crates.io/crates/jillclimb_extension_wasm",
-      "created_at": "2026-12-21T13:23:46.713029Z"
+      "name": "zan-cli",
+      "version": "0.0.5",
+      "description": "The command line definitions for zan.",
+      "url": "https://crates.io/crates/zan-cli",
+      "created_at": "2026-12-22T12:57:07.971065Z"
     },
     {
-      "name": "jillclimb_extension",
-      "version": "0.0.0-reserved.0",
-      "description": "Placeholder for jillclimb_extension. No implementation yet.",
-      "url": "https://crates.io/crates/jillclimb_extension",
-      "created_at": "2026-12-21T13:23:46.141811Z"
+      "name": "hyzmat-track",
+      "version": "1.0.0",
+      "description": "Official Hyzmat Track SDK: server events, releases, statistics and website monitors",
+      "url": "https://crates.io/crates/hyzmat-track",
+      "created_at": "2026-12-22T12:56:48.027025Z"
     },
     {
-      "name": "jillclimb",
-      "version": "0.0.0-reserved.0",
-      "description": "Placeholder for jillclimb. No implementation yet.",
-      "url": "https://crates.io/crates/jillclimb",
-      "created_at": "2026-12-21T13:23:45.750241Z"
+      "name": "hyzmat-sms",
+      "version": "1.0.0",
+      "description": "Official Hyzmat SMS gateway SDK: send and receive SMS through https://sms.hyzmat.biz",
+      "url": "https://crates.io/crates/hyzmat-sms",
+      "created_at": "2026-12-22T12:56:47.368308Z"
     },
     {
-      "name": "reforge-lintian-upload-fields",
+      "name": "hyzmat-ota",
+      "version": "1.0.0",
+      "description": "Official Hyzmat OTA SDK: publish over-the-air updates, register builds and send push",
+      "url": "https://crates.io/crates/hyzmat-ota",
+      "created_at": "2026-12-22T12:56:46.446956Z"
+    },
+    {
+      "name": "hyzmat-map",
+      "version": "1.0.0",
+      "description": "Official Hyzmat Map SDK: geocoding, routing, live tracking and geofences for Turkmenistan",
+      "url": "https://crates.io/crates/hyzmat-map",
+      "created_at": "2026-12-22T12:56:45.481807Z"
+    },
+    {
+      "name": "hyzmat-core",
+      "version": "1.0.0",
+      "description": "Shared HTTP core of the Hyzmat SDKs. Use hyzmat-sms, hyzmat-map or hyzmat-ota.",
+      "url": "https://crates.io/crates/hyzmat-core",
+      "created_at": "2026-12-22T12:56:43.654257Z"
+    },
+    {
+      "name": "rdd-db-derive",
       "version": "0.1.0",
-      "description": "Check Debian source descriptor formats and changes file Format and Urgency fields using Lintian rules.",
-      "url": "https://crates.io/crates/reforge-lintian-upload-fields",
-      "created_at": "2026-12-21T13:22:17.539582Z"
+      "description": "Macros del motor rdd-db: accesores tipados para el DSL de consultas (M4).",
+      "url": "https://crates.io/crates/rdd-db-derive",
+      "created_at": "2026-12-22T12:56:40.44836Z"
     },
     {
-      "name": "golden-mcp",
-      "version": "0.2.0",
-      "description": "Model Context Protocol (MCP) support for Golden: expose registered tools to MCP hosts and consume remote MCP tools",
-      "url": "https://crates.io/crates/golden-mcp",
-      "created_at": "2026-12-21T13:20:30.778999Z"
+      "name": "aesthetic_plusplus_render",
+      "version": "0.0.1",
+      "description": "The renderers of aesthetic++: draft views and a wgpu path tracer, with grading",
+      "url": "https://crates.io/crates/aesthetic_plusplus_render",
+      "created_at": "2026-12-22T12:55:15.042499Z"
     },
     {
-      "name": "scuro",
-      "version": "0.14.0",
-      "description": "Shared firm-fundamentals domain vocabulary for the chiaroscuro encoder/decoder core.",
-      "url": "https://crates.io/crates/scuro",
-      "created_at": "2026-12-21T13:17:50.00085Z"
-    },
-    {
-      "name": "enshwick-content",
-      "version": "1.0.0",
-      "description": "Internal part of enshwick; depend on enshwick: the game's content and its rates",
-      "url": "https://crates.io/crates/enshwick-content",
-      "created_at": "2026-12-21T13:17:26.204319Z"
-    },
-    {
-      "name": "enshwick-base",
-      "version": "1.0.0",
-      "description": "Internal part of enshwick; depend on enshwick: what every domain of the API shares",
-      "url": "https://crates.io/crates/enshwick-base",
-      "created_at": "2026-12-21T13:17:24.209491Z"
-    },
-    {
-      "name": "enshwick-typed",
-      "version": "1.0.0",
-      "description": "Internal part of enshwick; depend on enshwick: the game's reflected types as generated Rust items",
-      "url": "https://crates.io/crates/enshwick-typed",
-      "created_at": "2026-12-21T13:17:22.942766Z"
-    },
-    {
-      "name": "enshwick-abi",
-      "version": "1.0.0",
-      "description": "Internal part of enshwick; depend on enshwick: the binary interface between the loader and a mod",
-      "url": "https://crates.io/crates/enshwick-abi",
-      "created_at": "2026-12-21T13:17:22.144719Z"
-    },
-    {
-      "name": "enshwick-values",
-      "version": "1.0.0",
-      "description": "Internal part of enshwick; depend on enshwick: the value types its layers share",
-      "url": "https://crates.io/crates/enshwick-values",
-      "created_at": "2026-12-21T13:17:20.313191Z"
-    },
-    {
-      "name": "nsh-filter",
+      "name": "smsmax",
       "version": "0.1.0",
-      "description": "Reactive, unstyled Native Shell filter controls for Rust apps.",
-      "url": "https://crates.io/crates/nsh-filter",
-      "created_at": "2026-12-21T13:12:31.012107Z"
+      "description": "Async Rust client for the SMSMAX API v1 (send SMS to Thai mobiles, delivery results, credit balance, OTP)",
+      "url": "https://crates.io/crates/smsmax",
+      "created_at": "2026-12-22T12:54:42.214756Z"
     },
     {
-      "name": "nsh-filter-core",
+      "name": "rica",
       "version": "0.1.0",
-      "description": "Typed filter state, in-memory matching and validated query snapshots for Rust.",
-      "url": "https://crates.io/crates/nsh-filter-core",
-      "created_at": "2026-12-21T13:12:27.644112Z"
+      "description": "Statically typed, LLVM-compiled programming language and toolchain (rcc + LSP)",
+      "url": "https://crates.io/crates/rica",
+      "created_at": "2026-12-22T12:53:40.584888Z"
+    },
+    {
+      "name": "easy_ui_ttf",
+      "version": "0.1.0",
+      "description": "Direct TTF/OTF/TTC anti-aliased FontProvider for easy_ui (no_std + alloc, based on fontdue)",
+      "url": "https://crates.io/crates/easy_ui_ttf",
+      "created_at": "2026-12-22T12:53:22.899937Z"
+    },
+    {
+      "name": "easy_ui_image",
+      "version": "0.1.0",
+      "description": "Static compile-time image! macro (PNG/JPG/BMP/SVG) and optional runtime decoders for easy_ui",
+      "url": "https://crates.io/crates/easy_ui_image",
+      "created_at": "2026-12-22T12:53:17.772443Z"
+    },
+    {
+      "name": "easy_ui_soft",
+      "version": "0.1.0",
+      "description": "Software framebuffer renderer backend for easy_ui",
+      "url": "https://crates.io/crates/easy_ui_soft",
+      "created_at": "2026-12-22T12:53:08.178121Z"
+    },
+    {
+      "name": "easy_ui_image_macros",
+      "version": "0.1.0",
+      "description": "Compile-time PNG/JPG/BMP/SVG image baking proc-macro for easy_ui_image",
+      "url": "https://crates.io/crates/easy_ui_image_macros",
+      "created_at": "2026-12-22T12:52:49.259976Z"
+    },
+    {
+      "name": "easy_ui_core",
+      "version": "0.1.0",
+      "description": "Zero-dependency, no_std, zero-copy, zero-unsafe embedded UI core",
+      "url": "https://crates.io/crates/easy_ui_core",
+      "created_at": "2026-12-22T12:52:44.729058Z"
+    },
+    {
+      "name": "rdd-db-server",
+      "version": "0.1.0",
+      "description": "Servidor TCP/TLS, autenticaci\u00f3n, l\u00edmites y administraci\u00f3n del motor rdd-db (M5, M8).",
+      "url": "https://crates.io/crates/rdd-db-server",
+      "created_at": "2026-12-22T12:51:36.266934Z"
+    },
+    {
+      "name": "hexforge",
+      "version": "0.1.4",
+      "description": "GTK4 vertical slice for the HexForge hex editor",
+      "url": "https://crates.io/crates/hexforge",
+      "created_at": "2026-12-22T12:50:35.108168Z"
+    },
+    {
+      "name": "ntp-rs",
+      "version": "0.1.0",
+      "description": "A fast, precise NTP and NTS (Network Time Security) client built on tokio",
+      "url": "https://crates.io/crates/ntp-rs",
+      "created_at": "2026-12-22T12:49:28.533887Z"
+    },
+    {
+      "name": "rusty-time-series",
+      "version": "0.1.0",
+      "description": "Gorilla-style time-series compression: delta-of-delta timestamps, XOR-encoded floats, chunked storage and range queries",
+      "url": "https://crates.io/crates/rusty-time-series",
+      "created_at": "2026-12-22T12:48:34.6511Z"
+    },
+    {
+      "name": "zan-output",
+      "version": "0.0.5",
+      "description": "Output formatting, styles and the JSON event stream for zan.",
+      "url": "https://crates.io/crates/zan-output",
+      "created_at": "2026-12-22T12:47:02.594525Z"
+    },
+    {
+      "name": "rdd-db-client",
+      "version": "0.1.0",
+      "description": "Cliente async, pool de conexiones y reintentos del motor rdd-db (M5).",
+      "url": "https://crates.io/crates/rdd-db-client",
+      "created_at": "2026-12-22T12:46:32.262968Z"
+    },
+    {
+      "name": "lightgbm-infer",
+      "version": "0.1.0",
+      "description": "Pure-Rust LightGBM inference: load LightGBM text model dumps and predict with identical results - no lib_lightgbm C++ dependency. Zero runtime dependencies.",
+      "url": "https://crates.io/crates/lightgbm-infer",
+      "created_at": "2026-12-22T12:46:20.549177Z"
+    },
+    {
+      "name": "veselo-ai",
+      "version": "1.0.0",
+      "description": "Official Rust helper & typed models/config client for Veselo AI (veselo.ai) \u2014 unified OpenAI & Anthropic AI API (205 models) and OAuth 2.1 remote MCP server",
+      "url": "https://crates.io/crates/veselo-ai",
+      "created_at": "2026-12-22T12:46:16.198258Z"
+    },
+    {
+      "name": "aesthetic_plusplus_scene",
+      "version": "0.0.1",
+      "description": "Scene resolution of aesthetic++: placement, constraints, the camera and motion over time",
+      "url": "https://crates.io/crates/aesthetic_plusplus_scene",
+      "created_at": "2026-12-22T12:44:39.778325Z"
+    },
+    {
+      "name": "rdd-db-live",
+      "version": "0.1.0",
+      "description": "Live queries, diffs y reanudaci\u00f3n del motor rdd-db (M7).",
+      "url": "https://crates.io/crates/rdd-db-live",
+      "created_at": "2026-12-22T12:41:28.881213Z"
+    },
+    {
+      "name": "kafes-hachi",
+      "version": "0.1.0",
+      "description": "Hachi (Nguyen, O'Rourke and Zhang, ePrint 2026/156): commitments to multilinear polynomials and vectors over extension fields of a prime field, recursive evaluation proofs, optional masks, and Greyhound as an optional tail",
+      "url": "https://crates.io/crates/kafes-hachi",
+      "created_at": "2026-12-22T12:39:29.721565Z"
+    },
+    {
+      "name": "zan-catalogue",
+      "version": "0.0.5",
+      "description": "The toolchain catalogue of zan: the size and SHA-256 of each Lean release asset.",
+      "url": "https://crates.io/crates/zan-catalogue",
+      "created_at": "2026-12-22T12:36:56.797801Z"
     }
   ]
 }
