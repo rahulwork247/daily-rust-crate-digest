@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-22T13:03:43.295996+00:00",
+  "updated": "2026-12-23T12:47:31.679562+00:00",
   "items": [
     {
-      "name": "aesthetic_plusplus_check",
+      "name": "reforge-dh-command-inventory",
+      "version": "0.1.0",
+      "description": "Reconcile active and disabled Debian debhelper commands and add-on load failures from flattened sequence snapshots.",
+      "url": "https://crates.io/crates/reforge-dh-command-inventory",
+      "created_at": "2026-12-23T12:47:09.683797Z"
+    },
+    {
+      "name": "lazebuild-cli",
+      "version": "0.1.0-rc.1",
+      "description": "The laze tool: generates code from laze schemas, and checks and compiles template sets",
+      "url": "https://crates.io/crates/lazebuild-cli",
+      "created_at": "2026-12-23T12:46:18.146361Z"
+    },
+    {
+      "name": "lazebuild",
+      "version": "0.1.0-rc.1",
+      "description": "Bounded, typed values, read and written in place",
+      "url": "https://crates.io/crates/lazebuild",
+      "created_at": "2026-12-23T12:46:15.343226Z"
+    },
+    {
+      "name": "xxun-craft-pdf-63196e6",
+      "version": "0.7.0",
+      "description": "Shared PDF reading, rendering and optional writing for Craft apps (xxun's build of `craft-pdf` 0.1.0, storytold/craft-libs at 63196e6, source unchanged)",
+      "url": "https://crates.io/crates/xxun-craft-pdf-63196e6",
+      "created_at": "2026-12-23T12:45:58.805066Z"
+    },
+    {
+      "name": "vaca",
+      "version": "0.1.0",
+      "description": "Terminal vacation planner: reads vacation days from an .ics calendar and shows how many you have left",
+      "url": "https://crates.io/crates/vaca",
+      "created_at": "2026-12-23T12:42:26.856245Z"
+    },
+    {
+      "name": "egui-clicket",
+      "version": "0.1.0",
+      "description": "Click any element of a running egui app, write a comment, and get a ticket that names the widget and its source line",
+      "url": "https://crates.io/crates/egui-clicket",
+      "created_at": "2026-12-23T12:40:24.435915Z"
+    },
+    {
+      "name": "lns-audit-contract",
+      "version": "0.142.0",
+      "description": "The contract of the audit state of LNS: the events a chain records, the chains, the timeline, and the integrity check. Types and traits only.",
+      "url": "https://crates.io/crates/lns-audit-contract",
+      "created_at": "2026-12-23T12:38:06.71256Z"
+    },
+    {
+      "name": "florn-domain-market",
+      "version": "0.5.0",
+      "description": "The market domain of RFC 015 and RFC 016: sessions, one instrument with integer prices and money, the venue and the flow built-ins, and their validation",
+      "url": "https://crates.io/crates/florn-domain-market",
+      "created_at": "2026-12-23T12:37:43.26523Z"
+    },
+    {
+      "name": "florn-guest-market",
+      "version": "0.5.0",
+      "description": "The guest library for a trading agent (florn:market/agent@0.1.0, RFC 015): the messages of a market session, the Agent trait and the agent! macro",
+      "url": "https://crates.io/crates/florn-guest-market",
+      "created_at": "2026-12-23T12:37:30.283431Z"
+    },
+    {
+      "name": "reforge-dh-install-patterns",
+      "version": "0.1.0",
+      "description": "Preview Debian dh_install source patterns and explicit destinations before globbing, including CLI splitting, exclusions and autodest.",
+      "url": "https://crates.io/crates/reforge-dh-install-patterns",
+      "created_at": "2026-12-23T12:36:44.535395Z"
+    },
+    {
+      "name": "nhs-cli",
+      "version": "0.1.0",
+      "description": "Command line interface for NHS data in Rust: the nhs command.",
+      "url": "https://crates.io/crates/nhs-cli",
+      "created_at": "2026-12-23T12:36:44.215641Z"
+    },
+    {
+      "name": "nhs-fake",
+      "version": "0.1.0",
+      "description": "Deterministic fake NHS data for tests and demos: ODS CSV exports, English Prescribing Dataset rows, and NHS numbers.",
+      "url": "https://crates.io/crates/nhs-fake",
+      "created_at": "2026-12-23T12:36:43.073465Z"
+    },
+    {
+      "name": "blamegraph-alloc",
+      "version": "0.1.0",
+      "description": "Global allocator wrapper that records allocation counts, bytes and stacks for blamegraph, for static and musl builds",
+      "url": "https://crates.io/crates/blamegraph-alloc",
+      "created_at": "2026-12-23T12:35:34.692064Z"
+    },
+    {
+      "name": "blamegraph-core",
+      "version": "0.1.0",
+      "description": "Statistics, data model and report rendering for blamegraph, a CI performance-regression gate",
+      "url": "https://crates.io/crates/blamegraph-core",
+      "created_at": "2026-12-23T12:35:32.464482Z"
+    },
+    {
+      "name": "xxun-wordcraft-pdf",
+      "version": "0.7.0",
+      "description": "WordCraft PDF export (craft-pdf / Krilla): embedded font subsets with selectable text, links, outline, tagging (xxun's build of `wordcraft-pdf` 0.18.1, storytold/wordcraft at bf2be3c, source unchanged)",
+      "url": "https://crates.io/crates/xxun-wordcraft-pdf",
+      "created_at": "2026-12-23T12:35:32.105819Z"
+    },
+    {
+      "name": "artel",
       "version": "0.0.1",
-      "description": "The checkers of aesthetic++: physics, composition, motion and text findings an LLM can act on",
-      "url": "https://crates.io/crates/aesthetic_plusplus_check",
-      "created_at": "2026-12-22T13:03:40.693731Z"
+      "description": "Harness, memory and orchestration for coding agents",
+      "url": "https://crates.io/crates/artel",
+      "created_at": "2026-12-23T12:35:19.937082Z"
     },
     {
-      "name": "rdd-db-storage",
+      "name": "auth-auy-adapters",
       "version": "0.1.0",
-      "description": "Almacenamiento KV, WAL y MVCC del motor rdd-db (M3).",
-      "url": "https://crates.io/crates/rdd-db-storage",
-      "created_at": "2026-12-22T13:01:51.53303Z"
+      "description": "Fachada opcional que reexporta auth-auy e os adaptadores habilitados por feature.",
+      "url": "https://crates.io/crates/auth-auy-adapters",
+      "created_at": "2026-12-23T12:33:47.981015Z"
     },
     {
-      "name": "bald-layout-address-dependence",
-      "version": "1.0.0",
-      "description": "External use not supported. This will break.",
-      "url": "https://crates.io/crates/bald-layout-address-dependence",
-      "created_at": "2026-12-22T12:57:39.616808Z"
+      "name": "bolt-bridge",
+      "version": "0.3.0",
+      "description": "Linearizable bidirectional SHA-1 <-> SHA-256 Git bridge and migration tool verified by canonical 256-bit BLAKE3 (git-bolt)",
+      "url": "https://crates.io/crates/bolt-bridge",
+      "created_at": "2026-12-23T12:33:32.854312Z"
     },
     {
-      "name": "zan-cli",
-      "version": "0.0.5",
-      "description": "The command line definitions for zan.",
-      "url": "https://crates.io/crates/zan-cli",
-      "created_at": "2026-12-22T12:57:07.971065Z"
-    },
-    {
-      "name": "hyzmat-track",
-      "version": "1.0.0",
-      "description": "Official Hyzmat Track SDK: server events, releases, statistics and website monitors",
-      "url": "https://crates.io/crates/hyzmat-track",
-      "created_at": "2026-12-22T12:56:48.027025Z"
-    },
-    {
-      "name": "hyzmat-sms",
-      "version": "1.0.0",
-      "description": "Official Hyzmat SMS gateway SDK: send and receive SMS through https://sms.hyzmat.biz",
-      "url": "https://crates.io/crates/hyzmat-sms",
-      "created_at": "2026-12-22T12:56:47.368308Z"
-    },
-    {
-      "name": "hyzmat-ota",
-      "version": "1.0.0",
-      "description": "Official Hyzmat OTA SDK: publish over-the-air updates, register builds and send push",
-      "url": "https://crates.io/crates/hyzmat-ota",
-      "created_at": "2026-12-22T12:56:46.446956Z"
-    },
-    {
-      "name": "hyzmat-map",
-      "version": "1.0.0",
-      "description": "Official Hyzmat Map SDK: geocoding, routing, live tracking and geofences for Turkmenistan",
-      "url": "https://crates.io/crates/hyzmat-map",
-      "created_at": "2026-12-22T12:56:45.481807Z"
-    },
-    {
-      "name": "hyzmat-core",
-      "version": "1.0.0",
-      "description": "Shared HTTP core of the Hyzmat SDKs. Use hyzmat-sms, hyzmat-map or hyzmat-ota.",
-      "url": "https://crates.io/crates/hyzmat-core",
-      "created_at": "2026-12-22T12:56:43.654257Z"
-    },
-    {
-      "name": "rdd-db-derive",
-      "version": "0.1.0",
-      "description": "Macros del motor rdd-db: accesores tipados para el DSL de consultas (M4).",
-      "url": "https://crates.io/crates/rdd-db-derive",
-      "created_at": "2026-12-22T12:56:40.44836Z"
-    },
-    {
-      "name": "aesthetic_plusplus_render",
+      "name": "bald-wasm-replace-facts",
       "version": "0.0.1",
-      "description": "The renderers of aesthetic++: draft views and a wgpu path tracer, with grading",
-      "url": "https://crates.io/crates/aesthetic_plusplus_render",
-      "created_at": "2026-12-22T12:55:15.042499Z"
+      "description": "Placeholder for a crate of the Bald linker.",
+      "url": "https://crates.io/crates/bald-wasm-replace-facts",
+      "created_at": "2026-12-23T12:29:58.086786Z"
     },
     {
-      "name": "smsmax",
+      "name": "gold-hallmark",
       "version": "0.1.0",
-      "description": "Async Rust client for the SMSMAX API v1 (send SMS to Thai mobiles, delivery results, credit balance, OTP)",
-      "url": "https://crates.io/crates/smsmax",
-      "created_at": "2026-12-22T12:54:42.214756Z"
+      "description": "Parse the purity stamps found on gold jewelry, such as 585, 18K, 14KP and 1/20 14K GF.",
+      "url": "https://crates.io/crates/gold-hallmark",
+      "created_at": "2026-12-23T12:29:02.491675Z"
     },
     {
-      "name": "rica",
+      "name": "lns-fleet-link-contract",
+      "version": "0.142.0",
+      "description": "What the fleet's side of the Hub's fleet link and the fleets that keep it agree on: the dial and its refusals, the link's session and exchange, the LNS-Caller the Hub signs and how it reached the fleet, what an automation's call carries, and the port of the link itself.",
+      "url": "https://crates.io/crates/lns-fleet-link-contract",
+      "created_at": "2026-12-23T12:28:10.012886Z"
+    },
+    {
+      "name": "reforge-dh-package-selection",
       "version": "0.1.0",
-      "description": "Statically typed, LLVM-compiled programming language and toolchain (rcc + LSP)",
-      "url": "https://crates.io/crates/rica",
-      "created_at": "2026-12-22T12:53:40.584888Z"
+      "description": "Resolve Debian debhelper binary package selection across inherited options, profiles, command-line selectors and prior logs.",
+      "url": "https://crates.io/crates/reforge-dh-package-selection",
+      "created_at": "2026-12-23T12:26:24.661067Z"
     },
     {
-      "name": "easy_ui_ttf",
+      "name": "xxun-craft-pdf-b436ae9",
+      "version": "0.7.0",
+      "description": "Shared PDF reading, rendering and optional writing for Craft apps (xxun's build of `craft-pdf` 0.1.0, storytold/craft-libs at b436ae9, source unchanged)",
+      "url": "https://crates.io/crates/xxun-craft-pdf-b436ae9",
+      "created_at": "2026-12-23T12:25:05.14104Z"
+    },
+    {
+      "name": "auth-auy-router",
       "version": "0.1.0",
-      "description": "Direct TTF/OTF/TTC anti-aliased FontProvider for easy_ui (no_std + alloc, based on fontdue)",
-      "url": "https://crates.io/crates/easy_ui_ttf",
-      "created_at": "2026-12-22T12:53:22.899937Z"
+      "description": "Adaptador de autoriza\u00e7\u00e3o e cookies de sess\u00e3o entre auth-auy e router-auy.",
+      "url": "https://crates.io/crates/auth-auy-router",
+      "created_at": "2026-12-23T12:23:44.519631Z"
     },
     {
-      "name": "easy_ui_image",
-      "version": "0.1.0",
-      "description": "Static compile-time image! macro (PNG/JPG/BMP/SVG) and optional runtime decoders for easy_ui",
-      "url": "https://crates.io/crates/easy_ui_image",
-      "created_at": "2026-12-22T12:53:17.772443Z"
-    },
-    {
-      "name": "easy_ui_soft",
-      "version": "0.1.0",
-      "description": "Software framebuffer renderer backend for easy_ui",
-      "url": "https://crates.io/crates/easy_ui_soft",
-      "created_at": "2026-12-22T12:53:08.178121Z"
-    },
-    {
-      "name": "easy_ui_image_macros",
-      "version": "0.1.0",
-      "description": "Compile-time PNG/JPG/BMP/SVG image baking proc-macro for easy_ui_image",
-      "url": "https://crates.io/crates/easy_ui_image_macros",
-      "created_at": "2026-12-22T12:52:49.259976Z"
-    },
-    {
-      "name": "easy_ui_core",
-      "version": "0.1.0",
-      "description": "Zero-dependency, no_std, zero-copy, zero-unsafe embedded UI core",
-      "url": "https://crates.io/crates/easy_ui_core",
-      "created_at": "2026-12-22T12:52:44.729058Z"
-    },
-    {
-      "name": "rdd-db-server",
-      "version": "0.1.0",
-      "description": "Servidor TCP/TLS, autenticaci\u00f3n, l\u00edmites y administraci\u00f3n del motor rdd-db (M5, M8).",
-      "url": "https://crates.io/crates/rdd-db-server",
-      "created_at": "2026-12-22T12:51:36.266934Z"
-    },
-    {
-      "name": "hexforge",
-      "version": "0.1.4",
-      "description": "GTK4 vertical slice for the HexForge hex editor",
-      "url": "https://crates.io/crates/hexforge",
-      "created_at": "2026-12-22T12:50:35.108168Z"
-    },
-    {
-      "name": "ntp-rs",
-      "version": "0.1.0",
-      "description": "A fast, precise NTP and NTS (Network Time Security) client built on tokio",
-      "url": "https://crates.io/crates/ntp-rs",
-      "created_at": "2026-12-22T12:49:28.533887Z"
-    },
-    {
-      "name": "rusty-time-series",
-      "version": "0.1.0",
-      "description": "Gorilla-style time-series compression: delta-of-delta timestamps, XOR-encoded floats, chunked storage and range queries",
-      "url": "https://crates.io/crates/rusty-time-series",
-      "created_at": "2026-12-22T12:48:34.6511Z"
-    },
-    {
-      "name": "zan-output",
-      "version": "0.0.5",
-      "description": "Output formatting, styles and the JSON event stream for zan.",
-      "url": "https://crates.io/crates/zan-output",
-      "created_at": "2026-12-22T12:47:02.594525Z"
-    },
-    {
-      "name": "rdd-db-client",
-      "version": "0.1.0",
-      "description": "Cliente async, pool de conexiones y reintentos del motor rdd-db (M5).",
-      "url": "https://crates.io/crates/rdd-db-client",
-      "created_at": "2026-12-22T12:46:32.262968Z"
-    },
-    {
-      "name": "lightgbm-infer",
-      "version": "0.1.0",
-      "description": "Pure-Rust LightGBM inference: load LightGBM text model dumps and predict with identical results - no lib_lightgbm C++ dependency. Zero runtime dependencies.",
-      "url": "https://crates.io/crates/lightgbm-infer",
-      "created_at": "2026-12-22T12:46:20.549177Z"
-    },
-    {
-      "name": "veselo-ai",
-      "version": "1.0.0",
-      "description": "Official Rust helper & typed models/config client for Veselo AI (veselo.ai) \u2014 unified OpenAI & Anthropic AI API (205 models) and OAuth 2.1 remote MCP server",
-      "url": "https://crates.io/crates/veselo-ai",
-      "created_at": "2026-12-22T12:46:16.198258Z"
-    },
-    {
-      "name": "aesthetic_plusplus_scene",
+      "name": "bald-pe-fast-reloc",
       "version": "0.0.1",
-      "description": "Scene resolution of aesthetic++: placement, constraints, the camera and motion over time",
-      "url": "https://crates.io/crates/aesthetic_plusplus_scene",
-      "created_at": "2026-12-22T12:44:39.778325Z"
+      "description": "Placeholder for a crate of the Bald linker.",
+      "url": "https://crates.io/crates/bald-pe-fast-reloc",
+      "created_at": "2026-12-23T12:22:05.707195Z"
     },
     {
-      "name": "rdd-db-live",
+      "name": "bald-pe-delay-import",
+      "version": "0.0.1",
+      "description": "Placeholder for a crate of the Bald linker.",
+      "url": "https://crates.io/crates/bald-pe-delay-import",
+      "created_at": "2026-12-23T12:22:02.583542Z"
+    },
+    {
+      "name": "bald-output-rel-symbols",
+      "version": "0.0.1",
+      "description": "Placeholder for a crate of the Bald linker.",
+      "url": "https://crates.io/crates/bald-output-rel-symbols",
+      "created_at": "2026-12-23T12:21:59.248824Z"
+    },
+    {
+      "name": "bald-macho-unwind-scan",
+      "version": "0.0.1",
+      "description": "Placeholder for a crate of the Bald linker.",
+      "url": "https://crates.io/crates/bald-macho-unwind-scan",
+      "created_at": "2026-12-23T12:21:56.079693Z"
+    },
+    {
+      "name": "bald-layout-bin-serial",
+      "version": "0.0.1",
+      "description": "Placeholder for a crate of the Bald linker.",
+      "url": "https://crates.io/crates/bald-layout-bin-serial",
+      "created_at": "2026-12-23T12:21:52.890831Z"
+    },
+    {
+      "name": "hl7-fake",
       "version": "0.1.0",
-      "description": "Live queries, diffs y reanudaci\u00f3n del motor rdd-db (M7).",
-      "url": "https://crates.io/crates/rdd-db-live",
-      "created_at": "2026-12-22T12:41:28.881213Z"
-    },
-    {
-      "name": "kafes-hachi",
-      "version": "0.1.0",
-      "description": "Hachi (Nguyen, O'Rourke and Zhang, ePrint 2026/156): commitments to multilinear polynomials and vectors over extension fields of a prime field, recursive evaluation proofs, optional masks, and Greyhound as an optional tail",
-      "url": "https://crates.io/crates/kafes-hachi",
-      "created_at": "2026-12-22T12:39:29.721565Z"
-    },
-    {
-      "name": "zan-catalogue",
-      "version": "0.0.5",
-      "description": "The toolchain catalogue of zan: the size and SHA-256 of each Lean release asset.",
-      "url": "https://crates.io/crates/zan-catalogue",
-      "created_at": "2026-12-22T12:36:56.797801Z"
+      "description": "HL7\u00ae v2 random messages: synthetic, seeded, deterministic Health Level Seven (HL7) version 2 test messages \u2014 ADT, ORM, and ORU \u2014 marked as test traffic, with made-up names and identifiers, for testing an interface without patient data. HL7\u00ae, and FHIR\u00ae are the registered trademarks of Health Level Seven International and their use of these trademarks does not constitute an endorsement by HL7. This project is an independent work.",
+      "url": "https://crates.io/crates/hl7-fake",
+      "created_at": "2026-12-23T12:21:36.815728Z"
     }
   ]
 }
