@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-23T12:47:31.679562+00:00",
+  "updated": "2026-12-24T12:53:33.946955+00:00",
   "items": [
     {
-      "name": "reforge-dh-command-inventory",
+      "name": "verlet-ui",
+      "version": "0.1.0-alpha.2",
+      "description": "RXUI plots, histories and replay views shared by Verlet's desktop and browser clients",
+      "url": "https://crates.io/crates/verlet-ui",
+      "created_at": "2026-12-24T12:53:28.446178Z"
+    },
+    {
+      "name": "tmado",
       "version": "0.1.0",
-      "description": "Reconcile active and disabled Debian debhelper commands and add-on load failures from flattened sequence snapshots.",
-      "url": "https://crates.io/crates/reforge-dh-command-inventory",
-      "created_at": "2026-12-23T12:47:09.683797Z"
+      "description": "Terminal file manager for local, SSH, OneDrive, and rclone storage",
+      "url": "https://crates.io/crates/tmado",
+      "created_at": "2026-12-24T12:52:16.916217Z"
     },
     {
-      "name": "lazebuild-cli",
-      "version": "0.1.0-rc.1",
-      "description": "The laze tool: generates code from laze schemas, and checks and compiles template sets",
-      "url": "https://crates.io/crates/lazebuild-cli",
-      "created_at": "2026-12-23T12:46:18.146361Z"
-    },
-    {
-      "name": "lazebuild",
-      "version": "0.1.0-rc.1",
-      "description": "Bounded, typed values, read and written in place",
-      "url": "https://crates.io/crates/lazebuild",
-      "created_at": "2026-12-23T12:46:15.343226Z"
-    },
-    {
-      "name": "xxun-craft-pdf-63196e6",
-      "version": "0.7.0",
-      "description": "Shared PDF reading, rendering and optional writing for Craft apps (xxun's build of `craft-pdf` 0.1.0, storytold/craft-libs at 63196e6, source unchanged)",
-      "url": "https://crates.io/crates/xxun-craft-pdf-63196e6",
-      "created_at": "2026-12-23T12:45:58.805066Z"
-    },
-    {
-      "name": "vaca",
+      "name": "bypixel-kvstore",
       "version": "0.1.0",
-      "description": "Terminal vacation planner: reads vacation days from an .ics calendar and shows how many you have left",
-      "url": "https://crates.io/crates/vaca",
-      "created_at": "2026-12-23T12:42:26.856245Z"
+      "description": "Async gRPC client for ByPixel KVStore",
+      "url": "https://crates.io/crates/bypixel-kvstore",
+      "created_at": "2026-12-24T12:51:58.060341Z"
     },
     {
-      "name": "egui-clicket",
+      "name": "flight-host-mediacodec-codecs",
+      "version": "0.8.0-next.13701.d3f6ae6",
+      "description": "Opt-in H.264, H.265 and AAC decoders backed by Android's NDK MediaCodec, loaded at run time",
+      "url": "https://crates.io/crates/flight-host-mediacodec-codecs",
+      "created_at": "2026-12-24T12:51:53.668534Z"
+    },
+    {
+      "name": "flight-host-media-foundation-codecs",
+      "version": "0.8.0-next.13701.d3f6ae6",
+      "description": "Opt-in H.264, H.265 and AAC decoders backed by Windows Media Foundation, loaded at run time",
+      "url": "https://crates.io/crates/flight-host-media-foundation-codecs",
+      "created_at": "2026-12-24T12:51:49.43578Z"
+    },
+    {
+      "name": "fva",
+      "version": "0.1.0-alpha.1",
+      "description": "Formally Verify Anything (FVA): checks formal proofs about the software that you actually ship",
+      "url": "https://crates.io/crates/fva",
+      "created_at": "2026-12-24T12:51:47.880811Z"
+    },
+    {
+      "name": "flight-host-audiotoolbox-codecs",
+      "version": "0.8.0-next.13701.d3f6ae6",
+      "description": "Opt-in AAC audio decoding backed by Apple's AudioToolbox, loaded at run time",
+      "url": "https://crates.io/crates/flight-host-audiotoolbox-codecs",
+      "created_at": "2026-12-24T12:51:44.95171Z"
+    },
+    {
+      "name": "aawake",
       "version": "0.1.0",
-      "description": "Click any element of a running egui app, write a comment, and get a ticket that names the widget and its source line",
-      "url": "https://crates.io/crates/egui-clicket",
-      "created_at": "2026-12-23T12:40:24.435915Z"
+      "description": "Tray applet that keeps an Arch/KDE session awake, in the spirit of PowerToys Awake",
+      "url": "https://crates.io/crates/aawake",
+      "created_at": "2026-12-24T12:50:58.725575Z"
     },
     {
-      "name": "lns-audit-contract",
-      "version": "0.142.0",
-      "description": "The contract of the audit state of LNS: the events a chain records, the chains, the timeline, and the integrity check. Types and traits only.",
-      "url": "https://crates.io/crates/lns-audit-contract",
-      "created_at": "2026-12-23T12:38:06.71256Z"
-    },
-    {
-      "name": "florn-domain-market",
-      "version": "0.5.0",
-      "description": "The market domain of RFC 015 and RFC 016: sessions, one instrument with integer prices and money, the venue and the flow built-ins, and their validation",
-      "url": "https://crates.io/crates/florn-domain-market",
-      "created_at": "2026-12-23T12:37:43.26523Z"
-    },
-    {
-      "name": "florn-guest-market",
-      "version": "0.5.0",
-      "description": "The guest library for a trading agent (florn:market/agent@0.1.0, RFC 015): the messages of a market session, the Agent trait and the agent! macro",
-      "url": "https://crates.io/crates/florn-guest-market",
-      "created_at": "2026-12-23T12:37:30.283431Z"
-    },
-    {
-      "name": "reforge-dh-install-patterns",
+      "name": "egui-rflow",
       "version": "0.1.0",
-      "description": "Preview Debian dh_install source patterns and explicit destinations before globbing, including CLI splitting, exclusions and autodest.",
-      "url": "https://crates.io/crates/reforge-dh-install-patterns",
-      "created_at": "2026-12-23T12:36:44.535395Z"
+      "description": "A pan-and-zoom canvas for node graphs in egui, with gliding views and nodes",
+      "url": "https://crates.io/crates/egui-rflow",
+      "created_at": "2026-12-24T12:49:41.378553Z"
     },
     {
-      "name": "nhs-cli",
+      "name": "mxfloat",
       "version": "0.1.0",
-      "description": "Command line interface for NHS data in Rust: the nhs command.",
-      "url": "https://crates.io/crates/nhs-cli",
-      "created_at": "2026-12-23T12:36:44.215641Z"
+      "description": "Arbitrary-precision floating point library with OCP Microscaling (MX) support",
+      "url": "https://crates.io/crates/mxfloat",
+      "created_at": "2026-12-24T12:47:04.859296Z"
     },
     {
-      "name": "nhs-fake",
+      "name": "moru-net",
       "version": "0.1.0",
-      "description": "Deterministic fake NHS data for tests and demos: ODS CSV exports, English Prescribing Dataset rows, and NHS numbers.",
-      "url": "https://crates.io/crates/nhs-fake",
-      "created_at": "2026-12-23T12:36:43.073465Z"
+      "description": "Rust library for network clients and the daemons that run them: REST / WebSocket, TCP / UDP, protocol encodings, signing and process support.",
+      "url": "https://crates.io/crates/moru-net",
+      "created_at": "2026-12-24T12:46:20.651672Z"
     },
     {
-      "name": "blamegraph-alloc",
+      "name": "arpfloat-mx",
       "version": "0.1.0",
-      "description": "Global allocator wrapper that records allocation counts, bytes and stacks for blamegraph, for static and musl builds",
-      "url": "https://crates.io/crates/blamegraph-alloc",
-      "created_at": "2026-12-23T12:35:34.692064Z"
+      "description": "Arbitrary-precision floating point library with OCP Microscaling (MX) support",
+      "url": "https://crates.io/crates/arpfloat-mx",
+      "created_at": "2026-12-24T12:45:07.179107Z"
     },
     {
-      "name": "blamegraph-core",
+      "name": "akio-socks",
+      "version": "1.0.0",
+      "description": "akio: SOCKS5/4/4a and HTTP CONNECT proxies",
+      "url": "https://crates.io/crates/akio-socks",
+      "created_at": "2026-12-24T12:44:16.517916Z"
+    },
+    {
+      "name": "jsonata2rust",
       "version": "0.1.0",
-      "description": "Statistics, data model and report rendering for blamegraph, a CI performance-regression gate",
-      "url": "https://crates.io/crates/blamegraph-core",
-      "created_at": "2026-12-23T12:35:32.464482Z"
+      "description": "JSONata compiled to native Rust closures: fast repeated evaluation, full official test-suite conformance",
+      "url": "https://crates.io/crates/jsonata2rust",
+      "created_at": "2026-12-24T12:44:12.990685Z"
     },
     {
-      "name": "xxun-wordcraft-pdf",
-      "version": "0.7.0",
-      "description": "WordCraft PDF export (craft-pdf / Krilla): embedded font subsets with selectable text, links, outline, tagging (xxun's build of `wordcraft-pdf` 0.18.1, storytold/wordcraft at bf2be3c, source unchanged)",
-      "url": "https://crates.io/crates/xxun-wordcraft-pdf",
-      "created_at": "2026-12-23T12:35:32.105819Z"
+      "name": "verlet-wire",
+      "version": "0.1.0-alpha.2",
+      "description": "Protobuf messages of Verlet recordings and sessions, with their conversions",
+      "url": "https://crates.io/crates/verlet-wire",
+      "created_at": "2026-12-24T12:43:34.161623Z"
     },
     {
-      "name": "artel",
-      "version": "0.0.1",
-      "description": "Harness, memory and orchestration for coding agents",
-      "url": "https://crates.io/crates/artel",
-      "created_at": "2026-12-23T12:35:19.937082Z"
-    },
-    {
-      "name": "auth-auy-adapters",
+      "name": "nornir-mimir-bincheck",
       "version": "0.1.0",
-      "description": "Fachada opcional que reexporta auth-auy e os adaptadores habilitados por feature.",
-      "url": "https://crates.io/crates/auth-auy-adapters",
-      "created_at": "2026-12-23T12:33:47.981015Z"
+      "description": "The binary check's sweep (step 3, part 1): decodes every code byte of a program's ELF once, function by function, and writes plain rows (the Check tables of mimir-gar) into a side set beside the program's set. It decides nothing. Check-only: shares no code with the builder; linked as a library only by cargo-heimdall's filter command.",
+      "url": "https://crates.io/crates/nornir-mimir-bincheck",
+      "created_at": "2026-12-24T12:43:31.248485Z"
     },
     {
-      "name": "bolt-bridge",
-      "version": "0.3.0",
-      "description": "Linearizable bidirectional SHA-1 <-> SHA-256 Git bridge and migration tool verified by canonical 256-bit BLAKE3 (git-bolt)",
-      "url": "https://crates.io/crates/bolt-bridge",
-      "created_at": "2026-12-23T12:33:32.854312Z"
+      "name": "rustlearning",
+      "version": "0.0.2",
+      "description": "learning rust!",
+      "url": "https://crates.io/crates/rustlearning",
+      "created_at": "2026-12-24T12:39:43.473029Z"
     },
     {
-      "name": "bald-wasm-replace-facts",
-      "version": "0.0.1",
-      "description": "Placeholder for a crate of the Bald linker.",
-      "url": "https://crates.io/crates/bald-wasm-replace-facts",
-      "created_at": "2026-12-23T12:29:58.086786Z"
+      "name": "verlet-trace",
+      "version": "0.1.0-alpha.2",
+      "description": "Execution events for embedded task profiling and timeline analysis",
+      "url": "https://crates.io/crates/verlet-trace",
+      "created_at": "2026-12-24T12:38:59.486488Z"
     },
     {
-      "name": "gold-hallmark",
+      "name": "verlet-firmware-macros",
+      "version": "0.1.0-alpha.2",
+      "description": "Derive enum signal labels for verlet-firmware",
+      "url": "https://crates.io/crates/verlet-firmware-macros",
+      "created_at": "2026-12-24T12:38:58.705587Z"
+    },
+    {
+      "name": "verlet-embassy-macros",
+      "version": "0.1.0-alpha.2",
+      "description": "The task attribute of verlet-embassy. Use it through that crate",
+      "url": "https://crates.io/crates/verlet-embassy-macros",
+      "created_at": "2026-12-24T12:38:57.837858Z"
+    },
+    {
+      "name": "verlet-chip",
+      "version": "0.1.0-alpha.2",
+      "description": "Offline chip descriptions for Verlet: peripherals, pin routes and register layouts",
+      "url": "https://crates.io/crates/verlet-chip",
+      "created_at": "2026-12-24T12:38:56.496409Z"
+    },
+    {
+      "name": "verlet-can",
+      "version": "0.1.0-alpha.2",
+      "description": "CAN frames, a bounded capture ring, a virtual bus and frame decoding for Verlet",
+      "url": "https://crates.io/crates/verlet-can",
+      "created_at": "2026-12-24T12:38:54.891699Z"
+    },
+    {
+      "name": "moq-watch",
+      "version": "0.0.0",
+      "description": "Native synced playback of Media over QUIC broadcasts",
+      "url": "https://crates.io/crates/moq-watch",
+      "created_at": "2026-12-24T12:36:27.237433Z"
+    },
+    {
+      "name": "akio-h3",
+      "version": "1.0.0",
+      "description": "akio HTTP/3 (RFC 9114) with QPACK over akio-quic",
+      "url": "https://crates.io/crates/akio-h3",
+      "created_at": "2026-12-24T12:34:18.069408Z"
+    },
+    {
+      "name": "smudge-ads",
+      "version": "0.0.0",
+      "description": "Ads from AdMob for Android apps built with the Smudge GUI library",
+      "url": "https://crates.io/crates/smudge-ads",
+      "created_at": "2026-12-24T12:31:37.657777Z"
+    },
+    {
+      "name": "eolas-workflow-sdk",
+      "version": "1.0.0",
+      "description": "Run Eolas workflows from Rust: streamed text, human input, voice messages, live voice calls, access for visitors and webhooks.",
+      "url": "https://crates.io/crates/eolas-workflow-sdk",
+      "created_at": "2026-12-24T12:31:36.402214Z"
+    },
+    {
+      "name": "gemmstone",
       "version": "0.1.0",
-      "description": "Parse the purity stamps found on gold jewelry, such as 585, 18K, 14KP and 1/20 14K GF.",
-      "url": "https://crates.io/crates/gold-hallmark",
-      "created_at": "2026-12-23T12:29:02.491675Z"
+      "description": "Dense, sparse and matrix-free linear algebra",
+      "url": "https://crates.io/crates/gemmstone",
+      "created_at": "2026-12-24T12:28:29.628981Z"
     },
     {
-      "name": "lns-fleet-link-contract",
-      "version": "0.142.0",
-      "description": "What the fleet's side of the Hub's fleet link and the fleets that keep it agree on: the dial and its refusals, the link's session and exchange, the LNS-Caller the Hub signs and how it reached the fleet, what an automation's call carries, and the port of the link itself.",
-      "url": "https://crates.io/crates/lns-fleet-link-contract",
-      "created_at": "2026-12-23T12:28:10.012886Z"
-    },
-    {
-      "name": "reforge-dh-package-selection",
+      "name": "nutrition-safety",
       "version": "0.1.0",
-      "description": "Resolve Debian debhelper binary package selection across inherited options, profiles, command-line selectors and prior logs.",
-      "url": "https://crates.io/crates/reforge-dh-package-selection",
-      "created_at": "2026-12-23T12:26:24.661067Z"
+      "description": "Nutrition safety rules in pure Rust: malnutrition criteria, screening scores, weight change, diet orders, intake, feeding tube checks; holds the GLIM criteria, which no clinician has reviewed here. Not for clinical use",
+      "url": "https://crates.io/crates/nutrition-safety",
+      "created_at": "2026-12-24T12:25:37.305963Z"
     },
     {
-      "name": "xxun-craft-pdf-b436ae9",
-      "version": "0.7.0",
-      "description": "Shared PDF reading, rendering and optional writing for Craft apps (xxun's build of `craft-pdf` 0.1.0, storytold/craft-libs at b436ae9, source unchanged)",
-      "url": "https://crates.io/crates/xxun-craft-pdf-b436ae9",
-      "created_at": "2026-12-23T12:25:05.14104Z"
-    },
-    {
-      "name": "auth-auy-router",
+      "name": "vaccination-safety",
       "version": "0.1.0",
-      "description": "Adaptador de autoriza\u00e7\u00e3o e cookies de sess\u00e3o entre auth-auy e router-auy.",
-      "url": "https://crates.io/crates/auth-auy-router",
-      "created_at": "2026-12-23T12:23:44.519631Z"
+      "description": "Vaccination safety rules in pure Rust: the next dose, questions before a dose, whether a vial may be used, tracing a batch; holds a UK childhood schedule that no clinician has reviewed. Not for clinical use",
+      "url": "https://crates.io/crates/vaccination-safety",
+      "created_at": "2026-12-24T12:25:32.980083Z"
     },
     {
-      "name": "bald-pe-fast-reloc",
-      "version": "0.0.1",
-      "description": "Placeholder for a crate of the Bald linker.",
-      "url": "https://crates.io/crates/bald-pe-fast-reloc",
-      "created_at": "2026-12-23T12:22:05.707195Z"
-    },
-    {
-      "name": "bald-pe-delay-import",
-      "version": "0.0.1",
-      "description": "Placeholder for a crate of the Bald linker.",
-      "url": "https://crates.io/crates/bald-pe-delay-import",
-      "created_at": "2026-12-23T12:22:02.583542Z"
-    },
-    {
-      "name": "bald-output-rel-symbols",
-      "version": "0.0.1",
-      "description": "Placeholder for a crate of the Bald linker.",
-      "url": "https://crates.io/crates/bald-output-rel-symbols",
-      "created_at": "2026-12-23T12:21:59.248824Z"
-    },
-    {
-      "name": "bald-macho-unwind-scan",
-      "version": "0.0.1",
-      "description": "Placeholder for a crate of the Bald linker.",
-      "url": "https://crates.io/crates/bald-macho-unwind-scan",
-      "created_at": "2026-12-23T12:21:56.079693Z"
-    },
-    {
-      "name": "bald-layout-bin-serial",
-      "version": "0.0.1",
-      "description": "Placeholder for a crate of the Bald linker.",
-      "url": "https://crates.io/crates/bald-layout-bin-serial",
-      "created_at": "2026-12-23T12:21:52.890831Z"
-    },
-    {
-      "name": "hl7-fake",
-      "version": "0.1.0",
-      "description": "HL7\u00ae v2 random messages: synthetic, seeded, deterministic Health Level Seven (HL7) version 2 test messages \u2014 ADT, ORM, and ORU \u2014 marked as test traffic, with made-up names and identifiers, for testing an interface without patient data. HL7\u00ae, and FHIR\u00ae are the registered trademarks of Health Level Seven International and their use of these trademarks does not constitute an endorsement by HL7. This project is an independent work.",
-      "url": "https://crates.io/crates/hl7-fake",
-      "created_at": "2026-12-23T12:21:36.815728Z"
+      "name": "akio-grpc",
+      "version": "1.0.0",
+      "description": "akio gRPC: unary and streaming calls over the HTTP/2 of akio-http",
+      "url": "https://crates.io/crates/akio-grpc",
+      "created_at": "2026-12-24T12:24:14.956451Z"
     }
   ]
 }
