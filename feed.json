@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-24T12:53:33.946955+00:00",
+  "updated": "2026-12-25T12:44:46.171094+00:00",
   "items": [
     {
-      "name": "verlet-ui",
-      "version": "0.1.0-alpha.2",
-      "description": "RXUI plots, histories and replay views shared by Verlet's desktop and browser clients",
-      "url": "https://crates.io/crates/verlet-ui",
-      "created_at": "2026-12-24T12:53:28.446178Z"
+      "name": "afterpose-baozi",
+      "version": "0.3.0",
+      "description": "Thin baozi-to-afterpose bridge for conditioning and converting baozi::Scene rigs and VRM 0.x/1.0 avatars into afterpose skeletons, humanoids, spring bones, node constraints, and look-at configs.",
+      "url": "https://crates.io/crates/afterpose-baozi",
+      "created_at": "2026-12-25T12:43:28.781308Z"
     },
     {
-      "name": "tmado",
+      "name": "prepose-baozi",
+      "version": "0.3.0",
+      "description": "Thin baozi-to-prepose-cook bridge for conditioning and converting baozi::Scene rigs and animations into RawSkeleton and RawClip.",
+      "url": "https://crates.io/crates/prepose-baozi",
+      "created_at": "2026-12-25T12:43:05.364788Z"
+    },
+    {
+      "name": "correlateops-laravel-rust",
       "version": "0.1.0",
-      "description": "Terminal file manager for local, SSH, OneDrive, and rclone storage",
-      "url": "https://crates.io/crates/tmado",
-      "created_at": "2026-12-24T12:52:16.916217Z"
+      "description": "Self-hosted monitoring and incident management for Laravel Rust",
+      "url": "https://crates.io/crates/correlateops-laravel-rust",
+      "created_at": "2026-12-25T12:42:24.24721Z"
     },
     {
-      "name": "bypixel-kvstore",
+      "name": "hexcomb-code",
+      "version": "0.4.0",
+      "description": "Outlines, definitions, usages and syntax errors for Hexcomb",
+      "url": "https://crates.io/crates/hexcomb-code",
+      "created_at": "2026-12-25T12:41:15.526754Z"
+    },
+    {
+      "name": "ontologicant-kinds",
+      "version": "0.1.1",
+      "description": "OntologicAnt kinds and relations: taxonomy closure, mereology with selectable axioms, declared relation properties and their closures",
+      "url": "https://crates.io/crates/ontologicant-kinds",
+      "created_at": "2026-12-25T12:37:50.011214Z"
+    },
+    {
+      "name": "reforge-dpkg-binnmu-versions",
       "version": "0.1.0",
-      "description": "Async gRPC client for ByPixel KVStore",
-      "url": "https://crates.io/crates/bypixel-kvstore",
-      "created_at": "2026-12-24T12:51:58.060341Z"
+      "description": "Preview dpkg-gencontrol version substvars and the Source field for Debian binary-only rebuilds and version overrides.",
+      "url": "https://crates.io/crates/reforge-dpkg-binnmu-versions",
+      "created_at": "2026-12-25T12:36:38.711499Z"
     },
     {
-      "name": "flight-host-mediacodec-codecs",
-      "version": "0.8.0-next.13701.d3f6ae6",
-      "description": "Opt-in H.264, H.265 and AAC decoders backed by Android's NDK MediaCodec, loaded at run time",
-      "url": "https://crates.io/crates/flight-host-mediacodec-codecs",
-      "created_at": "2026-12-24T12:51:53.668534Z"
+      "name": "chartmelogne-slint",
+      "version": "1.2.1",
+      "description": "Native desktop UI and standalone CLI for ChartMelogne built with Slint and wgpu",
+      "url": "https://crates.io/crates/chartmelogne-slint",
+      "created_at": "2026-12-25T12:30:38.133577Z"
     },
     {
-      "name": "flight-host-media-foundation-codecs",
-      "version": "0.8.0-next.13701.d3f6ae6",
-      "description": "Opt-in H.264, H.265 and AAC decoders backed by Windows Media Foundation, loaded at run time",
-      "url": "https://crates.io/crates/flight-host-media-foundation-codecs",
-      "created_at": "2026-12-24T12:51:49.43578Z"
+      "name": "chartmelogne-render",
+      "version": "1.2.1",
+      "description": "GPU-accelerated wgpu/WGSL renderer for ChartMelogne candlestick, line, volume, indicator, and marker charts",
+      "url": "https://crates.io/crates/chartmelogne-render",
+      "created_at": "2026-12-25T12:30:34.619229Z"
     },
     {
-      "name": "fva",
-      "version": "0.1.0-alpha.1",
-      "description": "Formally Verify Anything (FVA): checks formal proofs about the software that you actually ship",
-      "url": "https://crates.io/crates/fva",
-      "created_at": "2026-12-24T12:51:47.880811Z"
+      "name": "chartmelogne-core",
+      "version": "1.2.1",
+      "description": "Core data structures, viewport, axes, and layout engine for the ChartMelogne financial charting library",
+      "url": "https://crates.io/crates/chartmelogne-core",
+      "created_at": "2026-12-25T12:30:31.308509Z"
     },
     {
-      "name": "flight-host-audiotoolbox-codecs",
-      "version": "0.8.0-next.13701.d3f6ae6",
-      "description": "Opt-in AAC audio decoding backed by Apple's AudioToolbox, loaded at run time",
-      "url": "https://crates.io/crates/flight-host-audiotoolbox-codecs",
-      "created_at": "2026-12-24T12:51:44.95171Z"
+      "name": "ontologicant-alignment",
+      "version": "0.1.1",
+      "description": "OntologicAnt alignment: correspondences (equivalent, narrower, broader, disjoint) between entities in two named graphs, proposed by name or stated by a person, accepted as a logged, undoable overlay that never changes either graph",
+      "url": "https://crates.io/crates/ontologicant-alignment",
+      "created_at": "2026-12-25T12:30:07.702754Z"
     },
     {
-      "name": "aawake",
+      "name": "ontologicant-identity",
+      "version": "0.1.1",
+      "description": "OntologicAnt identity: aliases, canonical ids, equivalence classes with merge, split and undo over an append-only operation log, and pluggable matchers",
+      "url": "https://crates.io/crates/ontologicant-identity",
+      "created_at": "2026-12-25T12:30:06.571215Z"
+    },
+    {
+      "name": "ontologicant-graph",
+      "version": "0.1.1",
+      "description": "OntologicAnt relation graph: a labelled directed multigraph with stable ids and a documented text serialisation",
+      "url": "https://crates.io/crates/ontologicant-graph",
+      "created_at": "2026-12-25T12:30:05.919408Z"
+    },
+    {
+      "name": "ontologicant-core",
+      "version": "0.1.1",
+      "description": "OntologicAnt core: stable identifiers, relation types and provenance shared by the ontology tool crates",
+      "url": "https://crates.io/crates/ontologicant-core",
+      "created_at": "2026-12-25T12:30:04.717167Z"
+    },
+    {
+      "name": "ant-trace",
+      "version": "0.1.1",
+      "description": "Shared substrate of the Ant field projects: the reason trace (Reason, Verdict and ByteRange)",
+      "url": "https://crates.io/crates/ant-trace",
+      "created_at": "2026-12-25T12:30:04.122539Z"
+    },
+    {
+      "name": "polypact",
       "version": "0.1.0",
-      "description": "Tray applet that keeps an Arch/KDE session awake, in the spirit of PowerToys Awake",
-      "url": "https://crates.io/crates/aawake",
-      "created_at": "2026-12-24T12:50:58.725575Z"
+      "description": "yacc-style parser generator: algebraic data types and typed actions -> parsers for Python, Go, Rust, C, C++, OCaml, TypeScript and Java",
+      "url": "https://crates.io/crates/polypact",
+      "created_at": "2026-12-25T12:29:40.108402Z"
     },
     {
-      "name": "egui-rflow",
+      "name": "events-io",
+      "version": "0.7.1",
+      "description": "Event and task pipeline engine: durable ledger, ordered and DAG pipelines, task monitor with heartbeats, checkpoints and worker replacement, sagas, exactly-once effects, single process or remote workers. No async runtime.",
+      "url": "https://crates.io/crates/events-io",
+      "created_at": "2026-12-25T12:26:36.831652Z"
+    },
+    {
+      "name": "reforge-dpkg-shlibdeps-roots",
       "version": "0.1.0",
-      "description": "A pan-and-zoom canvas for node graphs in egui, with gliding views and nodes",
-      "url": "https://crates.io/crates/egui-rflow",
-      "created_at": "2026-12-24T12:49:41.378553Z"
+      "description": "Trace Debian dpkg-shlibdeps staging root selection, RPATH origin expansion and host fallback across packages.",
+      "url": "https://crates.io/crates/reforge-dpkg-shlibdeps-roots",
+      "created_at": "2026-12-25T12:26:09.441966Z"
     },
     {
-      "name": "mxfloat",
+      "name": "fast-text-vcs",
+      "version": "0.9.7",
+      "description": "Version-control abstraction for Fast Text: Git and Jujutsu providers.",
+      "url": "https://crates.io/crates/fast-text-vcs",
+      "created_at": "2026-12-25T12:23:17.358865Z"
+    },
+    {
+      "name": "gitignore-cli",
       "version": "0.1.0",
-      "description": "Arbitrary-precision floating point library with OCP Microscaling (MX) support",
-      "url": "https://crates.io/crates/mxfloat",
-      "created_at": "2026-12-24T12:47:04.859296Z"
+      "description": "Build .gitignore files from github/gitignore templates",
+      "url": "https://crates.io/crates/gitignore-cli",
+      "created_at": "2026-12-25T12:23:13.282332Z"
     },
     {
-      "name": "moru-net",
+      "name": "wun",
+      "version": "0.0.1",
+      "description": "Placeholder for wun \u2014 a WebAssembly runtime and package manager",
+      "url": "https://crates.io/crates/wun",
+      "created_at": "2026-12-25T12:17:25.361576Z"
+    },
+    {
+      "name": "ortools",
       "version": "0.1.0",
-      "description": "Rust library for network clients and the daemons that run them: REST / WebSocket, TCP / UDP, protocol encodings, signing and process support.",
-      "url": "https://crates.io/crates/moru-net",
-      "created_at": "2026-12-24T12:46:20.651672Z"
+      "description": "Unofficial safe Rust API for the or-tools CP-SAT solver",
+      "url": "https://crates.io/crates/ortools",
+      "created_at": "2026-12-25T12:16:37.635123Z"
     },
     {
-      "name": "arpfloat-mx",
+      "name": "sussurrante-whisper-laravel-rust",
       "version": "0.1.0",
-      "description": "Arbitrary-precision floating point library with OCP Microscaling (MX) support",
-      "url": "https://crates.io/crates/arpfloat-mx",
-      "created_at": "2026-12-24T12:45:07.179107Z"
+      "description": "Local Whisper for laravel-rust's AI SDK: a per-call transcription helper over the Rust language package.",
+      "url": "https://crates.io/crates/sussurrante-whisper-laravel-rust",
+      "created_at": "2026-12-25T12:16:23.541797Z"
     },
     {
-      "name": "akio-socks",
-      "version": "1.0.0",
-      "description": "akio: SOCKS5/4/4a and HTTP CONNECT proxies",
-      "url": "https://crates.io/crates/akio-socks",
-      "created_at": "2026-12-24T12:44:16.517916Z"
-    },
-    {
-      "name": "jsonata2rust",
+      "name": "ortools-cpsat-sys",
       "version": "0.1.0",
-      "description": "JSONata compiled to native Rust closures: fast repeated evaluation, full official test-suite conformance",
-      "url": "https://crates.io/crates/jsonata2rust",
-      "created_at": "2026-12-24T12:44:12.990685Z"
+      "description": "Unofficial low-level bindings to the or-tools CP-SAT solver",
+      "url": "https://crates.io/crates/ortools-cpsat-sys",
+      "created_at": "2026-12-25T12:16:09.832551Z"
     },
     {
-      "name": "verlet-wire",
-      "version": "0.1.0-alpha.2",
-      "description": "Protobuf messages of Verlet recordings and sessions, with their conversions",
-      "url": "https://crates.io/crates/verlet-wire",
-      "created_at": "2026-12-24T12:43:34.161623Z"
-    },
-    {
-      "name": "nornir-mimir-bincheck",
+      "name": "reforge-dpkg-sign-preview",
       "version": "0.1.0",
-      "description": "The binary check's sweep (step 3, part 1): decodes every code byte of a program's ELF once, function by function, and writes plain rows (the Check tables of mimir-gar) into a side set beside the program's set. It decides nothing. Check-only: shares no code with the builder; linked as a library only by cargo-heimdall's filter command.",
-      "url": "https://crates.io/crates/nornir-mimir-bincheck",
-      "created_at": "2026-12-24T12:43:31.248485Z"
+      "description": "Explain dpkg-buildpackage signing targets and UNRELEASED warnings in Debian build logs without accessing keys.",
+      "url": "https://crates.io/crates/reforge-dpkg-sign-preview",
+      "created_at": "2026-12-25T12:15:39.666775Z"
     },
     {
-      "name": "rustlearning",
-      "version": "0.0.2",
-      "description": "learning rust!",
-      "url": "https://crates.io/crates/rustlearning",
-      "created_at": "2026-12-24T12:39:43.473029Z"
+      "name": "filesystem-config",
+      "version": "0.0.3",
+      "description": "Go-compatible TOML configuration loader for VirtualFileSystem",
+      "url": "https://crates.io/crates/filesystem-config",
+      "created_at": "2026-12-25T12:14:02.509359Z"
     },
     {
-      "name": "verlet-trace",
-      "version": "0.1.0-alpha.2",
-      "description": "Execution events for embedded task profiling and timeline analysis",
-      "url": "https://crates.io/crates/verlet-trace",
-      "created_at": "2026-12-24T12:38:59.486488Z"
+      "name": "filesystem-sftp",
+      "version": "0.0.3",
+      "description": "SFTP backend abstraction for filesystem-core",
+      "url": "https://crates.io/crates/filesystem-sftp",
+      "created_at": "2026-12-25T12:13:44.760516Z"
     },
     {
-      "name": "verlet-firmware-macros",
-      "version": "0.1.0-alpha.2",
-      "description": "Derive enum signal labels for verlet-firmware",
-      "url": "https://crates.io/crates/verlet-firmware-macros",
-      "created_at": "2026-12-24T12:38:58.705587Z"
-    },
-    {
-      "name": "verlet-embassy-macros",
-      "version": "0.1.0-alpha.2",
-      "description": "The task attribute of verlet-embassy. Use it through that crate",
-      "url": "https://crates.io/crates/verlet-embassy-macros",
-      "created_at": "2026-12-24T12:38:57.837858Z"
-    },
-    {
-      "name": "verlet-chip",
-      "version": "0.1.0-alpha.2",
-      "description": "Offline chip descriptions for Verlet: peripherals, pin routes and register layouts",
-      "url": "https://crates.io/crates/verlet-chip",
-      "created_at": "2026-12-24T12:38:56.496409Z"
-    },
-    {
-      "name": "verlet-can",
-      "version": "0.1.0-alpha.2",
-      "description": "CAN frames, a bounded capture ring, a virtual bus and frame decoding for Verlet",
-      "url": "https://crates.io/crates/verlet-can",
-      "created_at": "2026-12-24T12:38:54.891699Z"
-    },
-    {
-      "name": "moq-watch",
-      "version": "0.0.0",
-      "description": "Native synced playback of Media over QUIC broadcasts",
-      "url": "https://crates.io/crates/moq-watch",
-      "created_at": "2026-12-24T12:36:27.237433Z"
-    },
-    {
-      "name": "akio-h3",
-      "version": "1.0.0",
-      "description": "akio HTTP/3 (RFC 9114) with QPACK over akio-quic",
-      "url": "https://crates.io/crates/akio-h3",
-      "created_at": "2026-12-24T12:34:18.069408Z"
-    },
-    {
-      "name": "smudge-ads",
-      "version": "0.0.0",
-      "description": "Ads from AdMob for Android apps built with the Smudge GUI library",
-      "url": "https://crates.io/crates/smudge-ads",
-      "created_at": "2026-12-24T12:31:37.657777Z"
-    },
-    {
-      "name": "eolas-workflow-sdk",
-      "version": "1.0.0",
-      "description": "Run Eolas workflows from Rust: streamed text, human input, voice messages, live voice calls, access for visitors and webhooks.",
-      "url": "https://crates.io/crates/eolas-workflow-sdk",
-      "created_at": "2026-12-24T12:31:36.402214Z"
-    },
-    {
-      "name": "gemmstone",
+      "name": "mulciber-post",
       "version": "0.1.0",
-      "description": "Dense, sparse and matrix-free linear algebra",
-      "url": "https://crates.io/crates/gemmstone",
-      "created_at": "2026-12-24T12:28:29.628981Z"
+      "description": "Ready-made bloom, ambient occlusion and tone mapping for Mulciber games: compiled shaders for the engine's HDR postprocess, with defaults to change",
+      "url": "https://crates.io/crates/mulciber-post",
+      "created_at": "2026-12-25T12:13:16.555245Z"
     },
     {
-      "name": "nutrition-safety",
+      "name": "tpt-axiom",
       "version": "0.1.0",
-      "description": "Nutrition safety rules in pure Rust: malnutrition criteria, screening scores, weight change, diet orders, intake, feeding tube checks; holds the GLIM criteria, which no clinician has reviewed here. Not for clinical use",
-      "url": "https://crates.io/crates/nutrition-safety",
-      "created_at": "2026-12-24T12:25:37.305963Z"
+      "description": "Probabilistic logic and native zero-knowledge state for Rust",
+      "url": "https://crates.io/crates/tpt-axiom",
+      "created_at": "2026-12-25T12:11:51.836508Z"
     },
     {
-      "name": "vaccination-safety",
+      "name": "blue-crab",
       "version": "0.1.0",
-      "description": "Vaccination safety rules in pure Rust: the next dose, questions before a dose, whether a vial may be used, tracing a batch; holds a UK childhood schedule that no clinician has reviewed. Not for clinical use",
-      "url": "https://crates.io/crates/vaccination-safety",
-      "created_at": "2026-12-24T12:25:32.980083Z"
+      "description": "Bluetooth Low Energy diagnostics CLI: scan, enumerate GATT, read, write, and watch characteristics",
+      "url": "https://crates.io/crates/blue-crab",
+      "created_at": "2026-12-25T12:09:45.196632Z"
     },
     {
-      "name": "akio-grpc",
-      "version": "1.0.0",
-      "description": "akio gRPC: unary and streaming calls over the HTTP/2 of akio-http",
-      "url": "https://crates.io/crates/akio-grpc",
-      "created_at": "2026-12-24T12:24:14.956451Z"
+      "name": "itch-cli",
+      "version": "0.2.0",
+      "description": "All-in-one CLI and live ratatui TUI for NASDAQ TotalView-ITCH 5.0 captures and streams",
+      "url": "https://crates.io/crates/itch-cli",
+      "created_at": "2026-12-25T12:08:47.449774Z"
     }
   ]
 }
