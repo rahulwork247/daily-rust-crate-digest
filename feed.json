@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-25T12:44:46.171094+00:00",
+  "updated": "2026-12-26T12:00:23.445010+00:00",
   "items": [
     {
-      "name": "afterpose-baozi",
-      "version": "0.3.0",
-      "description": "Thin baozi-to-afterpose bridge for conditioning and converting baozi::Scene rigs and VRM 0.x/1.0 avatars into afterpose skeletons, humanoids, spring bones, node constraints, and look-at configs.",
-      "url": "https://crates.io/crates/afterpose-baozi",
-      "created_at": "2026-12-25T12:43:28.781308Z"
+      "name": "rsconnect_vizia",
+      "version": "0.5.0",
+      "description": "Vizia bindings for rsconnect signals-based state",
+      "url": "https://crates.io/crates/rsconnect_vizia",
+      "created_at": "2026-12-26T11:52:58.692447Z"
     },
     {
-      "name": "prepose-baozi",
-      "version": "0.3.0",
-      "description": "Thin baozi-to-prepose-cook bridge for conditioning and converting baozi::Scene rigs and animations into RawSkeleton and RawClip.",
-      "url": "https://crates.io/crates/prepose-baozi",
-      "created_at": "2026-12-25T12:43:05.364788Z"
-    },
-    {
-      "name": "correlateops-laravel-rust",
+      "name": "frigate-client",
       "version": "0.1.0",
-      "description": "Self-hosted monitoring and incident management for Laravel Rust",
-      "url": "https://crates.io/crates/correlateops-laravel-rust",
-      "created_at": "2026-12-25T12:42:24.24721Z"
+      "description": "Unofficial async Rust client for the Frigate NVR HTTP API: events, review items, recordings, snapshots, stats",
+      "url": "https://crates.io/crates/frigate-client",
+      "created_at": "2026-12-26T11:52:25.284585Z"
     },
     {
-      "name": "hexcomb-code",
+      "name": "amule-ec",
+      "version": "0.1.0",
+      "description": "Remote-control client for aMule / amuled over its External Connections (EC) protocol: downloads, search, pause and resume, folders.",
+      "url": "https://crates.io/crates/amule-ec",
+      "created_at": "2026-12-26T11:50:09.861331Z"
+    },
+    {
+      "name": "flakemint",
+      "version": "0.1.0",
+      "description": "FlakeMint \u2014 High-performance, lock-free distributed ID generation for Rust.",
+      "url": "https://crates.io/crates/flakemint",
+      "created_at": "2026-12-26T11:49:06.796352Z"
+    },
+    {
+      "name": "pywui-pyo3-utils",
+      "version": "0.10.0",
+      "description": "Utilities for PyO3",
+      "url": "https://crates.io/crates/pywui-pyo3-utils",
+      "created_at": "2026-12-26T11:48:39.012318Z"
+    },
+    {
+      "name": "chronotriage",
+      "version": "0.3.0",
+      "description": "Offline normalization and reporting of authorized incident timeline exports",
+      "url": "https://crates.io/crates/chronotriage",
+      "created_at": "2026-12-26T11:47:45.510795Z"
+    },
+    {
+      "name": "rustchem-ocsr",
       "version": "0.4.0",
-      "description": "Outlines, definitions, usages and syntax errors for Hexcomb",
-      "url": "https://crates.io/crates/hexcomb-code",
-      "created_at": "2026-12-25T12:41:15.526754Z"
+      "description": "Structures read from pictures (optical chemical structure recognition) for clean computer-drawn structures",
+      "url": "https://crates.io/crates/rustchem-ocsr",
+      "created_at": "2026-12-26T11:47:17.356889Z"
     },
     {
-      "name": "ontologicant-kinds",
-      "version": "0.1.1",
-      "description": "OntologicAnt kinds and relations: taxonomy closure, mereology with selectable axioms, declared relation properties and their closures",
-      "url": "https://crates.io/crates/ontologicant-kinds",
-      "created_at": "2026-12-25T12:37:50.011214Z"
+      "name": "rustchem-nmr",
+      "version": "0.4.0",
+      "description": "NMR chemical shift prediction from structure: HOSE codes and shift tables learnt from assigned spectra",
+      "url": "https://crates.io/crates/rustchem-nmr",
+      "created_at": "2026-12-26T11:46:09.35268Z"
     },
     {
-      "name": "reforge-dpkg-binnmu-versions",
+      "name": "reforge-adduser-conflicts",
       "version": "0.1.0",
-      "description": "Preview dpkg-gencontrol version substvars and the Source field for Debian binary-only rebuilds and version overrides.",
-      "url": "https://crates.io/crates/reforge-dpkg-binnmu-versions",
-      "created_at": "2026-12-25T12:36:38.711499Z"
+      "description": "Replay Debian adduser user and group conflict checks from offline lookup results to explain failure codes.",
+      "url": "https://crates.io/crates/reforge-adduser-conflicts",
+      "created_at": "2026-12-26T11:44:56.980606Z"
     },
     {
-      "name": "chartmelogne-slint",
-      "version": "1.2.1",
-      "description": "Native desktop UI and standalone CLI for ChartMelogne built with Slint and wgpu",
-      "url": "https://crates.io/crates/chartmelogne-slint",
-      "created_at": "2026-12-25T12:30:38.133577Z"
-    },
-    {
-      "name": "chartmelogne-render",
-      "version": "1.2.1",
-      "description": "GPU-accelerated wgpu/WGSL renderer for ChartMelogne candlestick, line, volume, indicator, and marker charts",
-      "url": "https://crates.io/crates/chartmelogne-render",
-      "created_at": "2026-12-25T12:30:34.619229Z"
-    },
-    {
-      "name": "chartmelogne-core",
-      "version": "1.2.1",
-      "description": "Core data structures, viewport, axes, and layout engine for the ChartMelogne financial charting library",
-      "url": "https://crates.io/crates/chartmelogne-core",
-      "created_at": "2026-12-25T12:30:31.308509Z"
-    },
-    {
-      "name": "ontologicant-alignment",
-      "version": "0.1.1",
-      "description": "OntologicAnt alignment: correspondences (equivalent, narrower, broader, disjoint) between entities in two named graphs, proposed by name or stated by a person, accepted as a logged, undoable overlay that never changes either graph",
-      "url": "https://crates.io/crates/ontologicant-alignment",
-      "created_at": "2026-12-25T12:30:07.702754Z"
-    },
-    {
-      "name": "ontologicant-identity",
-      "version": "0.1.1",
-      "description": "OntologicAnt identity: aliases, canonical ids, equivalence classes with merge, split and undo over an append-only operation log, and pluggable matchers",
-      "url": "https://crates.io/crates/ontologicant-identity",
-      "created_at": "2026-12-25T12:30:06.571215Z"
-    },
-    {
-      "name": "ontologicant-graph",
-      "version": "0.1.1",
-      "description": "OntologicAnt relation graph: a labelled directed multigraph with stable ids and a documented text serialisation",
-      "url": "https://crates.io/crates/ontologicant-graph",
-      "created_at": "2026-12-25T12:30:05.919408Z"
-    },
-    {
-      "name": "ontologicant-core",
-      "version": "0.1.1",
-      "description": "OntologicAnt core: stable identifiers, relation types and provenance shared by the ontology tool crates",
-      "url": "https://crates.io/crates/ontologicant-core",
-      "created_at": "2026-12-25T12:30:04.717167Z"
-    },
-    {
-      "name": "ant-trace",
-      "version": "0.1.1",
-      "description": "Shared substrate of the Ant field projects: the reason trace (Reason, Verdict and ByteRange)",
-      "url": "https://crates.io/crates/ant-trace",
-      "created_at": "2026-12-25T12:30:04.122539Z"
-    },
-    {
-      "name": "polypact",
+      "name": "jstrid",
       "version": "0.1.0",
-      "description": "yacc-style parser generator: algebraic data types and typed actions -> parsers for Python, Go, Rust, C, C++, OCaml, TypeScript and Java",
-      "url": "https://crates.io/crates/polypact",
-      "created_at": "2026-12-25T12:29:40.108402Z"
+      "description": "just a simple epub reader",
+      "url": "https://crates.io/crates/jstrid",
+      "created_at": "2026-12-26T11:44:05.098396Z"
     },
     {
-      "name": "events-io",
-      "version": "0.7.1",
-      "description": "Event and task pipeline engine: durable ledger, ordered and DAG pipelines, task monitor with heartbeats, checkpoints and worker replacement, sagas, exactly-once effects, single process or remote workers. No async runtime.",
-      "url": "https://crates.io/crates/events-io",
-      "created_at": "2026-12-25T12:26:36.831652Z"
-    },
-    {
-      "name": "reforge-dpkg-shlibdeps-roots",
+      "name": "trengy",
       "version": "0.1.0",
-      "description": "Trace Debian dpkg-shlibdeps staging root selection, RPATH origin expansion and host fallback across packages.",
-      "url": "https://crates.io/crates/reforge-dpkg-shlibdeps-roots",
-      "created_at": "2026-12-25T12:26:09.441966Z"
+      "description": "Official client for the Trengy API: TRON Energy for USDT transfers.",
+      "url": "https://crates.io/crates/trengy",
+      "created_at": "2026-12-26T11:43:01.779016Z"
     },
     {
-      "name": "fast-text-vcs",
-      "version": "0.9.7",
-      "description": "Version-control abstraction for Fast Text: Git and Jujutsu providers.",
-      "url": "https://crates.io/crates/fast-text-vcs",
-      "created_at": "2026-12-25T12:23:17.358865Z"
-    },
-    {
-      "name": "gitignore-cli",
-      "version": "0.1.0",
-      "description": "Build .gitignore files from github/gitignore templates",
-      "url": "https://crates.io/crates/gitignore-cli",
-      "created_at": "2026-12-25T12:23:13.282332Z"
-    },
-    {
-      "name": "wun",
+      "name": "netzy",
       "version": "0.0.1",
-      "description": "Placeholder for wun \u2014 a WebAssembly runtime and package manager",
-      "url": "https://crates.io/crates/wun",
-      "created_at": "2026-12-25T12:17:25.361576Z"
+      "description": "A network engine: build a topology, type real device commands, and follow every packet. Library, command line and JSON interface",
+      "url": "https://crates.io/crates/netzy",
+      "created_at": "2026-12-26T11:42:15.178421Z"
     },
     {
-      "name": "ortools",
+      "name": "talechime-text",
       "version": "0.1.0",
-      "description": "Unofficial safe Rust API for the or-tools CP-SAT solver",
-      "url": "https://crates.io/crates/ortools",
-      "created_at": "2026-12-25T12:16:37.635123Z"
+      "description": "Native byte FST execution and fixed WeText token serialization",
+      "url": "https://crates.io/crates/talechime-text",
+      "created_at": "2026-12-26T11:39:53.535107Z"
     },
     {
-      "name": "sussurrante-whisper-laravel-rust",
+      "name": "talechime-hf-hub",
+      "version": "1.0.1",
+      "description": "TaleChime fork of hf-hub with resumable HTTP and Xet downloads",
+      "url": "https://crates.io/crates/talechime-hf-hub",
+      "created_at": "2026-12-26T11:39:42.761196Z"
+    },
+    {
+      "name": "kaycue",
       "version": "0.1.0",
-      "description": "Local Whisper for laravel-rust's AI SDK: a per-call transcription helper over the Rust language package.",
-      "url": "https://crates.io/crates/sussurrante-whisper-laravel-rust",
-      "created_at": "2026-12-25T12:16:23.541797Z"
+      "description": "Translates Kusto Query Language (KQL) into parameterized SQL, with row filters that users cannot remove",
+      "url": "https://crates.io/crates/kaycue",
+      "created_at": "2026-12-26T11:39:40.484471Z"
     },
     {
-      "name": "ortools-cpsat-sys",
+      "name": "topolayout",
       "version": "0.1.0",
-      "description": "Unofficial low-level bindings to the or-tools CP-SAT solver",
-      "url": "https://crates.io/crates/ortools-cpsat-sys",
-      "created_at": "2026-12-25T12:16:09.832551Z"
+      "description": "Dependency-free layered layout and orthogonal routing for directed multigraphs",
+      "url": "https://crates.io/crates/topolayout",
+      "created_at": "2026-12-26T11:38:56.653325Z"
     },
     {
-      "name": "reforge-dpkg-sign-preview",
+      "name": "hyperlane-plugin-shadow",
+      "version": "24.15.0",
+      "description": "Zero-allocation hot-path traffic shadowing and dark-launch mirroring middleware for Hyperlane with deterministic XxHash3_64 and per-thread xoroshiro128++ basis-point sampling, lock-free bounded non-blocking dispatch queue with drop-on-full backpressure, SIMD header validation, sensitive-header stripping, zero-future synchronous fast path, and 32-stripe atomic telemetry.",
+      "url": "https://crates.io/crates/hyperlane-plugin-shadow",
+      "created_at": "2026-12-26T11:33:16.821474Z"
+    },
+    {
+      "name": "oxide-native",
+      "version": "0.1.1",
+      "description": "Describe native Android views in Rust and update them through React Native Fabric",
+      "url": "https://crates.io/crates/oxide-native",
+      "created_at": "2026-12-26T11:32:53.046501Z"
+    },
+    {
+      "name": "dashing-salesman",
+      "version": "1.0.0",
+      "description": "A fast traveling salesman solver",
+      "url": "https://crates.io/crates/dashing-salesman",
+      "created_at": "2026-12-26T11:29:07.70192Z"
+    },
+    {
+      "name": "rustchem-ms",
+      "version": "0.4.0",
+      "description": "Mass spectrometry from structure: monoisotopic mass, adduct m/z, isotope patterns, MS/MS fragments",
+      "url": "https://crates.io/crates/rustchem-ms",
+      "created_at": "2026-12-26T11:27:55.475624Z"
+    },
+    {
+      "name": "siopechat-daemon",
+      "version": "2.0.0",
+      "description": "Single-instance local background service for SiopeChat Backend v2",
+      "url": "https://crates.io/crates/siopechat-daemon",
+      "created_at": "2026-12-26T11:26:25.214267Z"
+    },
+    {
+      "name": "siopechat-backend",
+      "version": "2.0.0",
+      "description": "Pure Rust core engine for SiopeChat (SQLite actor, WebAI providers, streaming, scheduler)",
+      "url": "https://crates.io/crates/siopechat-backend",
+      "created_at": "2026-12-26T11:26:03.76728Z"
+    },
+    {
+      "name": "siopechat-client",
+      "version": "2.0.0",
+      "description": "Lightweight async Rust client SDK for siopechat-daemon (zero DB or provider dependencies)",
+      "url": "https://crates.io/crates/siopechat-client",
+      "created_at": "2026-12-26T11:24:59.133755Z"
+    },
+    {
+      "name": "rustchem-mcs",
+      "version": "0.4.0",
+      "description": "The maximum common substructure of two or more molecules",
+      "url": "https://crates.io/crates/rustchem-mcs",
+      "created_at": "2026-12-26T11:24:45.394302Z"
+    },
+    {
+      "name": "siopechat-protocol",
+      "version": "2.0.0",
+      "description": "Shared wire protocol, framing, handshake, error codes, and domain types for SiopeChat Backend v2",
+      "url": "https://crates.io/crates/siopechat-protocol",
+      "created_at": "2026-12-26T11:24:45.023863Z"
+    },
+    {
+      "name": "cpclib-chunks",
+      "version": "0.12.0",
+      "description": "cpclib libraries related to the debug information emulators read: breakpoints (REMU, ACE, WinAPE) and symbols, in a snapshot, a cartridge or a file",
+      "url": "https://crates.io/crates/cpclib-chunks",
+      "created_at": "2026-12-26T11:19:24.103312Z"
+    },
+    {
+      "name": "cpclib-ocr",
+      "version": "0.12.0",
+      "description": "A naive OCR for Amstrad CPC screens: reads the text the firmware (or any program using its font) printed in a picture of the screen",
+      "url": "https://crates.io/crates/cpclib-ocr",
+      "created_at": "2026-12-26T11:19:21.687786Z"
+    },
+    {
+      "name": "cpclib-build-argv-derive",
+      "version": "0.12.0",
+      "description": "Derive macro that turns command line arguments back into the arguments' list",
+      "url": "https://crates.io/crates/cpclib-build-argv-derive",
+      "created_at": "2026-12-26T11:19:19.506786Z"
+    },
+    {
+      "name": "cpclib-bemu-api",
+      "version": "0.12.0",
+      "description": "The types of the bemu emulator's debug API: what its requests take and its replies give, with their JSON schemas. Shared by bemu (the server) and cpclib-dap (a client)",
+      "url": "https://crates.io/crates/cpclib-bemu-api",
+      "created_at": "2026-12-26T11:19:17.69459Z"
+    },
+    {
+      "name": "nui-neon",
       "version": "0.1.0",
-      "description": "Explain dpkg-buildpackage signing targets and UNRELEASED warnings in Debian build logs without accessing keys.",
-      "url": "https://crates.io/crates/reforge-dpkg-sign-preview",
-      "created_at": "2026-12-25T12:15:39.666775Z"
-    },
-    {
-      "name": "filesystem-config",
-      "version": "0.0.3",
-      "description": "Go-compatible TOML configuration loader for VirtualFileSystem",
-      "url": "https://crates.io/crates/filesystem-config",
-      "created_at": "2026-12-25T12:14:02.509359Z"
-    },
-    {
-      "name": "filesystem-sftp",
-      "version": "0.0.3",
-      "description": "SFTP backend abstraction for filesystem-core",
-      "url": "https://crates.io/crates/filesystem-sftp",
-      "created_at": "2026-12-25T12:13:44.760516Z"
-    },
-    {
-      "name": "mulciber-post",
-      "version": "0.1.0",
-      "description": "Ready-made bloom, ambient occlusion and tone mapping for Mulciber games: compiled shaders for the engine's HDR postprocess, with defaults to change",
-      "url": "https://crates.io/crates/mulciber-post",
-      "created_at": "2026-12-25T12:13:16.555245Z"
-    },
-    {
-      "name": "tpt-axiom",
-      "version": "0.1.0",
-      "description": "Probabilistic logic and native zero-knowledge state for Rust",
-      "url": "https://crates.io/crates/tpt-axiom",
-      "created_at": "2026-12-25T12:11:51.836508Z"
-    },
-    {
-      "name": "blue-crab",
-      "version": "0.1.0",
-      "description": "Bluetooth Low Energy diagnostics CLI: scan, enumerate GATT, read, write, and watch characteristics",
-      "url": "https://crates.io/crates/blue-crab",
-      "created_at": "2026-12-25T12:09:45.196632Z"
-    },
-    {
-      "name": "itch-cli",
-      "version": "0.2.0",
-      "description": "All-in-one CLI and live ratatui TUI for NASDAQ TotalView-ITCH 5.0 captures and streams",
-      "url": "https://crates.io/crates/itch-cli",
-      "created_at": "2026-12-25T12:08:47.449774Z"
+      "description": "A Unix terminal multiplexer derived from authoritative KDL state and flexible navigation layouts",
+      "url": "https://crates.io/crates/nui-neon",
+      "created_at": "2026-12-26T11:19:16.536902Z"
     }
   ]
 }
