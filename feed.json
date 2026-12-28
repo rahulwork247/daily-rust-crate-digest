@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-27T12:15:12.466603+00:00",
+  "updated": "2026-12-28T14:57:27.465787+00:00",
   "items": [
     {
-      "name": "reforge-adduser-local-identity",
-      "version": "0.1.0",
-      "description": "Audit service user, group and home resolution in the Debian adduser.local example hook using recorded account lookup results.",
-      "url": "https://crates.io/crates/reforge-adduser-local-identity",
-      "created_at": "2026-12-27T12:14:22.780367Z"
+      "name": "symbiome",
+      "version": "0.1.0-alpha.1",
+      "description": "Write Symbiome plugins in Rust.",
+      "url": "https://crates.io/crates/symbiome",
+      "created_at": "2026-12-28T14:55:44.106551Z"
     },
     {
-      "name": "unprotected-std",
-      "version": "0.0.0",
-      "description": "Placeholder for an upcoming standard library for sBPF assembly",
-      "url": "https://crates.io/crates/unprotected-std",
-      "created_at": "2026-12-27T12:14:05.379311Z"
-    },
-    {
-      "name": "hyperlane-plugin-open-redirect-guard",
-      "version": "24.77.0",
-      "description": "Zero-allocation hot-path enterprise OWASP Open Redirect Prevention middleware for Hyperlane validating request redirect query parameters, optional headers, and 3xx Location response headers with 16-byte NEON/SSE2 percent-decoding and CTL/CRLF/backslash/userinfo smuggling detection, exact and wildcard host allowlists, same-origin Host checks, segment-bounded path rules, Block/SanitizeFallback/MonitorOnly enforcement modes, frozen HTTP/1.1 400/403 wire frames with H2/H3 fallback, keep-alive Context slot reuse, optional stack MaybeUninit X-Open-Redirect-Guard diagnostic headers, zero-future sync hooks, and 32-stripe cache-line-aligned atomic telemetry.",
-      "url": "https://crates.io/crates/hyperlane-plugin-open-redirect-guard",
-      "created_at": "2026-12-27T12:12:16.141327Z"
-    },
-    {
-      "name": "seqe-guard",
-      "version": "0.1.0",
-      "description": "SeqE-Guard: online closed testing with sequential e-values \u2014 simultaneous true-discovery lower bounds for arbitrary queried subsets (Fischer & Ramdas, arXiv:2407.15733)",
-      "url": "https://crates.io/crates/seqe-guard",
-      "created_at": "2026-12-27T12:11:14.66273Z"
-    },
-    {
-      "name": "hoxorion-sdk",
-      "version": "0.1.0",
-      "description": "Write plugins for the Hoxorion server in Rust: the plugin ABI, safe wrappers and the export macros.",
-      "url": "https://crates.io/crates/hoxorion-sdk",
-      "created_at": "2026-12-27T12:11:03.476855Z"
-    },
-    {
-      "name": "hoxorion-macros",
-      "version": "0.1.0",
-      "description": "The export macros of hoxorion-sdk. Depend on hoxorion-sdk, not on this crate.",
-      "url": "https://crates.io/crates/hoxorion-macros",
-      "created_at": "2026-12-27T12:11:00.505364Z"
-    },
-    {
-      "name": "monotelemetry-clickhouse",
+      "name": "servo-agent-plugin-goals",
       "version": "0.0.1",
-      "description": "Write MonoTelemetry events to ClickHouse.",
-      "url": "https://crates.io/crates/monotelemetry-clickhouse",
-      "created_at": "2026-12-27T12:08:39.403175Z"
+      "description": "Servo agent harness goals built-in plugin",
+      "url": "https://crates.io/crates/servo-agent-plugin-goals",
+      "created_at": "2026-12-28T14:55:34.715983Z"
     },
     {
-      "name": "gaussian-eisenstein",
-      "version": "0.1.1",
-      "description": "Exact Gaussian and Eisenstein integer arithmetic with UFD prime factorization and norm certificates",
-      "url": "https://crates.io/crates/gaussian-eisenstein",
-      "created_at": "2026-12-27T12:07:46.119055Z"
+      "name": "memgate",
+      "version": "0.3.0",
+      "description": "Run builds and other heavy commands without exhausting memory: a daemonless, machine-wide gate for many terminals or agents at once",
+      "url": "https://crates.io/crates/memgate",
+      "created_at": "2026-12-28T14:55:13.510551Z"
     },
     {
-      "name": "reforge-adduser-local-directory",
+      "name": "clampd-proxy",
+      "version": "0.3.7",
+      "description": "Clampd network proxy: decides each connection an agent's processes open with the same engine as the hook (design doc 16)",
+      "url": "https://crates.io/crates/clampd-proxy",
+      "created_at": "2026-12-28T14:53:50.642088Z"
+    },
+    {
+      "name": "espeak-ng-oxide-data-dict-tk",
+      "version": "0.3.0",
+      "description": "eSpeak NG dictionary data for tk_dict",
+      "url": "https://crates.io/crates/espeak-ng-oxide-data-dict-tk",
+      "created_at": "2026-12-28T14:52:25.624963Z"
+    },
+    {
+      "name": "topology-bench",
       "version": "0.1.0",
-      "description": "Preview Debian adduser.local example hook service directories, path conflicts and group selection from a saved filesystem snapshot.",
-      "url": "https://crates.io/crates/reforge-adduser-local-directory",
-      "created_at": "2026-12-27T12:03:54.487881Z"
+      "description": "CLI/library for benchmarking graph topologies in the Grand Pattern ecosystem",
+      "url": "https://crates.io/crates/topology-bench",
+      "created_at": "2026-12-28T14:50:51.851205Z"
     },
     {
-      "name": "instbench",
+      "name": "catbox-rs",
+      "version": "0.9.3",
+      "description": "Implementation of Catbox.moe's API",
+      "url": "https://crates.io/crates/catbox-rs",
+      "created_at": "2026-12-28T14:50:26.029245Z"
+    },
+    {
+      "name": "rustcv-simulation",
+      "version": "0.5.0",
+      "description": "Synthetic camera frame generator for hardware-free RustCV testing and CI",
+      "url": "https://crates.io/crates/rustcv-simulation",
+      "created_at": "2026-12-28T14:47:47.103387Z"
+    },
+    {
+      "name": "espeak-ng-oxide-data-dict-ti",
+      "version": "0.3.0",
+      "description": "eSpeak NG dictionary data for ti_dict",
+      "url": "https://crates.io/crates/espeak-ng-oxide-data-dict-ti",
+      "created_at": "2026-12-28T14:42:26.181618Z"
+    },
+    {
+      "name": "jobsched",
       "version": "0.1.0",
-      "description": "Count the instructions and cycles a benchmark spends, and gate changes on them",
-      "url": "https://crates.io/crates/instbench",
-      "created_at": "2026-12-27T12:00:47.754595Z"
+      "description": "Simple scheduler to run functions hourly/daily/monthly, with DST support",
+      "url": "https://crates.io/crates/jobsched",
+      "created_at": "2026-12-28T14:41:11.621578Z"
     },
     {
-      "name": "maxyui",
+      "name": "touchpad-gesture-macros-daemon",
+      "version": "1.0.0",
+      "description": "Linux evdev/uinput Session D-Bus daemon for the Touchpad Gesture Macros GNOME Shell extension",
+      "url": "https://crates.io/crates/touchpad-gesture-macros-daemon",
+      "created_at": "2026-12-28T14:41:07.290605Z"
+    },
+    {
+      "name": "tropical-graph",
       "version": "0.1.0",
-      "description": "Immediate-mode Rust UI engine with analytical spring animations, toggleable Liquid Glass, SVG/PNG/Video media atlas, and C-ABI DLL support powered by siftx12 (DX12) and siftvulkan (Vulkan).",
-      "url": "https://crates.io/crates/maxyui",
-      "created_at": "2026-12-27T12:00:02.84872Z"
+      "description": "Tropical semiring (max-plus) algebra on graph operations: shortest paths, eigenvalues, and tropical polyhedra",
+      "url": "https://crates.io/crates/tropical-graph",
+      "created_at": "2026-12-28T14:39:47.457988Z"
     },
     {
-      "name": "monotelemetry-postgres",
-      "version": "0.0.1",
-      "description": "Write MonoTelemetry events to PostgreSQL.",
-      "url": "https://crates.io/crates/monotelemetry-postgres",
-      "created_at": "2026-12-27T11:58:38.356727Z"
-    },
-    {
-      "name": "ciro",
+      "name": "roj",
       "version": "0.1.0",
-      "description": "Ask one question with optional context from files and stdin.",
-      "url": "https://crates.io/crates/ciro",
-      "created_at": "2026-12-27T11:57:00.748082Z"
+      "description": "Roj: find, load and keep track of the skills AI coding agents use",
+      "url": "https://crates.io/crates/roj",
+      "created_at": "2026-12-28T14:37:14.10487Z"
     },
     {
-      "name": "multivalued-logic",
-      "version": "0.1.1",
-      "description": "Kleene, Lukasiewicz, Bochvar and Belnap four-valued logic behind one trait, with exhaustive table verification and SQL-NULL interop",
-      "url": "https://crates.io/crates/multivalued-logic",
-      "created_at": "2026-12-27T11:56:41.154224Z"
+      "name": "roj-core",
+      "version": "0.1.0",
+      "description": "Roj engine: every rule, one typed result per command",
+      "url": "https://crates.io/crates/roj-core",
+      "created_at": "2026-12-28T14:37:10.936437Z"
     },
     {
-      "name": "rustcv-doctor",
+      "name": "roj-wiki",
+      "version": "0.1.0",
+      "description": "Offline search over folders of Markdown files, by section, for AI agents that pay for every token",
+      "url": "https://crates.io/crates/roj-wiki",
+      "created_at": "2026-12-28T14:37:07.941011Z"
+    },
+    {
+      "name": "plybyte",
+      "version": "0.3.0",
+      "description": "Native transactional chess database engine for Rust with typed queries and opening exploration",
+      "url": "https://crates.io/crates/plybyte",
+      "created_at": "2026-12-28T14:36:48.879912Z"
+    },
+    {
+      "name": "euv-binding",
+      "version": "0.78.0",
+      "description": "Strict one-directional reactive binding bridge connecting euv-reactive and pure imperative euv-core.",
+      "url": "https://crates.io/crates/euv-binding",
+      "created_at": "2026-12-28T14:33:22.140565Z"
+    },
+    {
+      "name": "euv-reactive",
+      "version": "0.78.0",
+      "description": "Standalone arena-based fine-grained reactive runtime for euv featuring SBO signals, lazy push-pull memos, topological effects, ownership scopes, selectors, async resources, and typed event bus.",
+      "url": "https://crates.io/crates/euv-reactive",
+      "created_at": "2026-12-28T14:33:19.855983Z"
+    },
+    {
+      "name": "espeak-ng-oxide-data-dict-th",
+      "version": "0.3.0",
+      "description": "eSpeak NG dictionary data for th_dict",
+      "url": "https://crates.io/crates/espeak-ng-oxide-data-dict-th",
+      "created_at": "2026-12-28T14:32:25.700146Z"
+    },
+    {
+      "name": "plybyte-native",
+      "version": "0.3.0",
+      "description": "Transactional native storage and search implementation for PlyByte",
+      "url": "https://crates.io/crates/plybyte-native",
+      "created_at": "2026-12-28T14:29:05.523408Z"
+    },
+    {
+      "name": "plybyte-index",
+      "version": "0.3.0",
+      "description": "Native chess position indexing and matching primitives for PlyByte",
+      "url": "https://crates.io/crates/plybyte-index",
+      "created_at": "2026-12-28T14:29:02.839279Z"
+    },
+    {
+      "name": "plybyte-heed3",
+      "version": "0.3.0",
+      "description": "Heed3 typed wrapper for PlyByte\u2019s official LMDB 1.0.3 integration",
+      "url": "https://crates.io/crates/plybyte-heed3",
+      "created_at": "2026-12-28T14:29:00.205257Z"
+    },
+    {
+      "name": "plybyte-lmdb-sys",
+      "version": "0.3.0",
+      "description": "Official LMDB 1.0.3 native bindings for PlyByte",
+      "url": "https://crates.io/crates/plybyte-lmdb-sys",
+      "created_at": "2026-12-28T14:28:57.379698Z"
+    },
+    {
+      "name": "plybyte-core",
+      "version": "0.3.0",
+      "description": "Storage-independent chess database contracts",
+      "url": "https://crates.io/crates/plybyte-core",
+      "created_at": "2026-12-28T14:28:54.898963Z"
+    },
+    {
+      "name": "lau-convex-optimization",
+      "version": "0.1.0",
+      "description": "Convex optimization: gradient descent, Newton's method, interior point, LP, QP, duality, proximal operators, and resource allocation",
+      "url": "https://crates.io/crates/lau-convex-optimization",
+      "created_at": "2026-12-28T14:28:44.675013Z"
+    },
+    {
+      "name": "storefront-rs",
+      "version": "1.0.0",
+      "description": "Polyglot storage abstraction for Azure Blob, GCS, S3-compatible backends, and local storage with unified path logic",
+      "url": "https://crates.io/crates/storefront-rs",
+      "created_at": "2026-12-28T14:27:55.627177Z"
+    },
+    {
+      "name": "segal-cpui-macros",
       "version": "0.4.0",
-      "description": "One-command hardware diagnostic and capture jitter/drop profiler for RustCV.",
-      "url": "https://crates.io/crates/rustcv-doctor",
-      "created_at": "2026-12-27T11:55:10.514984Z"
+      "description": "Compile-time declarative view and utility macros for segal-cpui",
+      "url": "https://crates.io/crates/segal-cpui-macros",
+      "created_at": "2026-12-28T14:25:01.304687Z"
     },
     {
-      "name": "brinery",
-      "version": "0.0.0",
-      "description": "Infrastructure in Pkl: typed provider packages, rendered as Terraform JSON for Pulumi to deploy",
-      "url": "https://crates.io/crates/brinery",
-      "created_at": "2026-12-27T11:54:35.083897Z"
+      "name": "graphfu-engine",
+      "version": "0.3.0",
+      "description": "Pure-Rust multi-strategy orthogonal and compound graph layout engine",
+      "url": "https://crates.io/crates/graphfu-engine",
+      "created_at": "2026-12-28T14:24:35.22421Z"
     },
     {
-      "name": "jarred",
-      "version": "0.0.0",
-      "description": "Kubernetes charts as Pkl packages, for Brinery",
-      "url": "https://crates.io/crates/jarred",
-      "created_at": "2026-12-27T11:54:35.082744Z"
-    },
-    {
-      "name": "halfsour",
-      "version": "0.0.0",
-      "description": "Pkl as a Pulumi language: the language host behind `runtime: pkl`",
-      "url": "https://crates.io/crates/halfsour",
-      "created_at": "2026-12-27T11:54:35.079234Z"
-    },
-    {
-      "name": "piccalilli",
-      "version": "0.0.0",
-      "description": "An infrastructure engine in Rust: plans and applies Pkl programs with Terraform providers",
-      "url": "https://crates.io/crates/piccalilli",
-      "created_at": "2026-12-27T11:54:34.823265Z"
-    },
-    {
-      "name": "reforge-adduser-local-config",
+      "name": "storefront-core",
       "version": "0.1.0",
-      "description": "Audit saved Debian adduser.local.conf service settings, ignored assignments and boolean fallbacks without running the example hook.",
-      "url": "https://crates.io/crates/reforge-adduser-local-config",
-      "created_at": "2026-12-27T11:53:31.79577Z"
+      "description": "Core path and schema primitives for Storefront",
+      "url": "https://crates.io/crates/storefront-core",
+      "created_at": "2026-12-28T14:22:36.212542Z"
     },
     {
-      "name": "amba-office-tauri",
-      "version": "0.1.0",
-      "description": "Opens, edits and saves spreadsheets, Word documents and slide decks in a Tauri app: the Rust side of the amba-office editors, with undo copies and a watch for changes of other programs.",
-      "url": "https://crates.io/crates/amba-office-tauri",
-      "created_at": "2026-12-27T11:51:00.510901Z"
-    },
-    {
-      "name": "monotelemetry-poem",
-      "version": "0.0.1",
-      "description": "W3C Baggage and Trace Context propagation for Poem endpoints.",
-      "url": "https://crates.io/crates/monotelemetry-poem",
-      "created_at": "2026-12-27T11:48:40.036776Z"
-    },
-    {
-      "name": "corelayout",
-      "version": "0.0.0",
-      "description": "Reserved for corelayout, a safe Rust library for querying Windows CPU topology and selecting CPU sets.",
-      "url": "https://crates.io/crates/corelayout",
-      "created_at": "2026-12-27T11:45:55.635674Z"
-    },
-    {
-      "name": "e-process",
-      "version": "0.1.0",
-      "description": "Anytime-valid inference: e-values, betting e-processes, and confidence sequences for bounded means that stay valid under continuous peeking and optional stopping.",
-      "url": "https://crates.io/crates/e-process",
-      "created_at": "2026-12-27T11:45:36.940719Z"
-    },
-    {
-      "name": "reforge-adduser-local-mount",
-      "version": "0.1.0",
-      "description": "Replay the Debian adduser.local example hook mount check offline with saved service paths and a proc mounts snapshot.",
-      "url": "https://crates.io/crates/reforge-adduser-local-mount",
-      "created_at": "2026-12-27T11:43:05.061944Z"
-    },
-    {
-      "name": "docx4-shaping",
-      "version": "0.9.0",
-      "description": "Pure-Rust spec-compliant Unicode UAX #9 BiDi, Arabic cursive joining, ECMA-376 script/slot itemizer, ECMA-376 METRIC_TWINS/Aptos/Symbol/Wingdings font resolver, and OpenType GSUB/GPOS text shaper",
-      "url": "https://crates.io/crates/docx4-shaping",
-      "created_at": "2026-12-27T11:42:53.324611Z"
-    },
-    {
-      "name": "docx4-ttf",
-      "version": "0.9.0",
-      "description": "Pure-Rust spec-compliant TrueType/TTC binary table parser (head, hhea, OS/2, maxp, cmap fmt 4/12, hmtx, loca, glyf simple & composite contours)",
-      "url": "https://crates.io/crates/docx4-ttf",
-      "created_at": "2026-12-27T11:42:48.1848Z"
-    },
-    {
-      "name": "docx4-units",
-      "version": "0.9.0",
-      "description": "Fixed-point OOXML coordinate units (Twip, EMU, HalfPt, EighthPt, Line240, DocGrid) for docx4",
-      "url": "https://crates.io/crates/docx4-units",
-      "created_at": "2026-12-27T11:42:43.008564Z"
-    },
-    {
-      "name": "docx4-proof",
-      "version": "0.9.0",
-      "description": "Pure-Rust spec-compliant Hunspell spellcheck, hyphenation, and grammar proofing engine",
-      "url": "https://crates.io/crates/docx4-proof",
-      "created_at": "2026-12-27T11:42:38.652957Z"
-    },
-    {
-      "name": "greenroom",
-      "version": "0.0.0",
-      "description": "Reserved for greenroom, a safe Rust library for running and capturing Windows applications on private desktops.",
-      "url": "https://crates.io/crates/greenroom",
-      "created_at": "2026-12-27T11:40:49.790878Z"
+      "name": "espeak-ng-oxide-data-dict-te",
+      "version": "0.3.0",
+      "description": "eSpeak NG dictionary data for te_dict",
+      "url": "https://crates.io/crates/espeak-ng-oxide-data-dict-te",
+      "created_at": "2026-12-28T14:22:25.432586Z"
     }
   ]
 }
