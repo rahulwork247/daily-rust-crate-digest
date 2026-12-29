@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-28T14:57:27.465787+00:00",
+  "updated": "2026-12-29T14:06:02.499106+00:00",
   "items": [
     {
-      "name": "symbiome",
-      "version": "0.1.0-alpha.1",
-      "description": "Write Symbiome plugins in Rust.",
-      "url": "https://crates.io/crates/symbiome",
-      "created_at": "2026-12-28T14:55:44.106551Z"
+      "name": "oxify-connect-graphql",
+      "version": "0.2.0",
+      "description": "GraphQL client connector for OxiFY - queries, mutations, custom auth, introspection",
+      "url": "https://crates.io/crates/oxify-connect-graphql",
+      "created_at": "2026-12-29T14:04:52.952259Z"
     },
     {
-      "name": "servo-agent-plugin-goals",
+      "name": "crawlora-tcdb",
+      "version": "0.1.0",
+      "description": "Async Rust client for Crawlora's hosted TCDB API. Access trading card search, sets and checklists, card prices, players, teams, and card shows. Requires a Crawlora API key.",
+      "url": "https://crates.io/crates/crawlora-tcdb",
+      "created_at": "2026-12-29T14:04:44.076816Z"
+    },
+    {
+      "name": "crawlora-arenaclub",
+      "version": "0.1.0",
+      "description": "Async Rust client for Crawlora's hosted Arena Club API. Access marketplace listings and filters, auctions, graded item lookup, comparable sales, and population reports. Requires a Crawlora API key.",
+      "url": "https://crates.io/crates/crawlora-arenaclub",
+      "created_at": "2026-12-29T14:04:32.988125Z"
+    },
+    {
+      "name": "oxify-connect-data",
+      "version": "0.2.0",
+      "description": "SaaS data connectors for OxiFY - Google Sheets, Airtable, Notion",
+      "url": "https://crates.io/crates/oxify-connect-data",
+      "created_at": "2026-12-29T14:04:11.590994Z"
+    },
+    {
+      "name": "mcutt-embedded",
+      "version": "0.3.0",
+      "description": "Async MQTT client of the mcutt library for embedded systems, without allocating",
+      "url": "https://crates.io/crates/mcutt-embedded",
+      "created_at": "2026-12-29T14:03:56.704604Z"
+    },
+    {
+      "name": "crawlora-kream",
+      "version": "0.1.0",
+      "description": "Async Rust client for Crawlora's hosted KREAM API. Access product search, brands and categories, product options, market snapshots, and price charts. Requires a Crawlora API key.",
+      "url": "https://crates.io/crates/crawlora-kream",
+      "created_at": "2026-12-29T14:03:45.260855Z"
+    },
+    {
+      "name": "crawlora-collectr",
+      "version": "0.1.0",
+      "description": "Async Rust client for Crawlora's hosted Collectr API. Access trading card and sealed product discovery, set analytics, trending items, and public showcases. Requires a Crawlora API key.",
+      "url": "https://crates.io/crates/crawlora-collectr",
+      "created_at": "2026-12-29T14:03:40.317922Z"
+    },
+    {
+      "name": "entropy-gpu",
+      "version": "0.1.0",
+      "description": "GPU-ready batch entropy computation (pure Rust data structures + operations)",
+      "url": "https://crates.io/crates/entropy-gpu",
+      "created_at": "2026-12-29T14:03:37.921046Z"
+    },
+    {
+      "name": "crawlora-fanaticslive",
+      "version": "0.1.0",
+      "description": "Async Rust client for Crawlora's hosted Fanatics Live API. Access league and shop discovery, live and replay shows, card breaks, and spot search. Requires a Crawlora API key.",
+      "url": "https://crates.io/crates/crawlora-fanaticslive",
+      "created_at": "2026-12-29T14:03:34.89504Z"
+    },
+    {
+      "name": "ariadne-pnr",
+      "version": "0.1.0",
+      "description": "Clean-room MIT Rust place-and-route engine, under development: currently reads and writes a LEF 5.8 subset (units, sites, layers, vias, generated via rules, and macro abstracts) and a DEF 5.8 subset (header statements, die area, rows, tracks, component placements, pins, via definitions, connectivity, and routed wiring) using exact database-unit geometry, cross-checks a DEF design against its LEF library, and reports source-spanned diagnostics.",
+      "url": "https://crates.io/crates/ariadne-pnr",
+      "created_at": "2026-12-29T14:02:03.359604Z"
+    },
+    {
+      "name": "scx-deform",
+      "version": "0.1.0",
+      "description": "Deformations of bodies by closed-form maps: bend, twist and unbend",
+      "url": "https://crates.io/crates/scx-deform",
+      "created_at": "2026-12-29T14:00:01.966172Z"
+    },
+    {
+      "name": "cakwe-core",
+      "version": "0.2.0",
+      "description": "Turns OCI images into booted libkrun VMs and manages jobs, images, base-disk caches, volumes, directory snapshots, VM sessions, admission, and monitoring",
+      "url": "https://crates.io/crates/cakwe-core",
+      "created_at": "2026-12-29T13:58:31.509118Z"
+    },
+    {
+      "name": "zeste-mail",
       "version": "0.0.1",
-      "description": "Servo agent harness goals built-in plugin",
-      "url": "https://crates.io/crates/servo-agent-plugin-goals",
-      "created_at": "2026-12-28T14:55:34.715983Z"
+      "description": "zeste's mail: SMTP, Mailgun, console or file, templates, delivery events, a log",
+      "url": "https://crates.io/crates/zeste-mail",
+      "created_at": "2026-12-29T13:57:50.575669Z"
     },
     {
-      "name": "memgate",
-      "version": "0.3.0",
-      "description": "Run builds and other heavy commands without exhausting memory: a daemonless, machine-wide gate for many terminals or agents at once",
-      "url": "https://crates.io/crates/memgate",
-      "created_at": "2026-12-28T14:55:13.510551Z"
-    },
-    {
-      "name": "clampd-proxy",
-      "version": "0.3.7",
-      "description": "Clampd network proxy: decides each connection an agent's processes open with the same engine as the hook (design doc 16)",
-      "url": "https://crates.io/crates/clampd-proxy",
-      "created_at": "2026-12-28T14:53:50.642088Z"
-    },
-    {
-      "name": "espeak-ng-oxide-data-dict-tk",
-      "version": "0.3.0",
-      "description": "eSpeak NG dictionary data for tk_dict",
-      "url": "https://crates.io/crates/espeak-ng-oxide-data-dict-tk",
-      "created_at": "2026-12-28T14:52:25.624963Z"
-    },
-    {
-      "name": "topology-bench",
+      "name": "relega-flow",
       "version": "0.1.0",
-      "description": "CLI/library for benchmarking graph topologies in the Grand Pattern ecosystem",
-      "url": "https://crates.io/crates/topology-bench",
-      "created_at": "2026-12-28T14:50:51.851205Z"
+      "description": "Persistent multi-step flows, live-message dialogs, dual deadlines, and durable workflow drivers",
+      "url": "https://crates.io/crates/relega-flow",
+      "created_at": "2026-12-29T13:57:38.321406Z"
     },
     {
-      "name": "catbox-rs",
-      "version": "0.9.3",
-      "description": "Implementation of Catbox.moe's API",
-      "url": "https://crates.io/crates/catbox-rs",
-      "created_at": "2026-12-28T14:50:26.029245Z"
+      "name": "printhor-labs-stm32mp13-fsbl",
+      "version": "0.0.1",
+      "description": "First stage boot loader of the bare-metal STM32MP13 firmwares: supplies, clocks, DDR, and loads the application",
+      "url": "https://crates.io/crates/printhor-labs-stm32mp13-fsbl",
+      "created_at": "2026-12-29T13:54:21.00621Z"
     },
     {
-      "name": "rustcv-simulation",
-      "version": "0.5.0",
-      "description": "Synthetic camera frame generator for hardware-free RustCV testing and CI",
-      "url": "https://crates.io/crates/rustcv-simulation",
-      "created_at": "2026-12-28T14:47:47.103387Z"
+      "name": "kaks",
+      "version": "0.1.1",
+      "description": "Pure-Rust port of KaKs_Calculator: calculate Ka, Ks and Ka/Ks from aligned coding sequences",
+      "url": "https://crates.io/crates/kaks",
+      "created_at": "2026-12-29T13:52:53.328573Z"
     },
     {
-      "name": "espeak-ng-oxide-data-dict-ti",
-      "version": "0.3.0",
-      "description": "eSpeak NG dictionary data for ti_dict",
-      "url": "https://crates.io/crates/espeak-ng-oxide-data-dict-ti",
-      "created_at": "2026-12-28T14:42:26.181618Z"
-    },
-    {
-      "name": "jobsched",
+      "name": "entropy-flow-rs",
       "version": "0.1.0",
-      "description": "Simple scheduler to run functions hourly/daily/monthly, with DST support",
-      "url": "https://crates.io/crates/jobsched",
-      "created_at": "2026-12-28T14:41:11.621578Z"
+      "description": "Entropy Flow Rs \u2014 Rust implementation with the SuperInstance polyformalism canary wired in.",
+      "url": "https://crates.io/crates/entropy-flow-rs",
+      "created_at": "2026-12-29T13:52:34.448063Z"
     },
     {
-      "name": "touchpad-gesture-macros-daemon",
-      "version": "1.0.0",
-      "description": "Linux evdev/uinput Session D-Bus daemon for the Touchpad Gesture Macros GNOME Shell extension",
-      "url": "https://crates.io/crates/touchpad-gesture-macros-daemon",
-      "created_at": "2026-12-28T14:41:07.290605Z"
-    },
-    {
-      "name": "tropical-graph",
+      "name": "sc-voxl",
       "version": "0.1.0",
-      "description": "Tropical semiring (max-plus) algebra on graph operations: shortest paths, eigenvalues, and tropical polyhedra",
-      "url": "https://crates.io/crates/tropical-graph",
-      "created_at": "2026-12-28T14:39:47.457988Z"
+      "description": "VOXL vocabulary crate: the scene container of the DragonFruit slicer.",
+      "url": "https://crates.io/crates/sc-voxl",
+      "created_at": "2026-12-29T13:51:39.942568Z"
     },
     {
-      "name": "roj",
+      "name": "schemaguard-linter",
       "version": "0.1.0",
-      "description": "Roj: find, load and keep track of the skills AI coding agents use",
-      "url": "https://crates.io/crates/roj",
-      "created_at": "2026-12-28T14:37:14.10487Z"
+      "description": "Zero-downtime PostgreSQL migration linter and environment schema drift detector",
+      "url": "https://crates.io/crates/schemaguard-linter",
+      "created_at": "2026-12-29T13:51:06.066059Z"
     },
     {
-      "name": "roj-core",
+      "name": "schemaguard-cloud",
       "version": "0.1.0",
-      "description": "Roj engine: every rule, one typed result per command",
-      "url": "https://crates.io/crates/roj-core",
-      "created_at": "2026-12-28T14:37:10.936437Z"
+      "description": "Zero-downtime PostgreSQL migration linter and environment schema drift detector",
+      "url": "https://crates.io/crates/schemaguard-cloud",
+      "created_at": "2026-12-29T13:51:04.8378Z"
     },
     {
-      "name": "roj-wiki",
+      "name": "schemaguard-parser",
       "version": "0.1.0",
-      "description": "Offline search over folders of Markdown files, by section, for AI agents that pay for every token",
-      "url": "https://crates.io/crates/roj-wiki",
-      "created_at": "2026-12-28T14:37:07.941011Z"
+      "description": "Zero-downtime PostgreSQL migration linter and environment schema drift detector",
+      "url": "https://crates.io/crates/schemaguard-parser",
+      "created_at": "2026-12-29T13:51:02.030645Z"
     },
     {
-      "name": "plybyte",
-      "version": "0.3.0",
-      "description": "Native transactional chess database engine for Rust with typed queries and opening exploration",
-      "url": "https://crates.io/crates/plybyte",
-      "created_at": "2026-12-28T14:36:48.879912Z"
-    },
-    {
-      "name": "euv-binding",
-      "version": "0.78.0",
-      "description": "Strict one-directional reactive binding bridge connecting euv-reactive and pure imperative euv-core.",
-      "url": "https://crates.io/crates/euv-binding",
-      "created_at": "2026-12-28T14:33:22.140565Z"
-    },
-    {
-      "name": "euv-reactive",
-      "version": "0.78.0",
-      "description": "Standalone arena-based fine-grained reactive runtime for euv featuring SBO signals, lazy push-pull memos, topological effects, ownership scopes, selectors, async resources, and typed event bus.",
-      "url": "https://crates.io/crates/euv-reactive",
-      "created_at": "2026-12-28T14:33:19.855983Z"
-    },
-    {
-      "name": "espeak-ng-oxide-data-dict-th",
-      "version": "0.3.0",
-      "description": "eSpeak NG dictionary data for th_dict",
-      "url": "https://crates.io/crates/espeak-ng-oxide-data-dict-th",
-      "created_at": "2026-12-28T14:32:25.700146Z"
-    },
-    {
-      "name": "plybyte-native",
-      "version": "0.3.0",
-      "description": "Transactional native storage and search implementation for PlyByte",
-      "url": "https://crates.io/crates/plybyte-native",
-      "created_at": "2026-12-28T14:29:05.523408Z"
-    },
-    {
-      "name": "plybyte-index",
-      "version": "0.3.0",
-      "description": "Native chess position indexing and matching primitives for PlyByte",
-      "url": "https://crates.io/crates/plybyte-index",
-      "created_at": "2026-12-28T14:29:02.839279Z"
-    },
-    {
-      "name": "plybyte-heed3",
-      "version": "0.3.0",
-      "description": "Heed3 typed wrapper for PlyByte\u2019s official LMDB 1.0.3 integration",
-      "url": "https://crates.io/crates/plybyte-heed3",
-      "created_at": "2026-12-28T14:29:00.205257Z"
-    },
-    {
-      "name": "plybyte-lmdb-sys",
-      "version": "0.3.0",
-      "description": "Official LMDB 1.0.3 native bindings for PlyByte",
-      "url": "https://crates.io/crates/plybyte-lmdb-sys",
-      "created_at": "2026-12-28T14:28:57.379698Z"
-    },
-    {
-      "name": "plybyte-core",
-      "version": "0.3.0",
-      "description": "Storage-independent chess database contracts",
-      "url": "https://crates.io/crates/plybyte-core",
-      "created_at": "2026-12-28T14:28:54.898963Z"
-    },
-    {
-      "name": "lau-convex-optimization",
+      "name": "schemaguard-drift",
       "version": "0.1.0",
-      "description": "Convex optimization: gradient descent, Newton's method, interior point, LP, QP, duality, proximal operators, and resource allocation",
-      "url": "https://crates.io/crates/lau-convex-optimization",
-      "created_at": "2026-12-28T14:28:44.675013Z"
+      "description": "Zero-downtime PostgreSQL migration linter and environment schema drift detector",
+      "url": "https://crates.io/crates/schemaguard-drift",
+      "created_at": "2026-12-29T13:51:00.847644Z"
     },
     {
-      "name": "storefront-rs",
-      "version": "1.0.0",
-      "description": "Polyglot storage abstraction for Azure Blob, GCS, S3-compatible backends, and local storage with unified path logic",
-      "url": "https://crates.io/crates/storefront-rs",
-      "created_at": "2026-12-28T14:27:55.627177Z"
-    },
-    {
-      "name": "segal-cpui-macros",
-      "version": "0.4.0",
-      "description": "Compile-time declarative view and utility macros for segal-cpui",
-      "url": "https://crates.io/crates/segal-cpui-macros",
-      "created_at": "2026-12-28T14:25:01.304687Z"
-    },
-    {
-      "name": "graphfu-engine",
-      "version": "0.3.0",
-      "description": "Pure-Rust multi-strategy orthogonal and compound graph layout engine",
-      "url": "https://crates.io/crates/graphfu-engine",
-      "created_at": "2026-12-28T14:24:35.22421Z"
-    },
-    {
-      "name": "storefront-core",
+      "name": "schemaguard-core",
       "version": "0.1.0",
-      "description": "Core path and schema primitives for Storefront",
-      "url": "https://crates.io/crates/storefront-core",
-      "created_at": "2026-12-28T14:22:36.212542Z"
+      "description": "Zero-downtime PostgreSQL migration linter and environment schema drift detector",
+      "url": "https://crates.io/crates/schemaguard-core",
+      "created_at": "2026-12-29T13:50:57.653987Z"
     },
     {
-      "name": "espeak-ng-oxide-data-dict-te",
-      "version": "0.3.0",
-      "description": "eSpeak NG dictionary data for te_dict",
-      "url": "https://crates.io/crates/espeak-ng-oxide-data-dict-te",
-      "created_at": "2026-12-28T14:22:25.432586Z"
+      "name": "printhor-labs-usb-msc",
+      "version": "0.0.1",
+      "description": "USB mass storage class for embassy-usb: the application as a removable disk, async and without allocator",
+      "url": "https://crates.io/crates/printhor-labs-usb-msc",
+      "created_at": "2026-12-29T13:50:49.609222Z"
+    },
+    {
+      "name": "printhor-labs-embassy-stm32mp13",
+      "version": "0.0.1",
+      "description": "Bare-metal Embassy HAL for the STM32MP13 (Cortex-A7): start-up, MMU, GIC, time driver and peripherals",
+      "url": "https://crates.io/crates/printhor-labs-embassy-stm32mp13",
+      "created_at": "2026-12-29T13:50:09.989922Z"
+    },
+    {
+      "name": "scx-cadir",
+      "version": "0.1.0",
+      "description": "Reads and writes scx's bodies as the neutral CAD model of scx-cadir-model",
+      "url": "https://crates.io/crates/scx-cadir",
+      "created_at": "2026-12-29T13:50:02.966124Z"
+    },
+    {
+      "name": "oxify-connect-storage",
+      "version": "0.2.0",
+      "description": "Object storage connectors for OxiFY - S3, MinIO, GCS, Azure Blob",
+      "url": "https://crates.io/crates/oxify-connect-storage",
+      "created_at": "2026-12-29T13:48:47.016472Z"
+    },
+    {
+      "name": "wardmem",
+      "version": "0.6.1",
+      "description": "Security-first, local-first shared memory for AI agents",
+      "url": "https://crates.io/crates/wardmem",
+      "created_at": "2026-12-29T13:48:43.065952Z"
+    },
+    {
+      "name": "wardgate",
+      "version": "0.6.1",
+      "description": "Single-binary MCP and AI agent security gateway",
+      "url": "https://crates.io/crates/wardgate",
+      "created_at": "2026-12-29T13:48:25.766332Z"
+    },
+    {
+      "name": "oxify-connect-db",
+      "version": "0.2.0",
+      "description": "Database connectors for OxiFY - PostgreSQL, MySQL, MongoDB",
+      "url": "https://crates.io/crates/oxify-connect-db",
+      "created_at": "2026-12-29T13:48:07.817566Z"
     }
   ]
 }
