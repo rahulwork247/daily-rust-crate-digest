@@ -1,215 +1,215 @@
 {
-  "updated": "2026-12-30T13:17:08.758359+00:00",
+  "updated": "2026-12-31T13:35:10.684863+00:00",
   "items": [
     {
-      "name": "intact-nds",
-      "version": "0.1.0",
-      "description": "A Nintendo DS emulator core",
-      "url": "https://crates.io/crates/intact-nds",
-      "created_at": "2026-12-30T13:16:24.788293Z"
-    },
-    {
-      "name": "hostmcp",
-      "version": "0.1.0",
-      "description": "Single-binary host MCP server and tunnel daemon with zero runtime dependencies.",
-      "url": "https://crates.io/crates/hostmcp",
-      "created_at": "2026-12-30T13:15:02.286916Z"
-    },
-    {
-      "name": "framebind-motion",
-      "version": "0.1.0-rc.1",
-      "description": "Motion helpers for Framebind: animated show and hide, cross-fade and animated size, built on the core's animation.",
-      "url": "https://crates.io/crates/framebind-motion",
-      "created_at": "2026-12-30T13:13:39.561647Z"
-    },
-    {
-      "name": "nsh-ssh",
-      "version": "0.1.0",
-      "description": "Pure-Rust SSHv2, SFTP, interactive PTY, and port-forwarding module for Native Shell (backed by libsshc)",
-      "url": "https://crates.io/crates/nsh-ssh",
-      "created_at": "2026-12-30T13:13:20.212762Z"
-    },
-    {
-      "name": "libsshc",
-      "version": "0.1.0",
-      "description": "Pure-Rust SSHv2 client, SFTP resumable transfers, PTY shell, known_hosts, ssh_config, ProxyJump, and port-forwarding engine",
-      "url": "https://crates.io/crates/libsshc",
-      "created_at": "2026-12-30T13:13:17.670273Z"
-    },
-    {
-      "name": "arcvanti-license-sdk",
-      "version": "0.1.0",
-      "description": "Arcvanti Devtools licensing SDK: Ed25519-signed license token verification, offline entitlement cache, and feature gating for commercial products.",
-      "url": "https://crates.io/crates/arcvanti-license-sdk",
-      "created_at": "2026-12-30T13:12:24.093616Z"
-    },
-    {
-      "name": "krell-wasm",
-      "version": "0.8.0",
-      "description": "Zero-dependency WebAssembly diagnostics wrapper for Krell (lexer, parser, type checker).",
-      "url": "https://crates.io/crates/krell-wasm",
-      "created_at": "2026-12-30T13:09:55.663664Z"
-    },
-    {
-      "name": "draki-plugin-opener",
-      "version": "0.1.0",
-      "description": "System URL and file opener plugin for Draki desktop and web applications",
-      "url": "https://crates.io/crates/draki-plugin-opener",
-      "created_at": "2026-12-30T13:09:18.741181Z"
-    },
-    {
-      "name": "koris",
-      "version": "0.1.0",
-      "description": "Koris: msgtrans frontend, OpenRaft and MVCC storage.",
-      "url": "https://crates.io/crates/koris",
-      "created_at": "2026-12-30T13:07:23.189663Z"
-    },
-    {
-      "name": "nsh-icons-semantic",
-      "version": "0.1.0",
-      "description": "Zero-asset semantic icon intersection across 22 curated full-coverage NSH icon sets, enabling drop-in icon set switching without changing call sites",
-      "url": "https://crates.io/crates/nsh-icons-semantic",
-      "created_at": "2026-12-30T13:07:10.511075Z"
-    },
-    {
-      "name": "kelson",
-      "version": "0.1.0",
-      "description": "A Rust service kit: settings, logging and graceful shutdown, built from standalone crates.",
-      "url": "https://crates.io/crates/kelson",
-      "created_at": "2026-12-30T13:05:44.567562Z"
-    },
-    {
-      "name": "facet-generate-macros",
-      "version": "0.1.0",
-      "description": "The `code!` macro of facet_generate",
-      "url": "https://crates.io/crates/facet-generate-macros",
-      "created_at": "2026-12-30T13:05:36.835707Z"
-    },
-    {
-      "name": "radstudio-workspace",
-      "version": "0.1.0",
-      "description": "Workspace support for RAD Studio",
-      "url": "https://crates.io/crates/radstudio-workspace",
-      "created_at": "2026-12-30T13:05:29.364384Z"
-    },
-    {
-      "name": "lsondb",
-      "version": "0.1.0",
-      "description": "A JSON ledger database",
-      "url": "https://crates.io/crates/lsondb",
-      "created_at": "2026-12-30T13:05:01.835919Z"
-    },
-    {
-      "name": "framebind-linux",
-      "version": "0.1.0-rc.1",
-      "description": "The Linux host of Framebind: runs a Framebind app in a Wayland window.",
-      "url": "https://crates.io/crates/framebind-linux",
-      "created_at": "2026-12-30T13:03:37.95123Z"
-    },
-    {
-      "name": "dorimubot-tungstenite",
+      "name": "geozx",
       "version": "0.0.1",
-      "description": "dorimubot\u673a\u5668\u4eba\u5f00\u53d1\u6846\u67b6\u7684 WebSocket Tungstenite \u542f\u52a8\u5668",
-      "url": "https://crates.io/crates/dorimubot-tungstenite",
-      "created_at": "2026-12-30T13:02:56.887607Z"
+      "description": "Geometric and quantitative ZX-calculus with exact scalars: a library and a command-line tool.",
+      "url": "https://crates.io/crates/geozx",
+      "created_at": "2026-12-31T13:34:40.660331Z"
     },
     {
-      "name": "fairslot",
-      "version": "1.0.0",
-      "description": "A semaphore for async code that shares its slots fairly among tenants, by what each one is using",
-      "url": "https://crates.io/crates/fairslot",
-      "created_at": "2026-12-30T13:02:39.1035Z"
+      "name": "maomi-ui-designs",
+      "version": "0.1.0-preview.1",
+      "description": "Design collections, interactive components and transitions for Maomi UI and Native Shell (NSH)",
+      "url": "https://crates.io/crates/maomi-ui-designs",
+      "created_at": "2026-12-31T13:34:37.744472Z"
     },
     {
-      "name": "corscheck",
-      "version": "1.0.0",
-      "description": "Check in a test whether a browser would let a page from another origin use your HTTP service, and why not",
-      "url": "https://crates.io/crates/corscheck",
-      "created_at": "2026-12-30T13:02:34.296728Z"
+      "name": "agy-analytics",
+      "version": "0.2.4",
+      "description": "Heatmaps, KPIs, project/subagent rollups, TPS, tips, and quota forecasting for AGY Observer.",
+      "url": "https://crates.io/crates/agy-analytics",
+      "created_at": "2026-12-31T13:34:04.277248Z"
     },
     {
-      "name": "gk-ring-streams",
+      "name": "mimop-nucleo-f411re",
       "version": "0.1.0",
-      "description": "The sockets of the standard library on io_uring, and files and sockets as streams of chunks in BytesMut.",
-      "url": "https://crates.io/crates/gk-ring-streams",
-      "created_at": "2026-12-30T13:01:51.085138Z"
+      "description": "ST Nucleo-F411RE board profile for the mimop STM32F411 emulator",
+      "url": "https://crates.io/crates/mimop-nucleo-f411re",
+      "created_at": "2026-12-31T13:33:25.65029Z"
     },
     {
-      "name": "draki-plugin-dialog",
-      "version": "0.1.0",
-      "description": "Native file picker and message dialog plugin for Draki applications",
-      "url": "https://crates.io/crates/draki-plugin-dialog",
-      "created_at": "2026-12-30T12:59:18.372616Z"
+      "name": "pqty-set",
+      "version": "0.1.15",
+      "description": "Find the files of a pqty package set by their names",
+      "url": "https://crates.io/crates/pqty-set",
+      "created_at": "2026-12-31T13:33:05.86304Z"
     },
     {
-      "name": "koris-migrate",
-      "version": "0.1.0",
-      "description": "Import an etcd v3 BoltDB snapshot into Koris.",
-      "url": "https://crates.io/crates/koris-migrate",
-      "created_at": "2026-12-30T12:57:42.419553Z"
-    },
-    {
-      "name": "koris-raft",
-      "version": "0.1.0",
-      "description": "openraft integration for Koris: log storage, state-machine adapter, peer transport.",
-      "url": "https://crates.io/crates/koris-raft",
-      "created_at": "2026-12-30T12:56:20.802108Z"
-    },
-    {
-      "name": "mumble-ice",
-      "version": "0.1.0",
-      "description": "Async Rust client for the Mumble server's Ice admin API: speaks the Ice protocol itself, no ZeroC libraries or Slice compiler",
-      "url": "https://crates.io/crates/mumble-ice",
-      "created_at": "2026-12-30T12:55:46.523541Z"
-    },
-    {
-      "name": "ledwiz-tester",
-      "version": "0.1.0",
-      "description": "Tests the outputs of an LED-Wiz, in a window or on the command line",
-      "url": "https://crates.io/crates/ledwiz-tester",
-      "created_at": "2026-12-30T12:54:49.23013Z"
-    },
-    {
-      "name": "framebind-image-decoder",
-      "version": "0.1.0-rc.1",
-      "description": "The picture decoder of Framebind's Linux and Windows hosts, in Rust.",
-      "url": "https://crates.io/crates/framebind-image-decoder",
-      "created_at": "2026-12-30T12:53:33.57544Z"
-    },
-    {
-      "name": "koris-storage",
-      "version": "0.1.0",
-      "description": "Storage layer for Koris: KvStore trait + engines (redb + io_uring) + MVCC state machine.",
-      "url": "https://crates.io/crates/koris-storage",
-      "created_at": "2026-12-30T12:52:53.206662Z"
-    },
-    {
-      "name": "gk-ring-scheduler",
-      "version": "0.1.0",
-      "description": "Drives a ring of gk-ring-core: when to submit, how long to sleep, and the work of completions in order.",
-      "url": "https://crates.io/crates/gk-ring-scheduler",
-      "created_at": "2026-12-30T12:52:36.950627Z"
-    },
-    {
-      "name": "koris-client",
-      "version": "0.1.0",
-      "description": "Rust client for Koris key-value storage, configuration and service discovery.",
-      "url": "https://crates.io/crates/koris-client",
-      "created_at": "2026-12-30T12:51:31.543932Z"
-    },
-    {
-      "name": "ffzip-rs",
+      "name": "pravel-app",
       "version": "0.2.0",
-      "description": "Native Rust DEFLATE compression and parallel ZIP archives",
-      "url": "https://crates.io/crates/ffzip-rs",
-      "created_at": "2026-12-30T12:51:17.08654Z"
+      "description": "A pravel application in a desktop window: the page calls handlers with guards, pipes and filters",
+      "url": "https://crates.io/crates/pravel-app",
+      "created_at": "2026-12-31T13:32:58.622356Z"
     },
     {
-      "name": "x-tangent-lab-agent",
+      "name": "pravel-app-macros",
+      "version": "0.2.0",
+      "description": "The attributes of pravel-app: a syntax shell over its builders",
+      "url": "https://crates.io/crates/pravel-app-macros",
+      "created_at": "2026-12-31T13:32:23.097101Z"
+    },
+    {
+      "name": "bareapk-jit",
       "version": "0.1.0",
-      "description": "Speak to the CLI of a coding agent through one interface.",
-      "url": "https://crates.io/crates/x-tangent-lab-agent",
-      "created_at": "2026-12-30T12:49:38.785957Z"
+      "description": "Compiler from Android DEX bytecode to machine code, based on Cranelift.",
+      "url": "https://crates.io/crates/bareapk-jit",
+      "created_at": "2026-12-31T13:31:06.716773Z"
+    },
+    {
+      "name": "stylot-dom",
+      "version": "0.26.0",
+      "description": "DOM state types for the Stylot CSS engine",
+      "url": "https://crates.io/crates/stylot-dom",
+      "created_at": "2026-12-31T13:30:17.400585Z"
+    },
+    {
+      "name": "fraktor-remote",
+      "version": "0.4.0",
+      "description": "Remote transport bundle for fraktor-rs wiring std and Tokio adaptors into the remote kernel",
+      "url": "https://crates.io/crates/fraktor-remote",
+      "created_at": "2026-12-31T13:30:15.490232Z"
+    },
+    {
+      "name": "canto-events",
+      "version": "1.0.0-rc.3",
+      "description": "Window-event vocabulary and two-phase routing for retained Canto trees",
+      "url": "https://crates.io/crates/canto-events",
+      "created_at": "2026-12-31T13:28:55.80086Z"
+    },
+    {
+      "name": "pravel-orm-macros",
+      "version": "0.2.0",
+      "description": "The attributes `#[entity]` and `#[repository]` of pravel-orm: a syntax shell over SeaORM and its repositories",
+      "url": "https://crates.io/crates/pravel-orm-macros",
+      "created_at": "2026-12-31T13:28:54.93901Z"
+    },
+    {
+      "name": "kelson-client",
+      "version": "0.1.0",
+      "description": "Async Rust HTTP + SSE client SDK for Kelson versioned workspaces and on-demand compute",
+      "url": "https://crates.io/crates/kelson-client",
+      "created_at": "2026-12-31T13:28:35.681586Z"
+    },
+    {
+      "name": "reforge-filevercmp",
+      "version": "0.1.0",
+      "description": "Compare filenames as byte slices in GNU version order, preserving ties and handling non-UTF-8 names.",
+      "url": "https://crates.io/crates/reforge-filevercmp",
+      "created_at": "2026-12-31T13:28:06.084793Z"
+    },
+    {
+      "name": "kelson-api-types",
+      "version": "0.1.0",
+      "description": "Shared HTTP, OpenAPI, and SSE wire types for Kelson workspaces and compute",
+      "url": "https://crates.io/crates/kelson-api-types",
+      "created_at": "2026-12-31T13:28:03.880056Z"
+    },
+    {
+      "name": "agy-collect",
+      "version": "0.2.4",
+      "description": "Read-only Antigravity client discovery, SQLite reader, and transcript parser for AGY Observer.",
+      "url": "https://crates.io/crates/agy-collect",
+      "created_at": "2026-12-31T13:27:33.574809Z"
+    },
+    {
+      "name": "doublestd",
+      "version": "0.1.0",
+      "description": "The features you'd expect Rust's standard library to have, but it doesn't: IP address classification, .env files and JSONC.",
+      "url": "https://crates.io/crates/doublestd",
+      "created_at": "2026-12-31T13:27:30.168515Z"
+    },
+    {
+      "name": "agy-rpc",
+      "version": "0.2.4",
+      "description": "Loopback Language Server discovery and Connect-RPC client for AGY Observer.",
+      "url": "https://crates.io/crates/agy-rpc",
+      "created_at": "2026-12-31T13:27:14.094736Z"
+    },
+    {
+      "name": "agy-store",
+      "version": "0.2.4",
+      "description": "SQLite storage layer (WAL, rollups, FTS5) for AGY Observer.",
+      "url": "https://crates.io/crates/agy-store",
+      "created_at": "2026-12-31T13:26:45.271357Z"
+    },
+    {
+      "name": "agy-proto",
+      "version": "0.2.4",
+      "description": "Zero-alloc protobuf wire decoder and Connect frame codec for AGY Observer.",
+      "url": "https://crates.io/crates/agy-proto",
+      "created_at": "2026-12-31T13:26:08.559397Z"
+    },
+    {
+      "name": "agy-observer-core",
+      "version": "0.2.4",
+      "description": "Core domain types, model normalizer, pricing, redactor, and atomic I/O for AGY Observer.",
+      "url": "https://crates.io/crates/agy-observer-core",
+      "created_at": "2026-12-31T13:25:49.770969Z"
+    },
+    {
+      "name": "mimop-blue-pill",
+      "version": "0.1.0",
+      "description": "Blue Pill board profile for the mimop STM32F103 emulator",
+      "url": "https://crates.io/crates/mimop-blue-pill",
+      "created_at": "2026-12-31T13:22:58.612433Z"
+    },
+    {
+      "name": "console-colors",
+      "version": "0.0.0",
+      "description": "Universal terminal color detection for Rust.",
+      "url": "https://crates.io/crates/console-colors",
+      "created_at": "2026-12-31T13:22:23.815484Z"
+    },
+    {
+      "name": "bareapk-adb",
+      "version": "0.1.0",
+      "description": "The device side of the Android Debug Bridge: adb connect, shell, push, pull, forward and reverse for BareAPK sessions.",
+      "url": "https://crates.io/crates/bareapk-adb",
+      "created_at": "2026-12-31T13:21:00.218949Z"
+    },
+    {
+      "name": "viewr-ops",
+      "version": "0.1.0",
+      "description": "egui views for monitoring and investigation tools: timelines, metrics, live logs, process trees, hex, heat maps and graphs",
+      "url": "https://crates.io/crates/viewr-ops",
+      "created_at": "2026-12-31T13:20:48.689829Z"
+    },
+    {
+      "name": "fraktor-remote-kernel",
+      "version": "0.4.0",
+      "description": "Sans-IO Artery remoting kernel for fraktor-rs",
+      "url": "https://crates.io/crates/fraktor-remote-kernel",
+      "created_at": "2026-12-31T13:20:21.099146Z"
+    },
+    {
+      "name": "gatel-engine",
+      "version": "0.4.0",
+      "description": "Embeddable Gatel host, generation transactions and resource lifecycle",
+      "url": "https://crates.io/crates/gatel-engine",
+      "created_at": "2026-12-31T13:20:19.707911Z"
+    },
+    {
+      "name": "fogline-flows",
+      "version": "0.3.0",
+      "description": "Pull request briefings, merge gates and self-checks, shared by the fogline CLI and servers.",
+      "url": "https://crates.io/crates/fogline-flows",
+      "created_at": "2026-12-31T13:20:10.651816Z"
+    },
+    {
+      "name": "kira-enrichment",
+      "version": "0.2.0",
+      "description": "Offline functional enrichment for gene lists and complete ranked gene profiles",
+      "url": "https://crates.io/crates/kira-enrichment",
+      "created_at": "2026-12-31T13:19:32.02185Z"
+    },
+    {
+      "name": "canto-editor-view",
+      "version": "1.0.0-rc.3",
+      "description": "Window events and retained native rendering for Canto documents",
+      "url": "https://crates.io/crates/canto-editor-view",
+      "created_at": "2026-12-31T13:18:50.169814Z"
     }
   ]
 }
