@@ -1,215 +1,215 @@
 {
-  "updated": "2027-01-01T14:03:03.225162+00:00",
+  "updated": "2027-01-02T12:43:43.660524+00:00",
   "items": [
     {
-      "name": "nativane-canvas",
-      "version": "0.2.0",
-      "description": "A drawing by the application, for Nativane: charts, ratings and diagrams",
-      "url": "https://crates.io/crates/nativane-canvas",
-      "created_at": "2027-01-01T14:02:12.840053Z"
+      "name": "axum-oauth2",
+      "version": "1.0.0",
+      "description": "Blackcube OAuth 2.1 authorization server for axum: the discovery documents, the authorization request and its code, PKCE, the exchange of the code for a token and the bearer challenge \u2014 the clients, the codes and the tokens kept by the application, behind one trait. Behind the feature `client`, the other side: an application that asks to be authorized at a server.",
+      "url": "https://crates.io/crates/axum-oauth2",
+      "created_at": "2027-01-02T12:41:57.780398Z"
     },
     {
-      "name": "gsv-group",
-      "version": "0.1.0",
-      "description": "Assemble lifted GSV fragments into one group and refuse an incomplete or disagreeing group.",
-      "url": "https://crates.io/crates/gsv-group",
-      "created_at": "2027-01-01T14:00:20.046813Z"
-    },
-    {
-      "name": "sekaio-async-runtime",
-      "version": "0.1.0",
-      "description": "Optional Tokio executor with explicit shutdown for Sekaio applications",
-      "url": "https://crates.io/crates/sekaio-async-runtime",
-      "created_at": "2027-01-01T13:57:58.378628Z"
-    },
-    {
-      "name": "ward-lang",
-      "version": "0.7.0",
-      "description": "Capability-locked, dry-run-first automation scripting language",
-      "url": "https://crates.io/crates/ward-lang",
-      "created_at": "2027-01-01T13:52:40.870984Z"
-    },
-    {
-      "name": "ferrotls",
-      "version": "0.1.0-alpha.1",
-      "description": "FerroTLS: an independently implemented TLS library in Rust (work in progress, not security-reviewed).",
-      "url": "https://crates.io/crates/ferrotls",
-      "created_at": "2027-01-01T13:50:37.273748Z"
-    },
-    {
-      "name": "gsa-void",
-      "version": "0.1.0",
-      "description": "Map lifted gsa_fix to a void or live decision without inventing a no_fix fact.",
-      "url": "https://crates.io/crates/gsa-void",
-      "created_at": "2027-01-01T13:50:06.992222Z"
-    },
-    {
-      "name": "sekaio-runtime",
-      "version": "0.1.0",
-      "description": "Event-driven and fixed-rate frame loops for Sekaio applications",
-      "url": "https://crates.io/crates/sekaio-runtime",
-      "created_at": "2027-01-01T13:48:03.658718Z"
-    },
-    {
-      "name": "audiotail",
-      "version": "0.2.0",
-      "description": "Stream the audio of selected macOS apps to stdout as PCM",
-      "url": "https://crates.io/crates/audiotail",
-      "created_at": "2027-01-01T13:45:33.35162Z"
-    },
-    {
-      "name": "turaes",
-      "version": "0.2.0",
-      "description": "A lightweight, self-hosted, Docker-less deployment platform",
-      "url": "https://crates.io/crates/turaes",
-      "created_at": "2027-01-01T13:45:26.371671Z"
-    },
-    {
-      "name": "turaes-runtime",
-      "version": "0.2.0",
-      "description": "Native process runtime (systemd + embedded supervisor) for turaes",
-      "url": "https://crates.io/crates/turaes-runtime",
-      "created_at": "2027-01-01T13:45:23.023127Z"
-    },
-    {
-      "name": "turaes-proxy",
-      "version": "0.2.0",
-      "description": "In-process reverse proxy (Pingora) for turaes",
-      "url": "https://crates.io/crates/turaes-proxy",
-      "created_at": "2027-01-01T13:45:22.397596Z"
-    },
-    {
-      "name": "turaes-monitor",
-      "version": "0.2.0",
-      "description": "Health checks, Prometheus scraping and resource stats for turaes",
-      "url": "https://crates.io/crates/turaes-monitor",
-      "created_at": "2027-01-01T13:45:20.200963Z"
-    },
-    {
-      "name": "turaes-core",
-      "version": "0.2.0",
-      "description": "Core types, config, storage and crypto for turaes",
-      "url": "https://crates.io/crates/turaes-core",
-      "created_at": "2027-01-01T13:45:19.436196Z"
-    },
-    {
-      "name": "open_table_hex",
-      "version": "1.2.4",
-      "description": "Classic public-domain 11x11 Hex connection board game engine for OpenTable SDK.",
-      "url": "https://crates.io/crates/open_table_hex",
-      "created_at": "2027-01-01T13:40:26.853447Z"
-    },
-    {
-      "name": "error-demand",
-      "version": "0.1.0",
-      "description": "Name cells by NVFP4 decode error and keep that set distinct from occupancy-boundary demand.",
-      "url": "https://crates.io/crates/error-demand",
-      "created_at": "2027-01-01T13:39:53.675265Z"
-    },
-    {
-      "name": "langgraph-rs-server",
-      "version": "0.2.5",
-      "description": "An HTTP server for the graphs of langgraph-rs, an unofficial Rust port of LangGraph, with the API of a LangGraph server, for SQLite and Postgres.",
-      "url": "https://crates.io/crates/langgraph-rs-server",
-      "created_at": "2027-01-01T13:39:46.724602Z"
-    },
-    {
-      "name": "langgraph-rs-remote",
-      "version": "0.2.5",
-      "description": "RemoteGraph of langgraph-rs, an unofficial Rust port of LangGraph: runs a graph that a LangGraph server serves, on its own, as a node or as an agent.",
-      "url": "https://crates.io/crates/langgraph-rs-remote",
-      "created_at": "2027-01-01T13:39:39.879618Z"
-    },
-    {
-      "name": "ferrocrypto",
-      "version": "0.1.0-alpha.1",
-      "description": "Pure-Rust cryptographic library with zero external crates (early 0.1.0 preview, NOT security reviewed, not for production)",
-      "url": "https://crates.io/crates/ferrocrypto",
-      "created_at": "2027-01-01T13:39:33.760973Z"
-    },
-    {
-      "name": "sekaio",
-      "version": "0.1.0",
-      "description": "A lightweight Rust ECS with explicit system order and next-tick event delivery",
-      "url": "https://crates.io/crates/sekaio",
-      "created_at": "2027-01-01T13:38:21.241471Z"
-    },
-    {
-      "name": "lib-unknown-protect",
+      "name": "perennial-core-durable",
       "version": "0.10.0",
-      "description": "no_std runtime protection probes and runtime lock for lib-unknown: anti-debugging, anti-sandbox, anti-vm, and fail-closed gating.",
-      "url": "https://crates.io/crates/lib-unknown-protect",
-      "created_at": "2027-01-01T13:35:35.512465Z"
+      "description": "The run of a user body of Perennial: replay, steps, waits and the host contract. Internal to Perennial",
+      "url": "https://crates.io/crates/perennial-core-durable",
+      "created_at": "2027-01-02T12:40:39.087494Z"
     },
     {
-      "name": "lib-unknown-binfmt",
+      "name": "perennial-core-operations",
       "version": "0.10.0",
-      "description": "Safe no_std executable binary format parsers (ELF, PE, Mach-O) for lib-unknown.",
-      "url": "https://crates.io/crates/lib-unknown-binfmt",
-      "created_at": "2027-01-01T13:35:10.166194Z"
+      "description": "One call of Perennial: its request, its run, its repair, its answer or refusal. Internal to Perennial",
+      "url": "https://crates.io/crates/perennial-core-operations",
+      "created_at": "2027-01-02T12:38:11.057109Z"
     },
     {
-      "name": "swan",
-      "version": "0.0.1",
-      "description": "A serialization framework for GraphQL: whole messages, or only the fields that a selection asks for.",
-      "url": "https://crates.io/crates/swan",
-      "created_at": "2027-01-01T13:35:10.067499Z"
+      "name": "yukari_hole_punching",
+      "version": "0.1.0-alpha.1",
+      "description": "Client and entity hole punching over multipath QUIC",
+      "url": "https://crates.io/crates/yukari_hole_punching",
+      "created_at": "2027-01-02T12:37:51.576306Z"
     },
     {
-      "name": "swan-proto",
-      "version": "0.0.1",
-      "description": "The traits and codecs of swan, which turns Rust values into bytes and back.",
-      "url": "https://crates.io/crates/swan-proto",
-      "created_at": "2027-01-01T13:35:07.077819Z"
+      "name": "perennial-core-store",
+      "version": "0.10.0",
+      "description": "The stored state of Perennial, and each atomic change of it. Internal to Perennial",
+      "url": "https://crates.io/crates/perennial-core-store",
+      "created_at": "2027-01-02T12:36:00.28293Z"
     },
     {
-      "name": "ism-usagency",
-      "version": "20230609.0.0",
-      "description": "ODNI USAgency schema package, vendored. Designed as a build-dependency for codegen. SHA-256 verified at compile time.",
-      "url": "https://crates.io/crates/ism-usagency",
-      "created_at": "2027-01-01T13:34:50.546171Z"
-    },
-    {
-      "name": "umberwatch",
-      "version": "0.1.2",
-      "description": "See what Claude, ChatGPT and Cursor sent from your machine.",
-      "url": "https://crates.io/crates/umberwatch",
-      "created_at": "2027-01-01T13:34:33.835777Z"
-    },
-    {
-      "name": "livery-strongroom",
+      "name": "effect-stm-macros",
       "version": "0.1.0",
-      "description": "Content-addressed store for files, directory trees and versioned data, with snapshots, checkouts and sync.",
-      "url": "https://crates.io/crates/livery-strongroom",
-      "created_at": "2027-01-01T13:33:38.297273Z"
+      "description": "Procedural macro for declaring EffectSTM shared state and transactions",
+      "url": "https://crates.io/crates/effect-stm-macros",
+      "created_at": "2027-01-02T12:35:53.357627Z"
     },
     {
-      "name": "dual-surprise",
+      "name": "effect-stm-compiler",
       "version": "0.1.0",
-      "description": "Name whether surprise came from perception, prediction, or the mapping between two stores.",
-      "url": "https://crates.io/crates/dual-surprise",
-      "created_at": "2027-01-01T13:29:39.868937Z"
+      "description": "Parser, type checker and Rust code generator for the EffectSTM transaction DSL",
+      "url": "https://crates.io/crates/effect-stm-compiler",
+      "created_at": "2027-01-02T12:35:51.216639Z"
     },
     {
-      "name": "xs-xsl",
-      "version": "0.1.1",
-      "description": "Provides XSL transformation for XML",
-      "url": "https://crates.io/crates/xs-xsl",
-      "created_at": "2027-01-01T13:29:23.629654Z"
-    },
-    {
-      "name": "sekaio-macros",
+      "name": "effect-stm-sync",
       "version": "0.1.0",
-      "description": "Definition and composition macros re-exported by Sekaio",
-      "url": "https://crates.io/crates/sekaio-macros",
-      "created_at": "2027-01-01T13:27:36.590141Z"
+      "description": "Heap-free try-lock for EffectSTM management operations",
+      "url": "https://crates.io/crates/effect-stm-sync",
+      "created_at": "2027-01-02T12:35:48.814877Z"
     },
     {
-      "name": "cargo-warudoo",
+      "name": "effect-stm-spi",
       "version": "0.1.0",
-      "description": "CLI and optional graphical workbench for Sekaio projects",
-      "url": "https://crates.io/crates/cargo-warudoo",
-      "created_at": "2027-01-01T13:27:35.347071Z"
+      "description": "Backend traits and transaction log interfaces for EffectSTM",
+      "url": "https://crates.io/crates/effect-stm-spi",
+      "created_at": "2027-01-02T12:35:48.465591Z"
+    },
+    {
+      "name": "effect-stm-ir",
+      "version": "0.1.0",
+      "description": "Intermediate representation and verifier for EffectSTM transactions",
+      "url": "https://crates.io/crates/effect-stm-ir",
+      "created_at": "2027-01-02T12:35:47.700366Z"
+    },
+    {
+      "name": "perennial-core-db",
+      "version": "0.10.0",
+      "description": "One PostgreSQL connection, statement and transaction of Perennial, and how each can fail. Internal to Perennial",
+      "url": "https://crates.io/crates/perennial-core-db",
+      "created_at": "2027-01-02T12:34:25.385828Z"
+    },
+    {
+      "name": "perennial-core-telemetry",
+      "version": "0.10.0",
+      "description": "How a process of Perennial reports itself: metrics, labels, span records and logs. Internal to Perennial",
+      "url": "https://crates.io/crates/perennial-core-telemetry",
+      "created_at": "2027-01-02T12:33:07.912777Z"
+    },
+    {
+      "name": "perennial-core-model",
+      "version": "0.10.0",
+      "description": "What the things of Perennial are: names, codes, declarations, manifests, refusals and the codecs. Internal to Perennial",
+      "url": "https://crates.io/crates/perennial-core-model",
+      "created_at": "2027-01-02T12:31:35.475843Z"
+    },
+    {
+      "name": "trel-proto",
+      "version": "0.1.0",
+      "description": "Line-delimited JSON session protocol over local sockets for Trel.",
+      "url": "https://crates.io/crates/trel-proto",
+      "created_at": "2027-01-02T12:30:12.221789Z"
+    },
+    {
+      "name": "beluga-wgpu",
+      "version": "0.1.0",
+      "description": "Standalone, plug-and-play wgpu 2D/2.5D GPU renderer for Beluga rigs.",
+      "url": "https://crates.io/crates/beluga-wgpu",
+      "created_at": "2027-01-02T12:29:49.780303Z"
+    },
+    {
+      "name": "beluga-cli",
+      "version": "0.1.0",
+      "description": "Headless CLI for validating, formatting, cooking, linting, and previewing Beluga 2D/2.5D rigs.",
+      "url": "https://crates.io/crates/beluga-cli",
+      "created_at": "2027-01-02T12:29:34.447231Z"
+    },
+    {
+      "name": "beluga-cook",
+      "version": "0.1.0",
+      "description": "Offline asset compiler, static linter, and BLG1 emitter for Beluga.",
+      "url": "https://crates.io/crates/beluga-cook",
+      "created_at": "2027-01-02T12:29:19.608901Z"
+    },
+    {
+      "name": "beluga-schema",
+      "version": "0.1.0",
+      "description": "Canonical deterministic .blg.ron authoring schema and stable CanvasSpace identity model for Beluga.",
+      "url": "https://crates.io/crates/beluga-schema",
+      "created_at": "2027-01-02T12:29:04.101057Z"
+    },
+    {
+      "name": "beluga-core",
+      "version": "0.1.0",
+      "description": "Deterministic, renderer-agnostic, no_std 2D/2.5D skeletal and parametric animation runtime.",
+      "url": "https://crates.io/crates/beluga-core",
+      "created_at": "2027-01-02T12:28:51.646905Z"
+    },
+    {
+      "name": "yukari_connection",
+      "version": "0.1.0-alpha.1",
+      "description": "Yukari NAT traversal protocol and connection capabilities",
+      "url": "https://crates.io/crates/yukari_connection",
+      "created_at": "2027-01-02T12:27:51.520817Z"
+    },
+    {
+      "name": "opurs-cli",
+      "version": "0.1.0",
+      "description": "Inspects, decodes and encodes .opus files, without a C library",
+      "url": "https://crates.io/crates/opurs-cli",
+      "created_at": "2027-01-02T12:25:23.101493Z"
+    },
+    {
+      "name": "moggy",
+      "version": "0.1.0",
+      "description": "Pure Rust port of libogg, the reference library for the Ogg container",
+      "url": "https://crates.io/crates/moggy",
+      "created_at": "2027-01-02T12:25:20.795077Z"
+    },
+    {
+      "name": "tessera-formats",
+      "version": "0.1.0-alpha.1",
+      "description": "Tessera's format providers and registry: content sniffing for every format, PNG decode and encode",
+      "url": "https://crates.io/crates/tessera-formats",
+      "created_at": "2027-01-02T12:24:08.313589Z"
+    },
+    {
+      "name": "trel-theme",
+      "version": "0.1.0",
+      "description": "Design tokens, theme parsing and CSS variables for Trel (Trel Zinc default, Geist compatibility).",
+      "url": "https://crates.io/crates/trel-theme",
+      "created_at": "2027-01-02T12:18:45.337107Z"
+    },
+    {
+      "name": "trel-runtime",
+      "version": "0.1.0",
+      "description": "Deterministic headless runtime for Trel: sessions, virtual clock, undo and observation.",
+      "url": "https://crates.io/crates/trel-runtime",
+      "created_at": "2027-01-02T12:18:31.581419Z"
+    },
+    {
+      "name": "yukari_address_discovery",
+      "version": "0.1.0-alpha.1",
+      "description": "External address observations from a QUIC address discovery connection",
+      "url": "https://crates.io/crates/yukari_address_discovery",
+      "created_at": "2027-01-02T12:17:50.949707Z"
+    },
+    {
+      "name": "tessera-textures",
+      "version": "0.1.0-alpha.1",
+      "description": "Texture encoders and the Basis transcoder: ARM astc-encoder, bc7enc_rdo, etcpak and Basis Universal built from source and linked statically behind a safe API",
+      "url": "https://crates.io/crates/tessera-textures",
+      "created_at": "2027-01-02T12:14:09.087725Z"
+    },
+    {
+      "name": "secretant-mcp-server",
+      "version": "0.0.0",
+      "description": "Placeholder: reserved for the MCP server of SecretAnt, an encrypted secret store. Use a later version.",
+      "url": "https://crates.io/crates/secretant-mcp-server",
+      "created_at": "2027-01-02T12:13:10.511564Z"
+    },
+    {
+      "name": "secretant-cli",
+      "version": "0.0.0",
+      "description": "Placeholder: reserved for the command line of SecretAnt, an encrypted secret store. Use a later version.",
+      "url": "https://crates.io/crates/secretant-cli",
+      "created_at": "2027-01-02T12:13:07.233663Z"
+    },
+    {
+      "name": "openhrt-pk-kernel",
+      "version": "1.1.1",
+      "description": "Zero-dependency multi-drug & multi-route HRT PK/PD, multi-ligand SHBG equilibrium, and Fisher-gated Bayesian calibration kernel for Rust, C-FFI, JNI, Swift, and WebAssembly.",
+      "url": "https://crates.io/crates/openhrt-pk-kernel",
+      "created_at": "2027-01-02T12:12:27.142349Z"
     }
   ]
 }
